@@ -274,7 +274,7 @@ const Intro: React.FC = () => {
       <div style={{ position: "absolute", left: 180, bottom: 96, fontFamily: MONO,
                     fontSize: 22, color: DIM, letterSpacing: 1,
                     opacity: interpolate(f, [40, 60], [0, 1], clamp) }}>
-        数据：arXiv cs.* 全量 · 仅取标题 / 摘要 / 分类 · 每周日 10:00 更新
+        数据：arXiv cs.* 全量 · 仅取标题 / 摘要 / 分类 · 每周日 21:40 更新
       </div>
 
       <div style={{ position: "absolute", left: 1130, top: 246, width: 660, ...chart }}>
@@ -547,7 +547,7 @@ const Outro: React.FC = () => {
         关注获取更多
       </div>
       <div style={{ ...in2, fontSize: 32, color: SUB, marginTop: 30 }}>
-        本片由 arXiv-daily 自动生成 · 每周日 10:00 更新
+        本片由 arXiv-daily 自动生成 · 每周日 21:40 更新
       </div>
       <div style={{ ...in3, fontFamily: MONO, fontSize: 22, color: DIM, marginTop: 26,
                     letterSpacing: 1, textAlign: "center" }}>

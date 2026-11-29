@@ -212,7 +212,7 @@ def build_notes(data: dict, segs: list[dict]) -> dict:
             "narration": "最后看异常增长。本周没有达到门槛的方向：所有主题的份额"
                          "与上周相比都在正常波动范围内，没有值得单独点出的突变。"
         }
-    notes["_outro"] = {"narration": "每周日上午十点更新，我们下周见。"}
+    notes["_outro"] = {"narration": "每周日晚上更新，我们下周见。"}
     return notes
 
 

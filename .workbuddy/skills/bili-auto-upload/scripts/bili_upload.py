@@ -376,7 +376,7 @@ def build_trend_desc(issue: str, data: dict) -> str:
             "%s ×%.2f" % (g.get("key"), float(g.get("ratio") or 0)) for g in growth[:3]) + "。")
     else:
         parts.append("本周无达到门槛的增长方向。")
-    parts.append("数据：arXiv 全量 cs.*，只取标题/摘要/分类；每周日 10:00 更新。")
+    parts.append("数据：arXiv 全量 cs.*，只取标题/摘要/分类；每周日 21:40 更新。")
     return "".join(parts)[:DESC_MAX]
 
 
@@ -719,7 +719,22 @@ def render_cover(issue: str, hook: str, count: int, topics: list[str],
     d.text((72, 590), caption or ("%d 篇论文 · 每篇 20 秒中文讲解" % count),
            font=f_meta, fill=COVER_SUB)
     if topics:
-        d.text((72, 642), " / ".join(topics[:3]), font=f_tag, fill=(100, 116, 139))
+        # 周报的 label 本身含「A / B」，三个拼起来可能横穿右下角大数字，
+        # 因此按可用宽度逐档缩字号，仍放不下才截断加省略号。
+        line = " / ".join(topics[:3])
+        max_w = COVER_W - 72 - 400
+        f_topic = f_tag
+        for size in (24, 22, 20, 18):
+            cand = ImageFont.truetype(regular_path, size)
+            if d.textlength(line, font=cand) <= max_w:
+                f_topic = cand
+                break
+        else:
+            f_topic = ImageFont.truetype(regular_path, 18)
+            while line and d.textlength(line + "…", font=f_topic) > max_w:
+                line = line[:-1]
+            line += "…"
+        d.text((72, 642), line, font=f_topic, fill=(100, 116, 139))
 
     d.text((COVER_W - 56, COVER_H - 34), "%02d" % count, font=f_big,
            fill=(24, 39, 66), anchor="rs")
@@ -754,7 +769,7 @@ def cmd_cover(a: argparse.Namespace) -> int:
             return 1
         hook = clean_hook(build_trend_title(issue, data).split(TITLE_TAG_TREND)[0])
         labels = [str(t.get("label") or "") for t in topics_seg[:3]]
-        caption = "%d 个主题 · 每周日 10:00 更新" % len(topics_seg)
+        caption = "%d 个主题 · 每周日 21:40 更新" % len(topics_seg)
         kicker, count = "ARXIV WEEKLY", len(topics_seg)
     else:
         papers = data.get("papers", []) if isinstance(data, dict) else []

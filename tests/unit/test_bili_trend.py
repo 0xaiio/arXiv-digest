@@ -61,7 +61,7 @@ def test_trend_desc_states_numbers(BU):
     d = BU.build_trend_desc("20261115", data())
     assert len(d) <= BU.DESC_MAX
     assert "3840 篇" in d and "14 个主题簇" in d
-    assert "reconstruction ×1.25" in d and "每周日 10:00 更新" in d
+    assert "reconstruction ×1.25" in d and "每周日 21:40 更新" in d
 
 
 def test_trend_desc_without_growth(BU):
