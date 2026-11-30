@@ -1,295 +1,342 @@
 {
- "issue": "20261127",
- "range": "2026-11-25 · 回溯 3 天公告批次",
- "generated": "2026-11-27T10:11:50+08:00",
- "stats": {
-  "core": 38,
-  "expand": 557,
-  "rec": 14,
-  "exp": 10
- },
- "papers": [
-  {
-   "rank": 1,
-   "lane": "推荐",
-   "sid": "2611.33817",
-   "cat": "cs.PL",
-   "score": 108.4,
-   "title_en": "SentryWard: Formal Verification of Warp-Specialized GPU Kernels",
-   "hook": "显卡异步并发编程，正确性可证",
-   "title_hook": false,
-   "kw": [
-    "SentryWard",
-    "GPU"
-   ],
-   "authors": "Mengdi Wu, Sreeram Vennam, Stephen Mell 等 6 人",
-   "units": [],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "SentryWard 对 warp 专用化 GPU kernel 做形式验证：把异步数据搬运、CUDA…"
-    },
-    {
-     "tag": "要点 2",
-     "text": "对 Hopper 上的真实 kernel 证明按任意调度执行都正确，覆盖现有 GPU 验证工具不支持的 warp 专用化场景"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.33817"
+  "issue": "20261130",
+  "range": "2026-11-27 · 回溯 3 天公告批次",
+  "generated": "2026-11-30T23:46:10+08:00",
+  "stats": {
+    "core": 100,
+    "expand": 749,
+    "rec": 14,
+    "exp": 10
   },
-  {
-   "rank": 2,
-   "lane": "推荐",
-   "sid": "2611.34617",
-   "cat": "cs.SE",
-   "score": 63.4,
-   "title_en": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
-   "hook": "智能体的回归测试，抽样就够",
-   "title_hook": false,
-   "kw": [],
-   "authors": "Ali Asgari, Mitchell Olsthoorn, Arie van Deursen 等 4 人",
-   "units": [
-    "Delft University of Technology"
-   ],
-   "bullets": [
+  "papers": [
     {
-     "tag": "要点 1",
-     "text": "首个面向智能体系统的黑盒测试用例选择实证研究：把基准任务当测试用例，按任务级历史表现选子集"
+      "rank": 1,
+      "lane": "推荐",
+      "sid": "2611.37395",
+      "cat": "cs.SE",
+      "score": 80.1,
+      "title_en": "AutoSpec: Towards Verifiable Software Development via Automated Theorem Proving",
+      "hook": "智能体写证明，代码不再靠测试",
+      "title_hook": false,
+      "kw": [
+        "AutoSpec",
+        "Rust",
+        "Lean"
+      ],
+      "authors": "Guchan Li, Hongning Wang",
+      "units": [
+        "Department of Computer Science and Technology, Tsinghua…"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "形式化验证比测试更强，但对数值算法等场景门槛高，编码智能体一直缺少专门的证明能力评估"
+        },
+        {
+          "tag": "做法",
+          "text": "AutoSpec：Rust 到 Lean 的工具链加基准，159 道测试题覆盖九个算法域，首个把实现与规格证明解耦"
+        },
+        {
+          "tag": "结果",
+          "text": "系统分析了证明结构与智能体行为，指出结构化推理和验证知识获取是两大关键挑战"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.37395"
     },
     {
-     "tag": "要点 2",
-     "text": "结果表明少量任务即可外推整体通过率并提前暴露回归，且完全不需要访问模型内部，适合专有智能体的日常回归测试"
+      "rank": 2,
+      "lane": "推荐",
+      "sid": "2611.37588",
+      "cat": "cs.SE",
+      "score": 72.2,
+      "title_en": "Quantifying the Risk of Software Attacks Using Formal Verification",
+      "hook": "把软件攻击风险，算成具体数字",
+      "title_hook": false,
+      "kw": [],
+      "authors": "Florian Lanzinger, Frederik Reiche, Felix Dörre 等 4 人",
+      "units": [
+        "Karlsruhe Institute of Technology"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "架构级安全分析看不见源码里的未知漏洞，源码级分析太细还漏掉部署信息，两类分析各有盲区"
+        },
+        {
+          "tag": "做法",
+          "text": "基于 QuAC 定量安全分析，把架构级与模块化源码级分析组合，针对给定系统与攻击者模型推断穷尽攻击树"
+        },
+        {
+          "tag": "结果",
+          "text": "高、低两层分析结果合并，每条攻击路径都能算出量化风险，攻击面不再靠猜"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.37588"
+    },
+    {
+      "rank": 3,
+      "lane": "推荐",
+      "sid": "2611.36386",
+      "cat": "cs.SE",
+      "score": 55.2,
+      "title_en": "OASIS: Static and Dynamic OpenAPI Specification Inference",
+      "hook": "30 个服务，找回 99% 接口路由",
+      "title_hook": false,
+      "kw": [
+        "OASIS",
+        "OpenAPI",
+        "Scorer"
+      ],
+      "authors": "Hamza Bin Mazhar, Yuqing Wang, Jesse Nyyssölä 等 4 人",
+      "units": [
+        "Department of Computer Science, University of Helsinki"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "OpenAPI 规范是黑盒测试的关键，但很多服务没有规范或规范出错，既有工具只读源码和文档、不用动态视图"
+        },
+        {
+          "tag": "做法",
+          "text": "OASIS：先从源码静态起草规范，再用 LLM 智能体对着运行服务动态校验修复；Scorer 把规范当断言逐条验证"
+        },
+        {
+          "tag": "结果",
+          "text": "七个框架五种语言的 30 个服务上找到 99% 的路由，可测断言 97% 为真"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.36386"
+    },
+    {
+      "rank": 4,
+      "lane": "推荐",
+      "sid": "2611.37708",
+      "cat": "cs.PF",
+      "score": 55.1,
+      "title_en": "ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks",
+      "hook": "",
+      "title_hook": false,
+      "kw": [
+        "ServeCast",
+        "LLM"
+      ],
+      "authors": "Emilio Incerto, Lishan Yang, Yu Sun 等 4 人",
+      "units": [],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "部署 LLM 要预测吞吐和延迟，但逐模型逐 GPU 测一遍太贵；连续批处理和请求上下文演化让预测更难"
+        },
+        {
+          "tag": "做法",
+          "text": "ServeCast 性能模型：显式参数描述模型架构与 GPU 时钟、显存带宽，三个时间系数靠微基准校准"
+        },
+        {
+          "tag": "结果",
+          "text": "换模型时迁移性能模型，只更新显式参数、沿用时间系数，免重新测量；三 GPU 六模型三轨迹验证"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.37708"
+    },
+    {
+      "rank": 5,
+      "lane": "推荐",
+      "sid": "2611.36322",
+      "cat": "cs.AI",
+      "score": 54.9,
+      "title_en": "Compiling Agent Traces into Typed Workflows for Cheaper and Faster Execution of Recurring Tasks",
+      "hook": "",
+      "title_hook": true,
+      "kw": [],
+      "authors": "Jorge Garcia-Carrasco, Javier Sanchis, Sandra Garcia-Ponsoda 等 5 人",
+      "units": [
+        "Department of Software and Computing Systems, University…"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "智能体大量工作是重复的：数据不同、流程熟悉，每次都跑完整智能体循环又贵又慢"
+        },
+        {
+          "tag": "做法",
+          "text": "编译器智能体把成功轨迹编译成带类型的工作流图，节点分 EXECUTE、DECIDE、GENERATE 三类"
+        },
+        {
+          "tag": "结果",
+          "text": "引擎执行图时只在声明的节点才调模型，重复任务执行更便宜、更快"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.36322"
+    },
+    {
+      "rank": 6,
+      "lane": "推荐",
+      "sid": "2611.35250",
+      "cat": "cs.SE",
+      "score": 54.5,
+      "title_en": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+      "hook": "",
+      "title_hook": false,
+      "kw": [
+        "SWE-sweep",
+        "issue"
+      ],
+      "authors": "Kilian Lieret, Jeffrey Jian Ma, Rahul Kindi 等 6 人",
+      "units": [
+        "University of Washington"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "现有软件工程基准都把明确任务喂给智能体；用户实际委托的是宽泛结果，智能体得自己决定做什么"
+        },
+        {
+          "tag": "做法",
+          "text": "SWE-sweep 开放式基准：代码库埋入多个真实并发缺陷，不给提示，让智能体自主发现并修复尽可能多"
+        },
+        {
+          "tag": "结果",
+          "text": "用真实 GitHub issue 与 PR 对构建，取修复缺陷最多的单一提交，考智能体自主找活干"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.35250"
+    },
+    {
+      "rank": 7,
+      "lane": "推荐",
+      "sid": "2611.36086",
+      "cat": "cs.DC",
+      "score": 53.8,
+      "title_en": "Chase: Arbitrage-Aware Scheduling for Geo-Distributed AI Infrastructure",
+      "hook": "",
+      "title_hook": false,
+      "kw": [
+        "Chase",
+        "AI",
+        "GPU"
+      ],
+      "authors": "Matej Sandor, Yao Fu, Chi Xing 等 6 人",
+      "units": [
+        "University of Edinburgh"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "AI 基础设施是最费电的算力之一，GPU 作业调度很少看电价；各区域各时段电价差异巨大"
+        },
+        {
+          "tag": "做法",
+          "text": "Chase 把每个作业表示成一组预验证执行选项，跨区域跨时段规划，长期电价趋势加近实时修正"
+        },
+        {
+          "tag": "结果",
+          "text": "GH200 集群与真实价格轨迹仿真实测，能耗成本降 27% 到 35%"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.36086"
+    },
+    {
+      "rank": 8,
+      "lane": "推荐",
+      "sid": "2611.35635",
+      "cat": "cs.AI",
+      "score": 51.4,
+      "title_en": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+      "hook": "",
+      "title_hook": true,
+      "kw": [
+        "GUITAR-Bench",
+        "GUI"
+      ],
+      "authors": "Zixun Wang, Xiaolei Li, Wenao Ma 等 6 人",
+      "units": [
+        "The Chinese University of Hong Kong Hong Kong University…"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "AI 生成交互式应用后，瓶颈从代码生成转到验证；很多缺陷只在 GUI 交互中现形，代码级测试抓不到"
+        },
+        {
+          "tag": "做法",
+          "text": "GUITAR-Bench 评测 GUI 智能体的界面探索与判据构造能力，用合成缺陷做无真值遍历测试"
+        },
+        {
+          "tag": "结果",
+          "text": "补上既有基准只测导航能力或给定判据的空白，GUI 遍历测试能力首次被系统测量"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.35635"
+    },
+    {
+      "rank": 9,
+      "lane": "兴趣扩展",
+      "sid": "2611.36857",
+      "cat": "cs.AR",
+      "score": 88.4,
+      "title_en": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+      "hook": "",
+      "title_hook": false,
+      "kw": [
+        "Theorem",
+        "RTL",
+        "Lean"
+      ],
+      "authors": "Chenrui Cao, Chongxiao Li, Yutong Wu 等 6 人",
+      "units": [
+        "University of Science and Technology of China",
+        "State Key Lab of Processors, Institute of Computing…",
+        "等 4 家单位"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "LLM 加速 RTL 电路生成后，验证设计是否符合规格成为关键瓶颈；抽象鸿沟与表示鸿沟双重阻碍"
+        },
+        {
+          "tag": "做法",
+          "text": "TheoremV：Lean 4 定理证明智能体框架，推测中间表示由智能体提出、差分仿真过滤、按证明反馈修订"
+        },
+        {
+          "tag": "结果",
+          "text": "Yosys 编译器打通 RTL 到证明语言，跨层端到端等价证明拆成等价引理链"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.36857"
+    },
+    {
+      "rank": 10,
+      "lane": "兴趣扩展",
+      "sid": "2611.35799",
+      "cat": "cs.AI",
+      "score": 67.1,
+      "title_en": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
+      "hook": "",
+      "title_hook": false,
+      "kw": [
+        "SkyLadder",
+        "Kochen-Specker",
+        "Lean"
+      ],
+      "authors": "Zhengyu Li, Vijay Ganesh",
+      "units": [
+        "Georgia Institute of Technology"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "精确搜索问题被专家优化到头，AI 智能体能否找到新技术、其否定答案是否可信，都缺一套协议"
+        },
+        {
+          "tag": "做法",
+          "text": "SkyLadder 协议：智能体逐阶爬梯，按实测瓶颈改进技术并记录死胡同，结果由 Lean 证明可靠的证书检查器认证"
+        },
+        {
+          "tag": "结果",
+          "text": "应用于 Kochen-Specker 问题，八核笔记本复现全部已发表阶，把三维下界从 24 提到 25"
+        }
+      ],
+      "link": "arxiv.org/abs/2611.35799"
     }
-   ],
-   "link": "arxiv.org/abs/2611.34617"
-  },
-  {
-   "rank": 3,
-   "lane": "推荐",
-   "sid": "2611.33763",
-   "cat": "cs.DB",
-   "score": 58.4,
-   "title_en": "Data Agents Need a Map: Evolving, Demand-Driven Knowledge of Large Collections",
-   "hook": "开放数据湖缺地图，智能体迷路",
-   "title_hook": false,
-   "kw": [],
-   "authors": "Christos Koutras, Yurong Liu, Laura Haas 等 4 人",
-   "units": [
-    "New York University",
-    "University of Massachusetts Amherst"
-   ],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "主张为数据智能体建一张会演化的语义地图：数据湖与开放数据门户里的列含义、隐含上下文与数据集间组合方式，目前在每个任务的完整工作流里被反复重推导又随手丢弃"
-    },
-    {
-     "tag": "要点 2",
-     "text": "把这类知识按需沉淀成可导航的语义图集，检索、连接发现与程序合成都能复用，越用越准"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.33763"
-  },
-  {
-   "rank": 4,
-   "lane": "推荐",
-   "sid": "2611.33748",
-   "cat": "cs.AI",
-   "score": 51.3,
-   "title_en": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
-   "hook": "",
-   "title_hook": false,
-   "kw": [
-    "REFORGE",
-    "RTL"
-   ],
-   "authors": "Tanvir Hossain, Sudipta Paria, Aidan Gleason Myers 等 5 人",
-   "units": [
-    "Dept. of EECS, University of Kansas, Lawrence, KS, USA…",
-    "Dept. of ECE, University of Florida"
-   ],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "REFORGE 是首个跨迭代累积结构化修复证据的 LLM 辅助 RTL 修复框架：把功能正确、行为等价、安全性、可综合性分开留证，同时满足多目标"
-    },
-    {
-     "tag": "要点 2",
-     "text": "在真实缺陷上修复率超过单指标基线，且证据链可复现、可接入硬件设计流程"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.33748"
-  },
-  {
-   "rank": 5,
-   "lane": "推荐",
-   "sid": "2611.34534",
-   "cat": "cs.DC",
-   "score": 49.5,
-   "title_en": "DéjàVu: Plurality Consensus by First Repetition",
-   "hook": "",
-   "title_hook": true,
-   "kw": [],
-   "authors": "Niccolò D'Archivio, George Giakkoupis, Frédéric Giroire 等 4 人",
-   "units": [
-    "COATI, Inria, CNRS, I3S, Université Côte d’Azur",
-    "Inria, Univ Rennes"
-   ],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "DéjàVu 只靠「重复检测」达成多数意见共识：每轮随机采样一个同伴，见到第二次重复的观点就采纳并重置记忆，不需要频率计数、不知群体规模与意见数"
-    },
-    {
-     "tag": "要点 2",
-     "text": "论文给出严格收敛时间证明，机制在单个神经元与曝光效应中都有对应物"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.34534"
-  },
-  {
-   "rank": 6,
-   "lane": "推荐",
-   "sid": "2611.34875",
-   "cat": "cs.SE",
-   "score": 47.3,
-   "title_en": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
-   "hook": "",
-   "title_hook": false,
-   "kw": [],
-   "authors": "Aakash Goel, Benjamin Steenhoek, Yu Hu",
-   "units": [],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "提出 Delta Residue Attribution：重放智能体轨迹，把最终补丁的每个代码块回溯到产生它的步骤，逐块回退后重跑测试判断是否必要"
-    },
-    {
-     "tag": "要点 2",
-     "text": "在 7660 条 SWE-bench Verified / DeepSWE 轨迹上量化「过度编辑」：智能体补丁确实更大，且多数多余编辑有可解释来源"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.34875"
-  },
-  {
-   "rank": 7,
-   "lane": "推荐",
-   "sid": "2611.34627",
-   "cat": "cs.LG",
-   "score": 46.3,
-   "title_en": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
-   "hook": "",
-   "title_hook": false,
-   "kw": [
-    "DecisionReplay",
-    "Decision"
-   ],
-   "authors": "Dean Ariel, Seffi Cohen",
-   "units": [
-    "Decision Replay: A Corpus and Offline Simulator for…",
-    "The Stein Faculty of Computer and Information Science",
-    "等 3 家单位"
-   ],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "DecisionReplay 释放 17 个商用决策模型在 35 个基准上每个答案选项的概率向量、token…"
-    },
-    {
-     "tag": "要点 2",
-     "text": "结论反直觉：每个基准选对单个模型就很难被打败，全模型混编反而常常更差"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.34627"
-  },
-  {
-   "rank": 8,
-   "lane": "推荐",
-   "sid": "2611.34363",
-   "cat": "cs.LG",
-   "score": 44.3,
-   "title_en": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
-   "hook": "",
-   "title_hook": false,
-   "kw": [
-    "Text-to-SQL"
-   ],
-   "authors": "Shreshth Rai, Rishii Kumar Singh, Aksh Aggarwal",
-   "units": [
-    "Delhi Technological University, New"
-   ],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "text-to-SQL 强化学习的单库奖励可被「侥幸命中」骗过：数据缺行时错误查询也能对上参考结果"
-    },
-    {
-     "tag": "要点 2",
-     "text": "反事实执行奖励在几份隐藏生成的数据库副本上同时跑查询、全对才给分：buggy 查询全额得酬从 54.1% 压到 1.9%，2847 条正确查询零误杀"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.34363"
-  },
-  {
-   "rank": 9,
-   "lane": "兴趣扩展",
-   "sid": "2611.34132",
-   "cat": "cs.LG",
-   "score": 66.8,
-   "title_en": "Agent-as-a-Verifier: From Scores to Evidence for General Verification",
-   "hook": "",
-   "title_hook": false,
-   "kw": [
-    "Agent-as-a-Verifier"
-   ],
-   "authors": "Yuxuan Sun, Hao, Chen 等 6 人",
-   "units": [
-    "Imperial College London"
-   ],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "Agent-as-a-Verifier 把验证从「打分」升级为「出证据」：判别式奖励模型只给标量、无可审计依据"
-    },
-    {
-     "tag": "要点 2",
-     "text": "本文让智能体用工具调用与迭代推理产出细粒度、可核查的判断证据"
-    },
-    {
-     "tag": "要点 3",
-     "text": "覆盖事实核查与逐条声明验证；比现有生成式过程奖励模型更完整地利用了智能体能力。"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.34132"
-  },
-  {
-   "rank": 10,
-   "lane": "兴趣扩展",
-   "sid": "2611.33676",
-   "cat": "cs.AI",
-   "score": 65.0,
-   "title_en": "Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents",
-   "hook": "",
-   "title_hook": false,
-   "kw": [
-    "LLM"
-   ],
-   "authors": "Yankai Shu, Xingyu Zhao, Chuan Mao 等 4 人",
-   "units": [],
-   "bullets": [
-    {
-     "tag": "要点 1",
-     "text": "Merlin-Bench 借交互证明系统测 LLM 智能体的「可验证证明」底层能力：在指定协议下智能体与形式验证器交互坐实自己的断言"
-    },
-    {
-     "tag": "要点 2",
-     "text": "考察的是构造可核查证据的协议无关能力"
-    },
-    {
-     "tag": "要点 3",
-     "text": "而非对某个证明语言或工具的熟练度。"
-    }
-   ],
-   "link": "arxiv.org/abs/2611.33676"
-  }
- ]
+  ]
 }

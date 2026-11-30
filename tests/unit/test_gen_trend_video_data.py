@@ -229,3 +229,95 @@ def test_cloud_narration_fills_the_segment(G):
     segs = G.pick_segments(sample(), k=1)
     notes = G.build_notes(sample(), segs)
     assert len(notes["te1"]["narration"]) >= 60
+
+
+# ------------------------------------------------- 代表论文说明的按期归档
+def _stage(G, sandbox, monkeypatch, issue="20261115"):
+    """铺一个只有 trend_archive/<期号>.json 的沙箱，返回 (ARCHIVE 目录, out 路径)。"""
+    data = sample(issue)
+    src = sandbox.out / "trend_archive" / ("%s.json" % issue)
+    src.parent.mkdir(parents=True, exist_ok=True)
+    src.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    monkeypatch.setattr(G, "ARCHIVE", sandbox.out / "trend_archive")
+    return sandbox.out / "trend_archive", sandbox.out / "trend.json"
+
+
+def test_run_writes_notes_archive(G, sandbox, monkeypatch):
+    """每次运行都要把真正进成片的那份说明归档，供以后补渲旧期次。"""
+    arch, out = _stage(G, sandbox, monkeypatch)
+    rel = sandbox.out / "rel.json"
+    rel.write_text(json.dumps({"2611.11": "手写说明一"}, ensure_ascii=False), encoding="utf-8")
+    assert G.main(["-d", "20261115", "--k", "1", "--out", str(out),
+                   "--notes", str(sandbox.out / "n.json"),
+                   "--related-notes", str(rel)]) == 0
+    doc = json.loads((arch / "20261115.notes.json").read_text(encoding="utf-8"))
+    assert doc["issue"] == "20261115" and doc["count"] == 3
+    assert doc["notes"]["2611.11"] == "手写说明一"
+    assert doc["notes"]["2611.12"] == "混合专家 · 能耗"      # 没手写的保持自动结果
+    assert doc["titles"]["2611.11"] == "Paper 1 A"
+    assert doc["source"] == "rel.json"
+
+
+def test_archive_fills_in_when_live_file_is_gone(G, sandbox, monkeypatch, capsys):
+    """单文件被后续期次覆盖后，补渲旧期次仍应取回当时的说明，而不是退回词典结果。"""
+    arch, out = _stage(G, sandbox, monkeypatch)
+    rel = sandbox.out / "rel.json"
+    rel.write_text(json.dumps({"2611.11": "手写说明一"}, ensure_ascii=False), encoding="utf-8")
+    G.main(["-d", "20261115", "--k", "1", "--out", str(out),
+            "--notes", str(sandbox.out / "n.json"), "--related-notes", str(rel)])
+    # 第二遍：手写文件换成别期的内容（模拟被覆盖）
+    rel.write_text(json.dumps({"2699.99": "别期的说明"}, ensure_ascii=False), encoding="utf-8")
+    capsys.readouterr()
+    assert G.main(["-d", "20261115", "--k", "1", "--out", str(out),
+                   "--notes", str(sandbox.out / "n2.json"),
+                   "--related-notes", str(rel)]) == 0
+    assert "来自归档 20261115.notes.json" in capsys.readouterr().out
+    doc = json.loads(out.read_text(encoding="utf-8"))
+    topic = next(s for s in doc["segments"] if s["kind"] == "topic")
+    assert topic["samples"][0]["note"] == "手写说明一"
+
+
+def test_live_file_wins_over_archive(G, sandbox, monkeypatch):
+    """同一条 sid 两边都有时以手写文件为准（它是当次运行的显式输入）。"""
+    arch, _ = _stage(G, sandbox, monkeypatch)
+    (arch / "20261115.notes.json").write_text(json.dumps(
+        {"issue": "20261115", "notes": {"2611.11": "归档版", "2611.12": "归档版二"}},
+        ensure_ascii=False), encoding="utf-8")
+    rel = sandbox.out / "rel.json"
+    rel.write_text(json.dumps({"2611.11": "手写版"}, ensure_ascii=False), encoding="utf-8")
+    merged, arch_sids, live_sids = G.merge_related_overrides("20261115", str(rel))
+    assert merged["2611.11"] == "手写版"
+    assert merged["2611.12"] == "归档版二"
+    assert arch_sids == {"2611.11", "2611.12"} and live_sids == {"2611.11"}
+
+
+def test_archive_is_idempotent_and_keeps_history(G, sandbox, monkeypatch):
+    """内容没变不重写（不留垃圾）；变了则旧版进 notes_history/，归档只增不改。"""
+    arch, out = _stage(G, sandbox, monkeypatch)
+    rel = sandbox.out / "rel.json"
+    rel.write_text(json.dumps({"2611.11": "第一版"}, ensure_ascii=False), encoding="utf-8")
+    G.main(["-d", "20261115", "--k", "1", "--out", str(out),
+            "--notes", str(sandbox.out / "n.json"), "--related-notes", str(rel)])
+    target = arch / "20261115.notes.json"
+    first = target.read_text(encoding="utf-8")
+
+    G.main(["-d", "20261115", "--k", "1", "--out", str(out),
+            "--notes", str(sandbox.out / "n2.json"), "--related-notes", str(rel)])
+    assert target.read_text(encoding="utf-8") == first, "同一份内容不该重写"
+    assert not (arch / "notes_history").exists()
+
+    rel.write_text(json.dumps({"2611.11": "第二版"}, ensure_ascii=False), encoding="utf-8")
+    G.main(["-d", "20261115", "--k", "1", "--out", str(out),
+            "--notes", str(sandbox.out / "n3.json"), "--related-notes", str(rel)])
+    doc = json.loads(target.read_text(encoding="utf-8"))
+    assert doc["notes"]["2611.11"] == "第二版"
+    olds = list((arch / "notes_history").glob("20261115.*.json"))
+    assert len(olds) == 1
+    assert json.loads(olds[0].read_text(encoding="utf-8"))["notes"]["2611.11"] == "第一版"
+
+
+def test_save_notes_archive_skips_empty(G, sandbox, monkeypatch):
+    """没有主题段（极端情况）时不写空档案。"""
+    monkeypatch.setattr(G, "ARCHIVE", sandbox.out / "trend_archive")
+    path, n = G.save_notes_archive("20260101", [], source="auto")
+    assert path == "" and n == 0

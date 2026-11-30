@@ -36,6 +36,7 @@ output/
 ├─ arxiv_trend_<YYYYMMDD>.{html,md}  # 当期周报（趋势总结，独立于日报）
 ├─ arxiv_trend_<YYYYMMDD>.mp4        # 周报视频（1 词云 + 7 主题 + 1 增长 = 9 段 / 190.6s）
 ├─ trend_related_notes.json          # 代表论文说明覆盖（{sid: 一句中文}，缺省时用词典生成）
+├─ trend_archive/<YYYYMMDD>.notes.json  # 该期成片实际用的 21 条说明（只增不改，旧版进 notes_history/）
 ├─ bili_trend_{meta,cover,comment,published}_<YYYYMMDD>.*  # 周报投稿产物（与日报同名文件隔离）
 ├─ trend_archive/<YYYYMMDD>.{html,md,json}  # 周报快照（只增不改）
 ├─ trend_history.json                # 周报跨周基线（最近 8 周的分类/词频计数）

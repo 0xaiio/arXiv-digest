@@ -175,8 +175,29 @@ python trend_report.py --json               # 机器可读摘要
 说明文本的优先级：
 
 1. `output/trend_related_notes.json` 里的人工/模型说明（`{"<sid>": "..."}`，周报自动化会写）；
-2. `trend_analysis.brief_note()` 的词典结果（只用标题里的术语，避免摘要里的偶然搭配带偏）；
-3. 标题副标题原文（英文），保证任何情况下都有字可显示。
+2. `output/trend_archive/<期号>.notes.json` 里该期的归档（见下）；
+3. `trend_analysis.brief_note()` 的词典结果（只用标题里的术语，避免摘要里的偶然搭配带偏）；
+4. 标题副标题原文（英文），保证任何情况下都有字可显示。
+
+### 说明的按期归档
+
+`output/trend_related_notes.json` 是**单文件、每期整份覆盖**，所以补渲旧期次（例如换源重渲）
+时它已经不包含旧期的 sid。为此 `gen_trend_video_data.py` 每次运行都会把**真正进了成片**
+的那 21 句写进 `output/trend_archive/<期号>.notes.json`：
+
+```bash
+python tools/trend_notes_archive.py list                       # 有哪些期已归档
+python tools/trend_notes_archive.py show -d 20261122 --titles  # 看某期的说明与标题
+python tools/trend_notes_archive.py import -d 20261122 --rev 5cde92a   # 从 git 版本回填
+```
+
+- 回读顺序是「本期手写文件」>「本期归档」，只有两边都缺才退回词典结果；
+  重跑旧期次时日志会显示 `代表论文说明：N 条来自归档 <期号>.notes.json`。
+- 归档**只增不改**：内容有变化时旧版先挪进 `output/trend_archive/notes_history/`，
+  同一份内容重复运行不会重写文件。
+- 归档落在 `output/` 下，随仓库忽略规则不入库；**持久副本是 git 历史里的
+  `reel/src/trend.json`**（每周提交一次，`samples[].note` 就是当期用的说明），
+  `import --rev` 就是从那里回填。换机器后用 `import` 逐期重建即可。
 
 **旁白是模板生成的**，不是手写：周报讲的每个数字（篇数、占比、倍数）都能从
 `trend_archive/<期号>.json` 取到，模板句不会说错；日报要讲论文贡献，才必须人工写。
