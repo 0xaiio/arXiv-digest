@@ -1,10 +1,10 @@
 {
-  "issue": "20261204",
-  "range": "2026-12-02 · 回溯 3 天公告批次",
-  "generated": "2026-12-04T09:13:24+08:00",
+  "issue": "20261208",
+  "range": "2026-12-04 · 回溯 3 天公告批次",
+  "generated": "2026-12-08T09:22:03+08:00",
   "stats": {
-    "core": 40,
-    "expand": 368,
+    "core": 136,
+    "expand": 833,
     "rec": 14,
     "exp": 10
   },
@@ -12,247 +12,326 @@
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.04240",
-      "cat": "cs.DC",
-      "score": 85.8,
-      "title_en": "An Obstruction-Free Implementation of test-and-set from Registers with Constant Solo Step Complexity",
-      "hook": "无锁原语，步数恒定",
-      "title_hook": true,
-      "kw": [
-        "Step",
-        "Complexity"
-      ],
-      "authors": "Dan Alistarh, Faith Ellen",
-      "units": [
-        "Institute of Science and Technology Austria",
-        "Department of Computer Science, University of Toronto"
-      ],
-      "bullets": [
-        {
-          "tag": "要点",
-          "text": "Determining the expected step complexity of Leader…"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.04240"
-    },
-    {
-      "rank": 2,
-      "lane": "推荐",
-      "sid": "2612.03145",
+      "sid": "2612.05654",
       "cat": "cs.PL",
-      "score": 85.1,
-      "title_en": "TensorRace: Verifying Data-Race Freedom of Modern GPU Kernels",
-      "hook": "查出十二竞态，全部确认",
+      "score": 97.7,
+      "title_en": "TensorLean: Formal Verification of Production GPU Kernels",
+      "hook": "生产级GPU内核，首次证正确",
       "title_hook": false,
       "kw": [
-        "Modern",
+        "TensorLean",
         "GPU",
-        "Kernels"
+        "形式化验证",
+        "无数据竞争"
       ],
-      "authors": "Ganxiang Yang, Yi Rong, Wei Qiang 等 4 人",
+      "authors": "Wei Qiang, Ganxiang Yang, Yi Rong 等 4 人",
       "units": [
         "Columbia University and Certi K"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "GPU kernels are the computational core of modern AI, yet a…"
+          "tag": "首次",
+          "text": "首个形式化验证生产级 GPU 内核的框架 TensorLean"
+        },
+        {
+          "tag": "方法",
+          "text": "直接验证编译后的 PTX，用符号先后图一次覆盖所有输入与并发调度"
+        },
+        {
+          "tag": "保证",
+          "text": "先证无数据竞争与终止，再用 SMT 证功能正确并扩展到浮点舍入"
         }
       ],
-      "link": "arxiv.org/abs/2612.03145"
+      "link": "arxiv.org/abs/2612.05654"
+    },
+    {
+      "rank": 2,
+      "lane": "推荐",
+      "sid": "2612.07538",
+      "cat": "cs.PL",
+      "score": 74.6,
+      "title_en": "Making Separation Logic Verification Scale: Strategies and Lessons from a Large-Scale Case Study",
+      "hook": "四千行并发代码，验证能规模化",
+      "title_hook": false,
+      "kw": [
+        "符号执行",
+        "SMT"
+      ],
+      "authors": "João Pereira, Marco Eilers, Felix A. Wolf 等 4 人",
+      "units": [
+        "Department of Computer Science, ETH Zurich"
+      ],
+      "bullets": [
+        {
+          "tag": "规模",
+          "text": "用 Gobra 验证全球部署路由器约 4700 行并发 Go 代码"
+        },
+        {
+          "tag": "经验",
+          "text": "缩小 SMT 验证上下文依旧有效：切片与大纲语句、不透明函数"
+        },
+        {
+          "tag": "关键",
+          "text": "符号执行引擎的路径合并时机与堆算法，决定能否在合理时间证完"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.07538"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.03696",
-      "cat": "cs.AI",
-      "score": 61.0,
-      "title_en": "Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
-      "hook": "同一事故，换个岗位答案就变",
-      "title_hook": false,
+      "sid": "2612.07696",
+      "cat": "cs.DC",
+      "score": 71.7,
+      "title_en": "Short Signature-Free Transactions in Byzantine Consensus",
+      "hook": "后量子签名，压成几比特标签",
+      "title_hook": true,
       "kw": [
-        "Benchmark",
-        "Enterprise"
+        "后量子",
+        "MAC"
       ],
-      "authors": "Trishala Jayesh Ahalpara, Jesica Bauer",
+      "authors": "Patrick O'Grady, Guru-Vamsi Policharla",
       "units": [
-        "Fujitsu Research of America"
+        "Commonware, Inc"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Enterprise agent benchmarks test whether a model can…"
+          "tag": "问题",
+          "text": "后量子签名比椭圆曲线大十倍以上，主导区块链带宽"
+        },
+        {
+          "tag": "洞察",
+          "text": "验证者只验自己的 MAC，提案者无需广播全部认证码"
+        },
+        {
+          "tag": "结果",
+          "text": "MAC 可安全截断到几位，数据量低于椭圆曲线签名且不增通信轮次"
         }
       ],
-      "link": "arxiv.org/abs/2612.03696"
+      "link": "arxiv.org/abs/2612.07696"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.03182",
-      "cat": "cs.CR",
-      "score": 53.9,
-      "title_en": "Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection in Web Applications",
-      "hook": "",
-      "title_hook": false,
-      "kw": [
-        "Broken",
-        "Access",
-        "Control"
-      ],
-      "authors": "Ruozhao Yang, Jiongchi Yu, Yuqiang Sun 等 5 人",
-      "units": [
-        "Singapore Management University",
-        "Nanyang Technological University"
-      ],
-      "bullets": [
-        {
-          "tag": "要点",
-          "text": "Broken access control (BAC) vulnerabilities have long…"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.03182"
-    },
-    {
-      "rank": 5,
-      "lane": "推荐",
-      "sid": "2612.04314",
+      "sid": "2612.06013",
       "cat": "cs.SE",
-      "score": 49.7,
-      "title_en": "ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask Questions",
+      "score": 68.7,
+      "title_en": "Who Checks the Model Checkers: Hardened Testing of TLA+ Tools",
       "hook": "",
       "title_hook": false,
       "kw": [
-        "ClarifySDK",
-        "Benchmark",
-        "Development",
-        "Kit"
+        "TLA",
+        "差分测试"
       ],
-      "authors": "Cedric Richter, Joshana Shakya, Amal Akli 等 5 人",
+      "authors": "Igor Konnov",
       "units": [
-        "Humboldt Universität zu Berlin",
-        "Michigan Technological University",
+        "This research was",
+        "Foundation",
         "等 3 家单位"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "We present ClarifySDK, a benchmark and development kit for…"
+          "tag": "风险",
+          "text": "验证工具的假阳性会给错误协议套上可信外衣，被攻击者利用"
+        },
+        {
+          "tag": "方法",
+          "text": "FuzzTLA 用差分测试让 TLC、Apalache 对生成输入交叉验证"
+        },
+        {
+          "tag": "结果",
+          "text": "边开发边跑五个月，发现 110 个问题，多个会让工具给出错误结论"
         }
       ],
-      "link": "arxiv.org/abs/2612.04314"
+      "link": "arxiv.org/abs/2612.06013"
+    },
+    {
+      "rank": 5,
+      "lane": "推荐",
+      "sid": "2612.06558",
+      "cat": "cs.CR",
+      "score": 67.1,
+      "title_en": "HyperCryptis: A Separation Logic for Indistinguishability in the Dolev-Yao Model",
+      "hook": "",
+      "title_hook": false,
+      "kw": [
+        "Dolev-Yao",
+        "不可区分性"
+      ],
+      "authors": "Chandradeep Dey, Arthur Azevedo de Amorim",
+      "units": [
+        "Rochester Institute of Technology"
+      ],
+      "bullets": [
+        {
+          "tag": "目标",
+          "text": "把不可区分性这类更强安全属性带入 Dolev-Yao 符号模型"
+        },
+        {
+          "tag": "基础",
+          "text": "基于 Iris 与 ReLoC 扩展 Cryptis，并在 Rocq 中机械验证"
+        },
+        {
+          "tag": "验证",
+          "text": "证明 IND-CPA/CCA2、会话密钥保密、任意规模选举的投票隐私"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.06558"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.03847",
-      "cat": "cs.DB",
-      "score": 49.2,
-      "title_en": "VISTA: Verifiable Index Synthesis for Trusted ANN",
+      "sid": "2612.04471",
+      "cat": "cs.SE",
+      "score": 65.3,
+      "title_en": "Verification by design for AI-generated scientific software: a controlled experiment",
       "hook": "",
       "title_hook": false,
       "kw": [],
-      "authors": "Zipeng Qiu, Chenyue Li, Fengmei Jin 等 4 人",
-      "units": [],
+      "authors": "Cristiano Malica",
+      "units": [
+        "U Bremen Excellence Chair, Bremen Center for…",
+        "and MAPEX Center for Materials and Processes, University…"
+      ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Zero-knowledge (ZK) proofs can be used by a vector-search…"
+          "tag": "转变",
+          "text": "AI 几小时写出复杂科研代码，瓶颈转向验证算得对不对"
+        },
+        {
+          "tag": "实验",
+          "text": "晶体弹性张量用两种公式加独立实现交叉验证，预先冻结验收标准"
+        },
+        {
+          "tag": "结论",
+          "text": "一致不等于正确：可靠性靠验证路线的独立，而非共识"
         }
       ],
-      "link": "arxiv.org/abs/2612.03847"
+      "link": "arxiv.org/abs/2612.04471"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.03493",
-      "cat": "cs.AI",
-      "score": 47.3,
-      "title_en": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "sid": "2612.04651",
+      "cat": "cs.DB",
+      "score": 65.0,
+      "title_en": "Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in…",
       "hook": "",
       "title_hook": false,
-      "kw": [],
-      "authors": "Jun He, Deying Yu",
-      "units": [],
+      "kw": [
+        "可串行化"
+      ],
+      "authors": "Sharath Chandra Kampili",
+      "units": [
+        "Independent Researcher, Distributed Data Systems and…"
+      ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Autonomous AI systems often scatter operational rules…"
+          "tag": "缺口",
+          "text": "大模型只翻译语法，翻译不了隔离级别带来的行为差异"
+        },
+        {
+          "tag": "实测",
+          "text": "32 客户端抢一行时，可串行化配置中止率高达 79–86%"
+        },
+        {
+          "tag": "对策",
+          "text": "八个架构模式用确定性验证包住 LLM 翻译，把中止转成可控重试"
         }
       ],
-      "link": "arxiv.org/abs/2612.03493"
+      "link": "arxiv.org/abs/2612.04651"
     },
     {
       "rank": 8,
       "lane": "推荐",
-      "sid": "2612.04090",
-      "cat": "cs.DC",
-      "score": 45.8,
-      "title_en": "Composable Content-Oblivious Leader Election on Eulerian Graphs",
+      "sid": "2612.07680",
+      "cat": "cs.SE",
+      "score": 63.3,
+      "title_en": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
       "hook": "",
       "title_hook": false,
-      "kw": [
-        "Content-Oblivious"
-      ],
-      "authors": "Fabian Frei, Ran Gelles, Ahmed Ghazy 等 4 人",
-      "units": [
-        "Part of this work was done at the CISPA Helmholtz Center…",
-        "Bar-Ilan University",
-        "等 4 家单位"
-      ],
+      "kw": [],
+      "authors": "Xuning He, Qingyuan Shi, Binghuan Wang 等 6 人",
+      "units": [],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "In content-oblivious computation, nodes communicate over…"
+          "tag": "痛点",
+          "text": "回滚一个词会改变别处隐状态，KV 缓存难复用，纠正需全序列重算"
+        },
+        {
+          "tag": "方法",
+          "text": "缓存预测一致位置的 KV 并定期重算；仅在概率跌破阈值时回滚"
+        },
+        {
+          "tag": "效果",
+          "text": "最高 7.5 倍解码加速、步数少 73%，任务分较基线提升 14 个点"
         }
       ],
-      "link": "arxiv.org/abs/2612.04090"
+      "link": "arxiv.org/abs/2612.07680"
     },
     {
       "rank": 9,
       "lane": "兴趣扩展",
-      "sid": "2612.04258",
-      "cat": "cs.LG",
-      "score": 69.2,
-      "title_en": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU",
+      "sid": "2612.04690",
+      "cat": "cs.CR",
+      "score": 106.6,
+      "title_en": "FlowNet: A Verifiable, Population-Scale Liquid-Democracy Tally over an $O(n)$ Byzantine-Fault-Tolerant Core",
       "hook": "",
-      "title_hook": true,
+      "title_hook": false,
       "kw": [
-        "Log"
+        "可验证计票"
       ],
-      "authors": "Arseniy Shishaev, Nicolò Magnante",
+      "authors": "Christopher J. Jackett",
       "units": [],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "As AI-assisted development accelerates code churn, log…"
+          "tag": "空白",
+          "text": "百万规模委托投票，此前没人给出简洁的正确性证明"
+        },
+        {
+          "tag": "方案",
+          "text": "首个把可验证计票、BFT 核心与 O(n) 通信结合的权限链协议"
+        },
+        {
+          "tag": "硬解耦",
+          "text": "法定人数只数验证者席位、不读委托权重：握九成委托票也只占五成"
         }
       ],
-      "link": "arxiv.org/abs/2612.04258"
+      "link": "arxiv.org/abs/2612.04690"
     },
     {
       "rank": 10,
       "lane": "兴趣扩展",
-      "sid": "2612.03329",
+      "sid": "2612.06821",
       "cat": "cs.LG",
-      "score": 65.9,
-      "title_en": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "score": 91.9,
+      "title_en": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
       "hook": "",
       "title_hook": false,
-      "kw": [],
-      "authors": "Bohan Lyu, Hengyu Fu, Zhifei Li 等 6 人",
+      "kw": [
+        "自动驾驶"
+      ],
+      "authors": "Abdelrahman Sayed Sayed",
       "units": [
-        "University of California, Berkeley",
-        "Carnegie Mellon University",
-        "等 9 家单位"
+        "Transactions on Machine Learning Research",
+        "Toolbox for Neural ODE Verification for MATLAB",
+        "等 3 家单位"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Large language models (LLMs) now make superhuman progress…"
+          "tag": "难题",
+          "text": "自动驾驶 AI 对陌生场景无保证，测试无法穷尽所有情况"
+        },
+        {
+          "tag": "方法",
+          "text": "一次证明图像所有微调版本答案不变，并算出模型输出范围"
+        },
+        {
+          "tag": "落地",
+          "text": "在挪威水下航行器视觉系统上试用，只保留能确保识别的浮游生物"
         }
       ],
-      "link": "arxiv.org/abs/2612.03329"
+      "link": "arxiv.org/abs/2612.06821"
     }
   ]
 }
