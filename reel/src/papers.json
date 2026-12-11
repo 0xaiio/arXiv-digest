@@ -1,10 +1,10 @@
 {
-  "issue": "20261209",
-  "range": "2026-12-08 · 回溯 3 天公告批次",
-  "generated": "2026-12-09T21:41:24+08:00",
+  "issue": "20261211",
+  "range": "2026-12-11 · 回溯 3 天公告批次",
+  "generated": "2026-12-11T21:59:16+08:00",
   "stats": {
-    "core": 158,
-    "expand": 911,
+    "core": 79,
+    "expand": 1235,
     "rec": 14,
     "exp": 10
   },
@@ -12,244 +12,318 @@
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.11697",
-      "cat": "cs.DC",
-      "score": 94.7,
-      "title_en": "FPSQ: Flexible and Performant Segmented Queues with Lock-Free and Wait-Free Progress and Two-Level Index Access",
-      "hook": "无锁又无等待，队列还省内存",
-      "title_hook": true,
-      "kw": [],
-      "authors": "Xi Wang, Ruslan Nikolaev",
-      "units": [
-        "Pennsylvania State University"
+      "sid": "2612.14168",
+      "cat": "cs.LG",
+      "score": 98.6,
+      "title_en": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "hook": "给 TPU 内核写 Lean 证明",
+      "title_hook": false,
+      "kw": [
+        "TPU",
+        "Pallas"
       ],
+      "authors": "Tianle Liu, Zeyu Wang, Sihan Liu 等 6 人",
+      "units": [],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Concurrent programming is central to modern language…"
+          "tag": "要点 1",
+          "text": "用 Lean 4 在 Mosaic MLIR 上直接验证 TPU Pallas 内核"
+        },
+        {
+          "tag": "要点 2",
+          "text": "证明分块与片上内存合规、异步 DMA 传输无数据竞争"
+        },
+        {
+          "tag": "要点 3",
+          "text": "对 JAX 参考程序证明功能与数值等价"
         }
       ],
-      "link": "arxiv.org/abs/2612.11697"
+      "link": "arxiv.org/abs/2612.14168"
     },
     {
       "rank": 2,
       "lane": "推荐",
-      "sid": "2612.13254",
-      "cat": "cs.SE",
-      "score": 86.8,
-      "title_en": "SpecBench: Evaluating Coding Agents on Specification-Driven Repository Generation",
-      "hook": "一万六千测试，考智能体写仓库",
+      "sid": "2612.16993",
+      "cat": "cs.AI",
+      "score": 73.0,
+      "title_en": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support…",
+      "hook": "AI 写证明，人来审计",
       "title_hook": false,
       "kw": [
-        "Coding",
-        "Agents"
+        "nano-vLLM"
       ],
-      "authors": "Chuan Xiao, Zhengbo Jiao, Yiming Cheng 等 6 人",
-      "units": [],
+      "authors": "Jun Yang, Wei Zhang, Kexin Pei 等 4 人",
+      "units": [
+        "University of Chicago"
+      ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Coding agents are increasingly expected to build software…"
+          "tag": "要点 1",
+          "text": "人架构、AI 起草、人审计的分工式验证流程"
+        },
+        {
+          "tag": "要点 2",
+          "text": "在 nano-vLLM 上为 Qwen3 混合专家推理补形式化验证"
+        },
+        {
+          "tag": "要点 3",
+          "text": "九个组件的 Verus 合约机器检验，并给出组合定理"
         }
       ],
-      "link": "arxiv.org/abs/2612.13254"
+      "link": "arxiv.org/abs/2612.16993"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.12481",
+      "sid": "2612.15270",
       "cat": "cs.DC",
-      "score": 80.7,
-      "title_en": "Fast Paxos meets Erasure-Codes and Elastic Quorums",
-      "hook": "纠删码进共识，一跳就提交",
+      "score": 69.7,
+      "title_en": "Verifying Distributed Systems with Self-Checking Workloads",
+      "hook": "写测试一样写证明，机器检验",
       "title_hook": false,
       "kw": [],
-      "authors": "Rithwik Kerur, Dahlia Malkhi, Amit Wieder",
+      "authors": "Upamanyu Sharma, Joseph Tassarotti, M. Frans Kaashoek 等 4 人",
       "units": [
-        "University of California, Santa Barbara, Santa Barbara…",
-        "University of California, Santa Barbara, Santa Barbara…",
-        "等 3 家单位"
+        "New York University"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Erasure coding can substantially reduce the bandwidth and…"
+          "tag": "要点 1",
+          "text": "用自检工作负载（SCW）表述分布式系统正确性定理"
+        },
+        {
+          "tag": "要点 2",
+          "text": "写法像端到端测试，却覆盖所有并发交错与故障"
+        },
+        {
+          "tag": "要点 3",
+          "text": "Holt 框架用 AI 智能体自动构造 Go 系统的机器检验证明"
         }
       ],
-      "link": "arxiv.org/abs/2612.12481"
+      "link": "arxiv.org/abs/2612.15270"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.12153",
-      "cat": "cs.LO",
-      "score": 76.5,
-      "title_en": "A Nonstandard Temporal Logic for Continuous-Time Verification",
+      "sid": "2612.14408",
+      "cat": "cs.LG",
+      "score": 67.6,
+      "title_en": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
       "hook": "",
       "title_hook": false,
-      "kw": [],
-      "authors": "Kei Imada, Kazuki Watanabe, Kohei Suenaga 等 4 人",
+      "kw": [
+        "Transformal",
+        "Formal"
+      ],
+      "authors": "Hantao Lou, Zhe Ye, Hao Wang 等 4 人",
       "units": [
-        "Cornell University",
-        "National Institute of Informatics",
-        "等 4 家单位"
+        "University of California, Berkeley"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Programming language researchers have developed a wide…"
+          "tag": "要点 1",
+          "text": "跨证明系统（Coq/Isabelle/Lean）翻译的语义保真难题"
+        },
+        {
+          "tag": "要点 2",
+          "text": "提出反例式保真 CEF：把保真检查归约为找反例"
+        },
+        {
+          "tag": "要点 3",
+          "text": "Transformal 用 LLM 智能体配合四阶段程序分析搜反例"
         }
       ],
-      "link": "arxiv.org/abs/2612.12153"
+      "link": "arxiv.org/abs/2612.14408"
     },
     {
       "rank": 5,
       "lane": "推荐",
-      "sid": "2612.09157",
+      "sid": "2612.15219",
       "cat": "cs.SE",
-      "score": 74.1,
-      "title_en": "Lean Adoption in Engineering Research: A Longitudinal Empirical Study of arXiv Preprints and Formal Proof Artifacts",
+      "score": 66.7,
+      "title_en": "Diffo: Differential Auditing of Formalizations of Code",
       "hook": "",
       "title_hook": false,
-      "kw": [
-        "Proof"
-      ],
-      "authors": "Scott Moeller, Bhaskar Krishnamachari",
-      "units": [
-        "Lean Adoption in Engineering Research",
-        "Viterbi School of Engineering, University of Southern…"
-      ],
+      "kw": [],
+      "authors": "Yifeng He, Yinzhe Zhao, Hao Chen",
+      "units": [],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Mathematical models and proofs underpin much of…"
+          "tag": "要点 1",
+          "text": "『在 Lean 里验证过』不等于程序正确，模型定理未必迁移"
+        },
+        {
+          "tag": "要点 2",
+          "text": "给出定理迁移的三个条件与五个穷尽原因（已机械化）"
+        },
+        {
+          "tag": "要点 3",
+          "text": "调查 279 个 Lean 仓库，仅 7.2% 在共享输入上跑原程序比对"
         }
       ],
-      "link": "arxiv.org/abs/2612.09157"
+      "link": "arxiv.org/abs/2612.15219"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.13607",
-      "cat": "cs.DC",
-      "score": 68.4,
-      "title_en": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+      "sid": "2612.14757",
+      "cat": "cs.PL",
+      "score": 66.6,
+      "title_en": "Ghost: A Formal DSL for Secondary School Geometric Proof",
       "hook": "",
       "title_hook": false,
       "kw": [
-        "Disaggregated",
-        "LLM",
-        "Serving"
+        "Ghost",
+        "DSL"
       ],
-      "authors": "Dongha Yoon, Junesoo Kang, Younghoon Min 等 6 人",
-      "units": [],
+      "authors": "Hwei-Shin Harriman, Quyen Tran, Sam Estep 等 6 人",
+      "units": [
+        "Carnegie Mellon University",
+        "Franklin W. Olin College of Engineering"
+      ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Disaggregated LLM serving improves resource efficiency by…"
+          "tag": "要点 1",
+          "text": "面向中学几何的交互式证明系统 Ghost"
+        },
+        {
+          "tag": "要点 2",
+          "text": "人类可读 DSL，把部分/完整证明状态绑到图形标注"
+        },
+        {
+          "tag": "要点 3",
+          "text": "无坐标检查器基于中学规则，Rocq 证明其可靠性"
         }
       ],
-      "link": "arxiv.org/abs/2612.13607"
+      "link": "arxiv.org/abs/2612.14757"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.12419",
-      "cat": "cs.OS",
-      "score": 67.2,
-      "title_en": "A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge for Cost-Effective Bug Detection",
+      "sid": "2612.14628",
+      "cat": "cs.SE",
+      "score": 61.3,
+      "title_en": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
       "hook": "",
       "title_hook": false,
-      "kw": [
-        "Kernel",
-        "Bug"
-      ],
-      "authors": "Tuo Li, Shi-Min Hu",
+      "kw": [],
+      "authors": "Xiaokun Luan, Xinyi Zheng, Feiran Lei 等 6 人",
       "units": [
-        "Tuo Li and Shi-Min Hu are with the BNRist, Department of…",
-        "Science and Technology, Tsinghua University, Beijing…"
+        "National University of Singapore",
+        "Huazhong University of Science and Technology",
+        "等 3 家单位"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Detecting bugs in the Linux kernel remains challenging.…"
+          "tag": "要点 1",
+          "text": "检查智能体技能包：哪些规则管辖哪些外部动作"
+        },
+        {
+          "tag": "要点 2",
+          "text": "Remit 结合静态分析、大模型与人工复核建规约模型"
+        },
+        {
+          "tag": "要点 3",
+          "text": "20 个真实技能包上准确率 86%，远高于直接读源码"
         }
       ],
-      "link": "arxiv.org/abs/2612.12419"
+      "link": "arxiv.org/abs/2612.14628"
     },
     {
       "rank": 8,
-      "lane": "推荐",
-      "sid": "2612.10037",
+      "lane": "兴趣扩展",
+      "sid": "2612.16181",
       "cat": "cs.LO",
-      "score": 63.6,
-      "title_en": "A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study",
+      "score": 78.0,
+      "title_en": "Vigil: Scalable Deductive Liveness Verification for RTL",
       "hook": "",
       "title_hook": false,
       "kw": [
-        "Temporal"
+        "RTL"
       ],
-      "authors": "Tianxiang Lu, Ralf Kneuper, Ulrich John 等 4 人",
+      "authors": "Jingyu Ke, Boxuan Liang, Jingyang Li 等 4 人",
       "units": [
-        "IU International University of Applied Sciences"
+        "Shanghai Jiao Tong University"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Temporal requirements in data-protection regulations, such…"
+          "tag": "要点 1",
+          "text": "验证 RTL 硬件无界活性，排除死锁、活锁与饥饿"
+        },
+        {
+          "tag": "要点 2",
+          "text": "用确定布尔历史变量把 LTL 规范改写为无记忆反应式"
+        },
+        {
+          "tag": "要点 3",
+          "text": "把任意 LTL 活性验证化为谓词图上的公平坏环消除"
         }
       ],
-      "link": "arxiv.org/abs/2612.10037"
+      "link": "arxiv.org/abs/2612.16181"
     },
     {
       "rank": 9,
       "lane": "兴趣扩展",
-      "sid": "2612.11664",
-      "cat": "cs.LG",
-      "score": 73.8,
-      "title_en": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+      "sid": "2612.14674",
+      "cat": "cs.OS",
+      "score": 76.2,
+      "title_en": "FTCertQOS - A verified operating system for fault-tolerant quantum computers",
       "hook": "",
       "title_hook": false,
-      "kw": [
-        "Anomaly",
-        "Detection"
-      ],
-      "authors": "Jayanth Shreekumar, Sabine Brunswicker",
+      "kw": [],
+      "authors": "John Zhuoyang Ye, Junyi Liu, Xiaodi Wu 等 6 人",
       "units": [
-        "Jayanth Shreekumar’s affiliation is Electrical and…",
-        "Sabine Brunswicker’s affiliation is Polytechnic…"
+        "University of California, Los Angeles",
+        "University of Maryland, College Park",
+        "等 3 家单位"
       ],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Sparse, noisy, and unlabeled data make anomaly detection…"
+          "tag": "要点 1",
+          "text": "容错量子计算机需要既正确又实时的控制系统"
+        },
+        {
+          "tag": "要点 2",
+          "text": "1838 行 C 微内核，Lean 证明无死锁、无饥饿、及时容错"
+        },
+        {
+          "tag": "要点 3",
+          "text": "12,935 次系统调用全部落在证明的延迟界内"
         }
       ],
-      "link": "arxiv.org/abs/2612.11664"
+      "link": "arxiv.org/abs/2612.14674"
     },
     {
       "rank": 10,
       "lane": "兴趣扩展",
-      "sid": "2612.12423",
-      "cat": "cs.LG",
-      "score": 71.5,
-      "title_en": "Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection",
+      "sid": "2612.14961",
+      "cat": "cs.CV",
+      "score": 66.3,
+      "title_en": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
       "hook": "",
       "title_hook": true,
-      "kw": [
-        "Multivariate",
-        "Time",
-        "Series"
+      "kw": [],
+      "authors": "Yuanzhi Wang, Ruiqi Li, Shangquan Sun 等 6 人",
+      "units": [
+        "Nanyang Technological University",
+        "Hyundai-NTU-A*STAR Corporate Lab",
+        "等 3 家单位"
       ],
-      "authors": "Yichun Wang, Minghua Ma, Hang Dong 等 6 人",
-      "units": [],
       "bullets": [
         {
-          "tag": "要点",
-          "text": "Multivariate time series are central to cloud monitoring…"
+          "tag": "要点 1",
+          "text": "工业缺陷样本稀缺，用参考引导生成异常图像"
+        },
+        {
+          "tag": "要点 2",
+          "text": "无需预定义掩码，给参考图与粗略指令即可迁移"
+        },
+        {
+          "tag": "要点 3",
+          "text": "改造预训练编辑模型的训练数据，并建立评测基准"
         }
       ],
-      "link": "arxiv.org/abs/2612.12423"
+      "link": "arxiv.org/abs/2612.14961"
     }
   ]
 }
