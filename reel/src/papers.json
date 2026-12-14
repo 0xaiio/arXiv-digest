@@ -1,10 +1,10 @@
 {
-  "issue": "20261211",
+  "issue": "20261214",
   "range": "2026-12-11 · 回溯 3 天公告批次",
-  "generated": "2026-12-11T21:59:16+08:00",
+  "generated": "2026-12-14T21:42:21+08:00",
   "stats": {
-    "core": 79,
-    "expand": 1235,
+    "core": 85,
+    "expand": 518,
     "rec": 14,
     "exp": 10
   },
@@ -12,318 +12,315 @@
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.14168",
-      "cat": "cs.LG",
-      "score": 98.6,
-      "title_en": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-      "hook": "给 TPU 内核写 Lean 证明",
+      "sid": "2612.17678",
+      "cat": "cs.SE",
+      "score": 77.3,
+      "title_en": "A Formal Embedding for Assessing the Complexity of Model Consistency",
+      "hook": "模型一致性的验证，复杂度可量化",
       "title_hook": false,
       "kw": [
-        "TPU",
-        "Pallas"
+        "Isabelle",
+        "OCL"
       ],
-      "authors": "Tianle Liu, Zeyu Wang, Sihan Liu 等 6 人",
+      "authors": "Romain Pascual, Arne Lange, Michael Kirsten 等 6 人",
       "units": [],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "用 Lean 4 在 Mosaic MLIR 上直接验证 TPU Pallas 内核"
+          "text": "联邦模型共享信息带来冗余，一致性需形式化验证保障"
         },
         {
           "tag": "要点 2",
-          "text": "证明分块与片上内存合规、异步 DMA 传输无数据竞争"
+          "text": "用 Isabelle 高阶逻辑嵌入 OCL 一致性约束"
         },
         {
           "tag": "要点 3",
-          "text": "对 JAX 参考程序证明功能与数值等价"
+          "text": "分析证明义务，找出决定验证复杂度的关键维度"
         }
       ],
-      "link": "arxiv.org/abs/2612.14168"
+      "link": "arxiv.org/abs/2612.17678"
     },
     {
       "rank": 2,
       "lane": "推荐",
-      "sid": "2612.16993",
-      "cat": "cs.AI",
-      "score": 73.0,
-      "title_en": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support…",
-      "hook": "AI 写证明，人来审计",
+      "sid": "2612.17586",
+      "cat": "cs.DC",
+      "score": 68.8,
+      "title_en": "Mallorn: Scale-Invariant Causal Performance Modeling of Cloud Microservices",
+      "hook": "扩容前，先算清延迟怎么变",
       "title_hook": false,
       "kw": [
-        "nano-vLLM"
+        "Mallorn"
       ],
-      "authors": "Jun Yang, Wei Zhang, Kexin Pei 等 4 人",
+      "authors": "Han-Ting Liang, Yinjie Zhao, Ang Li 等 6 人",
       "units": [
-        "University of Chicago"
+        "University of Illinois Urbana-Champaign"
       ],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "人架构、AI 起草、人审计的分工式验证流程"
+          "text": "微服务干预前需预测端到端延迟，关联预测遇干预就失效"
         },
         {
           "tag": "要点 2",
-          "text": "在 nano-vLLM 上为 Qwen3 混合专家推理补形式化验证"
+          "text": "抽取每个服务实例的局部因果机制再组合"
         },
         {
           "tag": "要点 3",
-          "text": "九个组件的 Verus 合约机器检验，并给出组合定理"
+          "text": "机制跨部署复用，小规模数据训练即可预测大规模系统"
         }
       ],
-      "link": "arxiv.org/abs/2612.16993"
+      "link": "arxiv.org/abs/2612.17586"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.15270",
+      "sid": "2612.17672",
       "cat": "cs.DC",
-      "score": 69.7,
-      "title_en": "Verifying Distributed Systems with Self-Checking Workloads",
-      "hook": "写测试一样写证明，机器检验",
+      "score": 68.2,
+      "title_en": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+      "hook": "优化过的分布式系统，也能证明对",
       "title_hook": false,
-      "kw": [],
-      "authors": "Upamanyu Sharma, Joseph Tassarotti, M. Frans Kaashoek 等 4 人",
+      "kw": [
+        "ReFlex",
+        "Rust"
+      ],
+      "authors": "Zihao Zhang, Zeyu Yang, Omar Chowdhury 等 5 人",
       "units": [
-        "New York University"
+        "Stony Brook University",
+        "University of Illinois Urbana-Champaign"
       ],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "用自检工作负载（SCW）表述分布式系统正确性定理"
+          "text": "状态机精化是验证分布式系统的经典方法"
         },
         {
           "tag": "要点 2",
-          "text": "写法像端到端测试，却覆盖所有并发交错与故障"
+          "text": "批处理、流水线、异步 IO 打破实现与规约的结构对应"
         },
         {
           "tag": "要点 3",
-          "text": "Holt 框架用 AI 智能体自动构造 Go 系统的机器检验证明"
+          "text": "用幽灵日志记录语义效果，证明优化实现精化规约"
         }
       ],
-      "link": "arxiv.org/abs/2612.15270"
+      "link": "arxiv.org/abs/2612.17672"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.14408",
-      "cat": "cs.LG",
-      "score": 67.6,
-      "title_en": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
-      "hook": "",
+      "sid": "2612.15803",
+      "cat": "cs.DC",
+      "score": 63.1,
+      "title_en": "vCheck: Formally Verified Checkpointing for LLM Training",
+      "hook": "大模型训练存档，错误不再静默",
       "title_hook": false,
       "kw": [
-        "Transformal",
-        "Formal"
+        "vCheck"
       ],
-      "authors": "Hantao Lou, Zhe Ye, Hao Wang 等 4 人",
-      "units": [
-        "University of California, Berkeley"
-      ],
-      "bullets": [
-        {
-          "tag": "要点 1",
-          "text": "跨证明系统（Coq/Isabelle/Lean）翻译的语义保真难题"
-        },
-        {
-          "tag": "要点 2",
-          "text": "提出反例式保真 CEF：把保真检查归约为找反例"
-        },
-        {
-          "tag": "要点 3",
-          "text": "Transformal 用 LLM 智能体配合四阶段程序分析搜反例"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.14408"
-    },
-    {
-      "rank": 5,
-      "lane": "推荐",
-      "sid": "2612.15219",
-      "cat": "cs.SE",
-      "score": 66.7,
-      "title_en": "Diffo: Differential Auditing of Formalizations of Code",
-      "hook": "",
-      "title_hook": false,
-      "kw": [],
-      "authors": "Yifeng He, Yinzhe Zhao, Hao Chen",
+      "authors": "Qinyu Xu, Jinkun Geng, Weiyang Wang 等 4 人",
       "units": [],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "『在 Lean 里验证过』不等于程序正确，模型定理未必迁移"
+          "text": "大规模训练频繁异步存档，并发是 bug 藏身处"
         },
         {
           "tag": "要点 2",
-          "text": "给出定理迁移的三个条件与五个穷尽原因（已机械化）"
+          "text": "错误存档恢复不报错，模型在错权重上静默训练"
         },
         {
           "tag": "要点 3",
-          "text": "调查 279 个 Lean 仓库，仅 7.2% 在共享输入上跑原程序比对"
+          "text": "首个形式化验证的异步检查点，把高效设计纳入证明"
         }
       ],
-      "link": "arxiv.org/abs/2612.15219"
+      "link": "arxiv.org/abs/2612.15803"
+    },
+    {
+      "rank": 5,
+      "lane": "推荐",
+      "sid": "2612.15770",
+      "cat": "cs.LO",
+      "score": 62.1,
+      "title_en": "Abstract Interpretation for Linear Temporal Logic Semantics: Syntax-Directed Congruences for Temporal Verification",
+      "hook": "时序逻辑验证，找到可判定商",
+      "title_hook": false,
+      "kw": [
+        "LTL"
+      ],
+      "authors": "Zayn Wang, Patrick Cousot",
+      "units": [
+        "New York University",
+        "Courant Institute, New York University"
+      ],
+      "bullets": [
+        {
+          "tag": "要点 1",
+          "text": "从线性时序逻辑公式直接构造有限指数同余"
+        },
+        {
+          "tag": "要点 2",
+          "text": "新规则记录后缀类首次出现，支持等价块替换"
+        },
+        {
+          "tag": "要点 3",
+          "text": "闭合对给出可靠终止的区间分析，细化商消除伪反例"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.15770"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.14757",
-      "cat": "cs.PL",
-      "score": 66.6,
-      "title_en": "Ghost: A Formal DSL for Secondary School Geometric Proof",
-      "hook": "",
+      "sid": "2612.18116",
+      "cat": "cs.CL",
+      "score": 60.5,
+      "title_en": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
+      "hook": "数字对不代表句子对，新法管整句",
       "title_hook": false,
-      "kw": [
-        "Ghost",
-        "DSL"
-      ],
-      "authors": "Hwei-Shin Harriman, Quyen Tran, Sam Estep 等 6 人",
+      "kw": [],
+      "authors": "Aivin V. Solatorio, Rafael Macalaba",
       "units": [
-        "Carnegie Mellon University",
-        "Franklin W. Olin College of Engineering"
+        "Development Data Group",
+        "Office of the World Bank Group Chief Statistician"
       ],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "面向中学几何的交互式证明系统 Ghost"
+          "text": "已有方法只验证数字，句子仍可能说错国家或方向"
         },
         {
           "tag": "要点 2",
-          "text": "人类可读 DSL，把部分/完整证明状态绑到图形标注"
+          "text": "让模型写声明框架，事实词换成对权威记录的引用"
         },
         {
           "tag": "要点 3",
-          "text": "无坐标检查器基于中学规则，Rocq 证明其可靠性"
+          "text": "五项机械检查通过才接受，无需模型调用可流式处理"
         }
       ],
-      "link": "arxiv.org/abs/2612.14757"
+      "link": "arxiv.org/abs/2612.18116"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.14628",
+      "sid": "2612.18879",
       "cat": "cs.SE",
-      "score": 61.3,
-      "title_en": "Which Rules Govern Which Actions: Specification Modeling of Agent Skills",
-      "hook": "",
+      "score": 58.6,
+      "title_en": "Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)",
+      "hook": "只记控制流，不碰内存隐私",
       "title_hook": false,
       "kw": [],
-      "authors": "Xiaokun Luan, Xinyi Zheng, Feiran Lei 等 6 人",
+      "authors": "Lukas Grätz, Reiner Hähnle",
       "units": [
-        "National University of Singapore",
-        "Huazhong University of Science and Technology",
-        "等 3 家单位"
+        "Technical University of Darmstadt"
       ],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "检查智能体技能包：哪些规则管辖哪些外部动作"
+          "text": "控制流轨迹比内存轨迹高效，且不泄露输入数据隐私"
         },
         {
           "tag": "要点 2",
-          "text": "Remit 结合静态分析、大模型与人工复核建规约模型"
+          "text": "首次在用户侧记录源码级控制流轨迹，开销极低"
         },
         {
           "tag": "要点 3",
-          "text": "20 个真实技能包上准确率 86%，远高于直接读源码"
+          "text": "用轨迹引导符号执行，打通调试、测试与验证"
         }
       ],
-      "link": "arxiv.org/abs/2612.14628"
+      "link": "arxiv.org/abs/2612.18879"
     },
     {
       "rank": 8,
-      "lane": "兴趣扩展",
-      "sid": "2612.16181",
-      "cat": "cs.LO",
-      "score": 78.0,
-      "title_en": "Vigil: Scalable Deductive Liveness Verification for RTL",
-      "hook": "",
-      "title_hook": false,
-      "kw": [
-        "RTL"
-      ],
-      "authors": "Jingyu Ke, Boxuan Liang, Jingyang Li 等 4 人",
-      "units": [
-        "Shanghai Jiao Tong University"
-      ],
+      "lane": "推荐",
+      "sid": "2612.18931",
+      "cat": "cs.DC",
+      "score": 56.0,
+      "title_en": "A Faster Universal Construction of Detectable Read-Modify-Write Objects for Persistent Memory",
+      "hook": "硬件事务内存，让持久对象更快",
+      "title_hook": true,
+      "kw": [],
+      "authors": "Kahbod Aeini, Brianna Wang, Wojciech Golab 等 4 人",
+      "units": [],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "验证 RTL 硬件无界活性，排除死锁、活锁与饥饿"
+          "text": "持久内存与分离式架构带来崩溃一致性新挑战"
         },
         {
           "tag": "要点 2",
-          "text": "用确定布尔历史变量把 LTL 规范改写为无记忆反应式"
+          "text": "在锁式通用构造上叠加硬件事务内存快路径"
         },
         {
           "tag": "要点 3",
-          "text": "把任意 LTL 活性验证化为谓词图上的公平坏环消除"
+          "text": "实验显示可检测的读改写对象构建更快"
         }
       ],
-      "link": "arxiv.org/abs/2612.16181"
+      "link": "arxiv.org/abs/2612.18931"
     },
     {
       "rank": 9,
       "lane": "兴趣扩展",
-      "sid": "2612.14674",
-      "cat": "cs.OS",
-      "score": 76.2,
-      "title_en": "FTCertQOS - A verified operating system for fault-tolerant quantum computers",
-      "hook": "",
+      "sid": "2612.18509",
+      "cat": "cs.AR",
+      "score": 72.7,
+      "title_en": "Quality-Aware Formal Verification of LLM-Generated RTL Assertions",
+      "hook": "能通过的断言，不等于好断言",
       "title_hook": false,
-      "kw": [],
-      "authors": "John Zhuoyang Ye, Junyi Liu, Xiaodi Wu 等 6 人",
+      "kw": [
+        "RTL"
+      ],
+      "authors": "Ramesh Krishnamurthy, Danial Chitnis, Themis Prodromakis",
       "units": [
-        "University of California, Los Angeles",
-        "University of Maryland, College Park",
-        "等 3 家单位"
+        "The authors are with the School of Engineering, The…"
       ],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "容错量子计算机需要既正确又实时的控制系统"
+          "text": "形式检查通过不代表断言抓住了设计意图"
         },
         {
           "tag": "要点 2",
-          "text": "1838 行 C 微内核，Lean 证明无死锁、无饥饿、及时容错"
+          "text": "变异测试找覆盖缺口，RTL 结构提前推荐求解器"
         },
         {
           "tag": "要点 3",
-          "text": "12,935 次系统调用全部落在证明的延迟界内"
+          "text": "检查失败时模型解释失败轨迹，工程师核对证据"
         }
       ],
-      "link": "arxiv.org/abs/2612.14674"
+      "link": "arxiv.org/abs/2612.18509"
     },
     {
       "rank": 10,
       "lane": "兴趣扩展",
-      "sid": "2612.14961",
-      "cat": "cs.CV",
-      "score": 66.3,
-      "title_en": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
-      "hook": "",
-      "title_hook": true,
-      "kw": [],
-      "authors": "Yuanzhi Wang, Ruiqi Li, Shangquan Sun 等 6 人",
+      "sid": "2612.18011",
+      "cat": "cs.OS",
+      "score": 70.6,
+      "title_en": "Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents",
+      "hook": "智能体崩溃一致性，首次系统测",
+      "title_hook": false,
+      "kw": [
+        "LLM"
+      ],
+      "authors": "Kangqi Zhang, Wentao Ni, Hejia Zhang 等 5 人",
       "units": [
-        "Nanyang Technological University",
-        "Hyundai-NTU-A*STAR Corporate Lab",
-        "等 3 家单位"
+        "University of California, San Diego"
       ],
       "bullets": [
         {
           "tag": "要点 1",
-          "text": "工业缺陷样本稀缺，用参考引导生成异常图像"
+          "text": "智能体每任务临时拼写流程，崩溃后果无人研究"
         },
         {
           "tag": "要点 2",
-          "text": "无需预定义掩码，给参考图与粗略指令即可迁移"
+          "text": "传统检查器缺少智能体负载语义，状态空间太大"
         },
         {
           "tag": "要点 3",
-          "text": "改造预训练编辑模型的训练数据，并建立评测基准"
+          "text": "跨层追踪执行，系统测智能体负载的崩溃一致性"
         }
       ],
-      "link": "arxiv.org/abs/2612.14961"
+      "link": "arxiv.org/abs/2612.18011"
     }
   ]
 }
