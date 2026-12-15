@@ -1,10 +1,10 @@
 {
-  "issue": "20261214",
-  "range": "2026-12-11 · 回溯 3 天公告批次",
-  "generated": "2026-12-14T21:42:21+08:00",
+  "issue": "20261215",
+  "range": "2026-12-14 · 回溯 3 天公告批次",
+  "generated": "2026-12-15T21:41:30+08:00",
   "stats": {
-    "core": 85,
-    "expand": 518,
+    "core": 146,
+    "expand": 865,
     "rec": 14,
     "exp": 10
   },
@@ -12,315 +12,332 @@
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.17678",
-      "cat": "cs.SE",
-      "score": 77.3,
-      "title_en": "A Formal Embedding for Assessing the Complexity of Model Consistency",
-      "hook": "模型一致性的验证，复杂度可量化",
+      "sid": "2612.20562",
+      "cat": "cs.DC",
+      "score": 99.9,
+      "title_en": "Continuous Formal Verification of Control Planes in Reinforcement Learning Systems",
+      "hook": "103 个控制面缺陷",
       "title_hook": false,
       "kw": [
-        "Isabelle",
-        "OCL"
+        "Lean",
+        "RL"
       ],
-      "authors": "Romain Pascual, Arne Lange, Michael Kirsten 等 6 人",
-      "units": [],
+      "authors": "Zhenyuan Zhou, Ao Zhou, Tong Qiao 等 6 人",
+      "units": [
+        "Beihang University Infinigence AI Tsinghua University"
+      ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "联邦模型共享信息带来冗余，一致性需形式化验证保障"
+          "tag": "背景",
+          "text": "强化学习系统的控制面逻辑与数据面紧耦合，修改后难以验证"
         },
         {
-          "tag": "要点 2",
-          "text": "用 Isabelle 高阶逻辑嵌入 OCL 一致性约束"
+          "tag": "方法",
+          "text": "从声明式规约生成并发约束、可执行控制面与 Lean 4 模型"
         },
         {
-          "tag": "要点 3",
-          "text": "分析证明义务，找出决定验证复杂度的关键维度"
+          "tag": "结果",
+          "text": "覆盖约九成历史问题，发现 103 个未报告缺陷，控制开销低于万分之一"
         }
       ],
-      "link": "arxiv.org/abs/2612.17678"
+      "link": "arxiv.org/abs/2612.20562"
     },
     {
       "rank": 2,
       "lane": "推荐",
-      "sid": "2612.17586",
-      "cat": "cs.DC",
-      "score": 68.8,
-      "title_en": "Mallorn: Scale-Invariant Causal Performance Modeling of Cloud Microservices",
-      "hook": "扩容前，先算清延迟怎么变",
+      "sid": "2612.22330",
+      "cat": "cs.PL",
+      "score": 90.6,
+      "title_en": "Efficient Multi-modal Verification of Distributed Protocols",
+      "hook": "共识证明，也能查活性",
       "title_hook": false,
       "kw": [
-        "Mallorn"
+        "Lean",
+        "Veil"
       ],
-      "authors": "Han-Ting Liang, Yinjie Zhao, Ang Li 等 6 人",
+      "authors": "Yueyang Feng, Qiyuan Zhao, Dipesh Kafle 等 6 人",
       "units": [
-        "University of Illinois Urbana-Champaign"
+        "National University of Singapore"
       ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "微服务干预前需预测端到端延迟，关联预测遇干预就失效"
+          "tag": "背景",
+          "text": "传统分布式协议验证耗时数月，大模型又常给出慢而不确定的反馈"
         },
         {
-          "tag": "要点 2",
-          "text": "抽取每个服务实例的局部因果机制再组合"
+          "tag": "方法",
+          "text": "融合动态验证、SMT 自动化和 Lean 交互证明，并加入时序证明模式"
         },
         {
-          "tag": "要点 3",
-          "text": "机制跨部署复用，小规模数据训练即可预测大规模系统"
+          "tag": "结果",
+          "text": "以更低成本完成更多安全与活性任务，发现三个未知性质违例"
         }
       ],
-      "link": "arxiv.org/abs/2612.17586"
+      "link": "arxiv.org/abs/2612.22330"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.17672",
-      "cat": "cs.DC",
-      "score": 68.2,
-      "title_en": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
-      "hook": "优化过的分布式系统，也能证明对",
+      "sid": "2612.21227",
+      "cat": "cs.DB",
+      "score": 89.6,
+      "title_en": "Fractal: Navigating the LABS Trade-off in Branchable Databases with CXL Shared Memory",
+      "hook": "数据库开分支，不再三选一",
       "title_hook": false,
       "kw": [
-        "ReFlex",
-        "Rust"
+        "CXL",
+        "Fractal"
       ],
-      "authors": "Zihao Zhang, Zeyu Yang, Omar Chowdhury 等 5 人",
+      "authors": "Jiyu Hu, Kiran Hombal, Shreesha G. Bhat 等 5 人",
       "units": [
-        "Stony Brook University",
-        "University of Illinois Urbana-Champaign"
+        "Fractal: Navigating the LABS Trade-off in Branchable…",
+        "University of Illinois Urbana-Champaign",
+        "等 3 家单位"
       ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "状态机精化是验证分布式系统的经典方法"
+          "tag": "背景",
+          "text": "可分支数据库难以同时兼顾规模、访问延迟与分支创建延迟"
         },
         {
-          "tag": "要点 2",
-          "text": "批处理、流水线、异步 IO 打破实现与规约的结构对应"
+          "tag": "方法",
+          "text": "所有分支共享 CXL 内存数据，并用分支点一致性避免访问时的一致性开销"
         },
         {
-          "tag": "要点 3",
-          "text": "用幽灵日志记录语义效果，证明优化实现精化规约"
+          "tag": "结果",
+          "text": "首个共享全部分支数据的 CXL 可分支数据库，取得更优权衡"
         }
       ],
-      "link": "arxiv.org/abs/2612.17672"
+      "link": "arxiv.org/abs/2612.21227"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.15803",
+      "sid": "2612.21384",
       "cat": "cs.DC",
-      "score": 63.1,
-      "title_en": "vCheck: Formally Verified Checkpointing for LLM Training",
-      "hook": "大模型训练存档，错误不再静默",
-      "title_hook": false,
+      "score": 82.4,
+      "title_en": "PDCC: Deterministic Concurrency Control Without Prior Knowledge of Transaction Read-Write Sets",
+      "hook": "并发控制吞吐提升 14.4 倍",
+      "title_hook": true,
       "kw": [
-        "vCheck"
+        "PDCC",
+        "ChainMaker"
       ],
-      "authors": "Qinyu Xu, Jinkun Geng, Weiyang Wang 等 4 人",
-      "units": [],
+      "authors": "Denglong Li, Gerui Wang, Tian Guan 等 4 人",
+      "units": [
+        "Beijing Academy of Blockchain and Edge Computing",
+        "Tsinghua Shenzhen International Graduate School…"
+      ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "大规模训练频繁异步存档，并发是 bug 藏身处"
+          "tag": "背景",
+          "text": "确定性并发控制通常需要预先知道事务读写集，高竞争下还容易中止"
         },
         {
-          "tag": "要点 2",
-          "text": "错误存档恢复不报错，模型在错权重上静默训练"
+          "tag": "方法",
+          "text": "结合写后读冲突检测、轻量再验证、写写冲突处理与动态批处理"
         },
         {
-          "tag": "要点 3",
-          "text": "首个形式化验证的异步检查点，把高效设计纳入证明"
+          "tag": "结果",
+          "text": "在 SmallBank 与 YCSB 上较 Aria 最高提升 14.4 倍吞吐"
         }
       ],
-      "link": "arxiv.org/abs/2612.15803"
+      "link": "arxiv.org/abs/2612.21384"
     },
     {
       "rank": 5,
       "lane": "推荐",
-      "sid": "2612.15770",
-      "cat": "cs.LO",
-      "score": 62.1,
-      "title_en": "Abstract Interpretation for Linear Temporal Logic Semantics: Syntax-Directed Congruences for Temporal Verification",
-      "hook": "时序逻辑验证，找到可判定商",
+      "sid": "2612.19713",
+      "cat": "cs.PL",
+      "score": 81.6,
+      "title_en": "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement",
+      "hook": "认证编译器，提速 1.58 倍",
       "title_hook": false,
       "kw": [
-        "LTL"
+        "VessaCC",
+        "Lean"
       ],
-      "authors": "Zayn Wang, Patrick Cousot",
+      "authors": "Feiyang Chen, Cong Wang, Fan Long 等 4 人",
       "units": [
-        "New York University",
-        "Courant Institute, New York University"
+        "Shanghai Jiao Tong University",
+        "University of Toronto"
       ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "从线性时序逻辑公式直接构造有限指数同余"
+          "tag": "背景",
+          "text": "经过形式认证的编译器长期因性能落后于 Clang 等未验证优化器"
         },
         {
-          "tag": "要点 2",
-          "text": "新规则记录后缀类首次出现，支持等价块替换"
+          "tag": "方法",
+          "text": "用带类型的静态单赋值中间表示替换后端阶段，并迁移 LLVM 优化"
         },
         {
-          "tag": "要点 3",
-          "text": "闭合对给出可靠终止的区间分析，细化商消除伪反例"
+          "tag": "结果",
+          "text": "相对 CompCert 几何平均提速 1.58 倍，中端优化接近 LLVM"
         }
       ],
-      "link": "arxiv.org/abs/2612.15770"
+      "link": "arxiv.org/abs/2612.19713"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.18116",
-      "cat": "cs.CL",
-      "score": 60.5,
-      "title_en": "Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements",
-      "hook": "数字对不代表句子对，新法管整句",
+      "sid": "2612.19763",
+      "cat": "cs.PL",
+      "score": 77.3,
+      "title_en": "Leanified Hoare Logic",
+      "hook": "哪种证明方法，最省智能体",
       "title_hook": false,
-      "kw": [],
-      "authors": "Aivin V. Solatorio, Rafael Macalaba",
+      "kw": [
+        "Lean",
+        "Hoare"
+      ],
+      "authors": "David Pichardie, Azalea Raad, Sacha-Élie Ayoun 等 6 人",
       "units": [
-        "Development Data Group",
-        "Office of the World Bank Group Chief Statistician"
+        "Meta Superintelligence Labs"
       ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "已有方法只验证数字，句子仍可能说错国家或方向"
+          "tag": "问题",
+          "text": "程序证明对任意输入成立，比测试更强，但证明方法影响智能体难度"
         },
         {
-          "tag": "要点 2",
-          "text": "让模型写声明框架，事实词换成对权威记录的引用"
+          "tag": "方法",
+          "text": "把霍尔逻辑嵌入 Lean，比较操作语义、最弱前条件与验证条件生成"
         },
         {
-          "tag": "要点 3",
-          "text": "五项机械检查通过才接受，无需模型调用可流式处理"
+          "tag": "结果",
+          "text": "在三个基准族上做初步实验，智能体始终只是不受信任的助手"
         }
       ],
-      "link": "arxiv.org/abs/2612.18116"
+      "link": "arxiv.org/abs/2612.19763"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.18879",
-      "cat": "cs.SE",
-      "score": 58.6,
-      "title_en": "Control Flow Trace Recording for Debugging, Testing, and Partial Verification (extended version)",
-      "hook": "只记控制流，不碰内存隐私",
+      "sid": "2612.22346",
+      "cat": "cs.LO",
+      "score": 73.5,
+      "title_en": "Formal Modeling and Verification of BEEFY, a Protocol for Supporting Light Clients",
+      "hook": "轻客户端协议，查出死锁",
       "title_hook": false,
-      "kw": [],
-      "authors": "Lukas Grätz, Reiner Hähnle",
-      "units": [
-        "Technical University of Darmstadt"
+      "kw": [
+        "TLA+",
+        "BEEFY"
       ],
+      "authors": "Daniel O. Dirdal, Leander Jehl, Bhargav Nagaraja Bhatt 等 5 人",
+      "units": [],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "控制流轨迹比内存轨迹高效，且不泄露输入数据隐私"
+          "tag": "背景",
+          "text": "轻客户端无法验证每个区块，需要简洁的最终性证明来跟随链"
         },
         {
-          "tag": "要点 2",
-          "text": "首次在用户侧记录源码级控制流轨迹，开销极低"
+          "tag": "方法",
+          "text": "用 TLA+ 规约 BEEFY，经模型检查后用定理证明系统覆盖全部参数"
         },
         {
-          "tag": "要点 3",
-          "text": "用轨迹引导符号执行，打通调试、测试与验证"
+          "tag": "边界",
+          "text": "非同步下坏验证者可让证明无限落后，轻客户端可能看到陈旧状态"
         }
       ],
-      "link": "arxiv.org/abs/2612.18879"
+      "link": "arxiv.org/abs/2612.22346"
     },
     {
       "rank": 8,
       "lane": "推荐",
-      "sid": "2612.18931",
-      "cat": "cs.DC",
-      "score": 56.0,
-      "title_en": "A Faster Universal Construction of Detectable Read-Modify-Write Objects for Persistent Memory",
-      "hook": "硬件事务内存，让持久对象更快",
-      "title_hook": true,
-      "kw": [],
-      "authors": "Kahbod Aeini, Brianna Wang, Wojciech Golab 等 4 人",
-      "units": [],
+      "sid": "2612.20362",
+      "cat": "cs.LO",
+      "score": 67.3,
+      "title_en": "Kurt Proof Language: Made for Human Understanding and Automated Checking, with Ten Open Problems",
+      "hook": "381 条公理，证明 380 条",
+      "title_hook": false,
+      "kw": [
+        "Kurt",
+        "Lean"
+      ],
+      "authors": "Stefan Harmeling",
+      "units": [
+        "TU Dortmund University / Lamarr Institute for Machine…"
+      ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "持久内存与分离式架构带来崩溃一致性新挑战"
+          "tag": "理念",
+          "text": "证明不仅要可自动检查，还要让人能逐步读懂论证结构"
         },
         {
-          "tag": "要点 2",
-          "text": "在锁式通用构造上叠加硬件事务内存快路径"
+          "tag": "方法",
+          "text": "每行一个断言，用缩进表达假设、分支和见证，独立内核复核证书"
         },
         {
-          "tag": "要点 3",
-          "text": "实验显示可检测的读改写对象构建更快"
+          "tag": "结果",
+          "text": "标准理论中 381 条公理已有 380 条在 Lean 加 Mathlib 中获证"
         }
       ],
-      "link": "arxiv.org/abs/2612.18931"
+      "link": "arxiv.org/abs/2612.20362"
     },
     {
       "rank": 9,
       "lane": "兴趣扩展",
-      "sid": "2612.18509",
-      "cat": "cs.AR",
-      "score": 72.7,
-      "title_en": "Quality-Aware Formal Verification of LLM-Generated RTL Assertions",
-      "hook": "能通过的断言，不等于好断言",
+      "sid": "2612.21296",
+      "cat": "cs.AI",
+      "score": 90.9,
+      "title_en": "QuorumGuard: Architecture, Verification, and Governance for Asynchronous Multi-Agent Consensus in Autonomous Systems",
+      "hook": "共识准确率，翻到 72%",
       "title_hook": false,
       "kw": [
-        "RTL"
+        "QuorumGuard"
       ],
-      "authors": "Ramesh Krishnamurthy, Danial Chitnis, Themis Prodromakis",
+      "authors": "Mohammed Kamran Syed, Anudeep Rentala, Somesh Rahul 等 5 人",
       "units": [
-        "The authors are with the School of Engineering, The…"
+        "IEEE Independent Researcher, Mountain House",
+        "IEEE Independent Researcher"
       ],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "形式检查通过不代表断言抓住了设计意图"
+          "tag": "问题",
+          "text": "快而不可靠的智能体答案先返回，静态法定人数会放大错误共识"
         },
         {
-          "tag": "要点 2",
-          "text": "变异测试找覆盖缺口，RTL 结构提前推荐求解器"
+          "tag": "方法",
+          "text": "结合语义熵检查、来源图去重与异议优先调度"
         },
         {
-          "tag": "要点 3",
-          "text": "检查失败时模型解释失败轨迹，工程师核对证据"
+          "tag": "结果",
+          "text": "联合准确率由 28% 升至 72%，P95 延迟降至约三分之一"
         }
       ],
-      "link": "arxiv.org/abs/2612.18509"
+      "link": "arxiv.org/abs/2612.21296"
     },
     {
       "rank": 10,
       "lane": "兴趣扩展",
-      "sid": "2612.18011",
-      "cat": "cs.OS",
-      "score": 70.6,
-      "title_en": "Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents",
-      "hook": "智能体崩溃一致性，首次系统测",
+      "sid": "2612.19369",
+      "cat": "cs.LO",
+      "score": 89.1,
+      "title_en": "How Much Can You Trust a Lean 4 Hardware Proof? Trust Boundaries, Ecosystem Audit, and Certificate-Checking Costs",
+      "hook": "硬件证明，信任边界在哪",
       "title_hook": false,
       "kw": [
-        "LLM"
+        "Lean",
+        "Trust"
       ],
-      "authors": "Kangqi Zhang, Wentao Ni, Hejia Zhang 等 5 人",
-      "units": [
-        "University of California, San Diego"
-      ],
+      "authors": "Yasir Mahmud",
+      "units": [],
       "bullets": [
         {
-          "tag": "要点 1",
-          "text": "智能体每任务临时拼写流程，崩溃后果无人研究"
+          "tag": "问题",
+          "text": "Lean 构建成功只说明定理成立，不说明它描述了真实硬件"
         },
         {
-          "tag": "要点 2",
-          "text": "传统检查器缺少智能体负载语义，状态空间太大"
+          "tag": "审计",
+          "text": "回放三十二项研究的 14294 条定理，发现 admitted 与空文件检查"
         },
         {
-          "tag": "要点 3",
-          "text": "跨层追踪执行，系统测智能体负载的崩溃一致性"
+          "tag": "结论",
+          "text": "没有受审项目的核心结论同时经过内核检查且直接对应硬件产物"
         }
       ],
-      "link": "arxiv.org/abs/2612.18011"
+      "link": "arxiv.org/abs/2612.19369"
     }
   ]
 }
