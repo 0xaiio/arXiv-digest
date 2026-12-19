@@ -5,101 +5,101 @@
     "intro": {
       "id": "intro",
       "file": "audio/intro.mp3",
-      "seconds": 3.94,
-      "rate": "+17%",
-      "chars": 20,
-      "mean_db": -18.9,
+      "seconds": 3.91,
+      "rate": "+8%",
+      "chars": 18,
+      "mean_db": -18.7,
       "sid": null
     },
     "paper1": {
       "id": "paper1",
       "file": "audio/p1.mp3",
       "seconds": 18.58,
-      "rate": "+9%",
-      "chars": 103,
-      "mean_db": -18.5,
-      "sid": "2612.24719"
+      "rate": "+6%",
+      "chars": 100,
+      "mean_db": -18.3,
+      "sid": "2612.25460"
     },
     "paper2": {
       "id": "paper2",
       "file": "audio/p2.mp3",
-      "seconds": 18.65,
-      "rate": "+20%",
-      "chars": 118,
+      "seconds": 18.7,
+      "rate": "+25%",
+      "chars": 111,
       "mean_db": -17.9,
-      "sid": "2612.23928"
+      "sid": "2612.27553"
     },
     "paper3": {
       "id": "paper3",
       "file": "audio/p3.mp3",
-      "seconds": 18.96,
-      "rate": "+25%",
-      "chars": 128,
-      "mean_db": -18.2,
-      "sid": "2612.24169"
+      "seconds": 18.65,
+      "rate": "+22%",
+      "chars": 117,
+      "mean_db": -17.5,
+      "sid": "2612.25710"
     },
     "paper4": {
       "id": "paper4",
       "file": "audio/p4.mp3",
-      "seconds": 18.72,
-      "rate": "+15%",
-      "chars": 121,
-      "mean_db": -17.8,
-      "sid": "2612.25012"
+      "seconds": 18.74,
+      "rate": "+25%",
+      "chars": 112,
+      "mean_db": -17.6,
+      "sid": "2612.28108"
     },
     "paper5": {
       "id": "paper5",
       "file": "audio/p5.mp3",
-      "seconds": 18.67,
-      "rate": "+13%",
-      "chars": 106,
-      "mean_db": -18.0,
-      "sid": "2612.24808"
+      "seconds": 18.6,
+      "rate": "+25%",
+      "chars": 105,
+      "mean_db": -18.2,
+      "sid": "2612.27919"
     },
     "paper6": {
       "id": "paper6",
       "file": "audio/p6.mp3",
-      "seconds": 18.7,
-      "rate": "+22%",
-      "chars": 116,
-      "mean_db": -17.9,
-      "sid": "2612.23339"
+      "seconds": 18.89,
+      "rate": "+25%",
+      "chars": 110,
+      "mean_db": -18.2,
+      "sid": "2612.29125"
     },
     "paper7": {
       "id": "paper7",
       "file": "audio/p7.mp3",
-      "seconds": 18.65,
-      "rate": "+22%",
-      "chars": 136,
-      "mean_db": -18.2,
-      "sid": "2612.23840"
+      "seconds": 18.55,
+      "rate": "+18%",
+      "chars": 111,
+      "mean_db": -18.4,
+      "sid": "2612.28652"
     },
     "paper8": {
       "id": "paper8",
       "file": "audio/p8.mp3",
-      "seconds": 18.62,
-      "rate": "+14%",
-      "chars": 116,
-      "mean_db": -17.8,
-      "sid": "2612.25078"
+      "seconds": 18.67,
+      "rate": "+19%",
+      "chars": 111,
+      "mean_db": -18.2,
+      "sid": "2612.27544"
     },
     "paper9": {
       "id": "paper9",
       "file": "audio/p9.mp3",
-      "seconds": 18.58,
-      "rate": "+5%",
-      "chars": 127,
-      "mean_db": -18.4,
-      "sid": "2612.23724"
+      "seconds": 18.84,
+      "rate": "+25%",
+      "chars": 111,
+      "mean_db": -18.3,
+      "sid": "2612.28670"
     },
     "paper10": {
       "id": "paper10",
       "file": "audio/p10.mp3",
-      "seconds": 18.98,
-      "rate": "+25%",
-      "chars": 126,
-      "mean_db": -17.8,
-      "sid": "2612.23709"
+      "seconds": 18.65,
+      "rate": "+24%",
+      "chars": 108,
+      "mean_db": -17.9,
+      "sid": "2612.27492"
     },
     "outro": {
       "id": "outro",
@@ -107,7 +107,7 @@
       "seconds": 3.91,
       "rate": "+12%",
       "chars": 18,
-      "mean_db": -17.4,
+      "mean_db": -17.5,
       "sid": null
     }
   }
