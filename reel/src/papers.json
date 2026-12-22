@@ -1,352 +1,351 @@
 {
-  "issue": "20261219",
-  "range": "2026-12-17 · 回溯 3 天公告批次",
-  "generated": "2026-12-19T11:57:51+08:00",
+  "issue": "20261222",
+  "range": "2026-12-19 · 回溯 3 天公告批次",
+  "generated": "2026-12-22T13:14:14+08:00",
   "stats": {
-    "core": 154,
-    "expand": 864,
+    "core": 30,
+    "expand": 0,
     "rec": 14,
-    "exp": 10
+    "exp": 0
   },
   "papers": [
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.25460",
-      "cat": "cs.DC",
-      "score": 84.2,
-      "title_en": "Wait-Free Solvability of General Tasks and a New Proof of the Renaming Dichotomy",
-      "hook": "重命名能否解，就看素数幂",
-      "title_hook": true,
+      "sid": "2612.31443",
+      "cat": "cs.DB",
+      "score": 60.3,
+      "title_en": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
+      "hook": "边缘查询放哪，一个目录说了算",
+      "title_hook": false,
       "kw": [
-        "无等待",
-        "素数幂",
-        "重命名"
+        "边缘数据库",
+        "查询放置",
+        "目录"
       ],
-      "authors": "Hagit Attiya, Ami Paz",
+      "authors": "Denys Tsomenko, Taras Panchenko",
+      "units": [],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "边缘副本的新鲜度、一致性与治理限制相互冲突，断网时尤其难协调"
+        },
+        {
+          "tag": "方法",
+          "text": "用策略感知的分布式边缘目录，把约束接到算子放置与本地事务准入"
+        },
+        {
+          "tag": "结论",
+          "text": "查询放置一般情形NP难，三类子类可多项式精确求解，并给出延迟权衡"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.31443"
+    },
+    {
+      "rank": 2,
+      "lane": "推荐",
+      "sid": "2612.30042",
+      "cat": "quant-ph",
+      "score": 57.6,
+      "title_en": "A Framework for Compositional Verification of LOCC Quantum Protocols",
+      "hook": "量子协议的正确性，也能组合着证",
+      "title_hook": false,
+      "kw": [
+        "本地操作",
+        "经典消息",
+        "纠缠"
+      ],
+      "authors": "Le Chang, Kevin Ye, Junyi Liu 等 6 人",
       "units": [
-        "Department of Computer Science",
-        "Technion",
+        "University of Maryland",
+        "University of Technology Sydney"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "LOCC协议要证明各方在消息允许的任意顺序下共同达成目标性质"
+        },
+        {
+          "tag": "方法",
+          "text": "提出组合式霍尔逻辑，把计算证明与通信证明合并给出定量输出保证"
+        },
+        {
+          "tag": "结论",
+          "text": "分离调度不确定与量子测量分支，全局态纠缠也能本地推理，证明可靠性"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.30042"
+    },
+    {
+      "rank": 3,
+      "lane": "推荐",
+      "sid": "2612.32075",
+      "cat": "cs.DC",
+      "score": 53.7,
+      "title_en": "What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication",
+      "hook": "一个暂停写者，空间下界算清了",
+      "title_hook": false,
+      "kw": [
+        "比较交换",
+        "空间下界",
+        "弱内存"
+      ],
+      "authors": "Iliya Jafarizadeh",
+      "units": [
+        "School of Engineering Science, College of Engineering…"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "写者在比较交换前暂停，既占住缓冲区又挡住比较标识被复用"
+        },
+        {
+          "tag": "结论",
+          "text": "给出精确最小池大小，下界由根数、停止调用数和一个取整项决定"
+        },
+        {
+          "tag": "验证",
+          "text": "部分证明在Lean4机制化，用GenMC检查弱内存，CPU与GPU基准测吞吐"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.32075"
+    },
+    {
+      "rank": 4,
+      "lane": "推荐",
+      "sid": "2612.29792",
+      "cat": "cs.PL",
+      "score": 51.0,
+      "title_en": "Refuto: Testing Formalized Mathematics by Interpretation",
+      "hook": "证明全过了，定理却可能是错的",
+      "title_hook": false,
+      "kw": [
+        "形式化的读法",
+        "证明",
+        "定义"
+      ],
+      "authors": "Yifeng He, Xiaoyun Gong, Yinzhe Zhao 等 6 人",
+      "units": [],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "内核只检查形式陈述能否从假设推出，不检查它是否匹配公开命题"
+        },
+        {
+          "tag": "例证",
+          "text": "把图退化度定义改坏，模块里812条定理照样全部通过检查"
+        },
+        {
+          "tag": "方法",
+          "text": "Refuto在证明器内重新解释符号，测试已证定理对定义保证了什么"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.29792"
+    },
+    {
+      "rank": 5,
+      "lane": "推荐",
+      "sid": "2612.31663",
+      "cat": "cs.PL",
+      "score": 46.3,
+      "title_en": "Verifying Resource Leak Freedom in Collections of Resources",
+      "hook": "一堆资源放集合里，泄漏也能证没有",
+      "title_hook": false,
+      "kw": [
+        "资源泄漏",
+        "集合",
+        "静态分析"
+      ],
+      "authors": "Sascha Kehrli, Sanjay Malakar, Michael D. Ernst 等 5 人",
+      "units": [
+        "Max Planck Institute for Software Systems",
+        "University of California, Riverside",
         "等 4 家单位"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "一般彩色任务的无等待可解性，长期缺少只依赖输入输出复形的判据"
-        },
-        {
-          "tag": "判据",
-          "text": "存在保持任务规约、且有限对一的分段线性映射，当且仅当任务可无等待求解"
-        },
-        {
-          "tag": "应用",
-          "text": "重证重命名二分定理：n 个进程时，二 n 减二重命名可解当且仅当 n 不是素数幂"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.25460"
-    },
-    {
-      "rank": 2,
-      "lane": "推荐",
-      "sid": "2612.27553",
-      "cat": "cs.DB",
-      "score": 79.9,
-      "title_en": "Who Leads Next, and When? Adaptive Leader Management in BFT Data Management Systems",
-      "hook": "主节点怎么换，交给强化学习",
-      "title_hook": false,
-      "kw": [
-        "拜占庭",
-        "换主",
-        "多臂老虎机"
-      ],
-      "authors": "Muhammad Hamza Khawaja, Arman Babaei, Gautam Sardana 等 5 人",
-      "units": [
-        "Stony Brook University",
-        "City University of Hong Kong"
-      ],
-      "bullets": [
-        {
-          "tag": "问题",
-          "text": "主导型拜占庭容错系统的性能取决于何时换主、由谁当主，没有固定最优组合"
+          "text": "已有检查器能验证单个资源，但管不了集合里增删再批量释放的模式"
         },
         {
           "tag": "方法",
-          "text": "Taj 把领导者管理从复制协议中解耦，每个副本跑一个上下文多臂老虎机自主决策"
+          "text": "模块化静态分析，不改编程模型就能检查Java程序里资源集合是否泄漏"
         },
         {
-          "tag": "结果",
-          "text": "正确副本依据共识测量选同一组合，无需中心协调，拜占庭副本谎报也无效"
+          "tag": "要点",
+          "text": "集合承载释放责任、精确所有权防别名漏记、批量释放循环覆盖全部元素"
         }
       ],
-      "link": "arxiv.org/abs/2612.27553"
-    },
-    {
-      "rank": 3,
-      "lane": "推荐",
-      "sid": "2612.25710",
-      "cat": "cs.DB",
-      "score": 78.1,
-      "title_en": "Helios: A Fast, Fresh, and Fault-Tolerant MySQL-Compatible HTAP System",
-      "hook": "MySQL不改一行，也能实时分析",
-      "title_hook": false,
-      "kw": [
-        "事务",
-        "乐观并发",
-        "强一致"
-      ],
-      "authors": "Masahide Fukuyama, Yusuke Miyazaki, Sho Nakazono 等 4 人",
-      "units": [],
-      "bullets": [
-        {
-          "tag": "目标",
-          "text": "HTAP 要同时扩展事务与分析、保持严格可串行化、数据新鲜并兼容主流数据库"
-        },
-        {
-          "tag": "架构",
-          "text": "未修改的 MySQL 查询节点架在共享存储上，提交时做纪元式乐观并发控制验证"
-        },
-        {
-          "tag": "分析",
-          "text": "分析查询跑在 DuckDB 的 PAX 布局上，读按需纪元镜像获得新鲜一致视图"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.25710"
-    },
-    {
-      "rank": 4,
-      "lane": "推荐",
-      "sid": "2612.28108",
-      "cat": "cs.SE",
-      "score": 73.4,
-      "title_en": "A Framework for Transactional Processing of Edits in Multi-Model Environments with Consistency",
-      "hook": "多模型并发改，事务锁来兜底",
-      "title_hook": false,
-      "kw": [
-        "一致性",
-        "两阶段锁",
-        "回滚"
-      ],
-      "authors": "Benedikt Jutz, Zenon Zacouris, Nathan Hagel 等 6 人",
-      "units": [
-        "Karlsruhe Institute of Technology",
-        "Technical University of Munich"
-      ],
-      "bullets": [
-        {
-          "tag": "问题",
-          "text": "信息物理系统用多个语义重叠的模型，专家并发编辑时用户改动与一致性维护改动相冲突"
-        },
-        {
-          "tag": "方法",
-          "text": "借鉴数据库事务:在 MOF 类模型结构上定义事务与锁类型,并用逆操作回滚破坏一致性的事务"
-        },
-        {
-          "tag": "实现",
-          "text": "实现无死锁的保守两阶段锁变体,支持一致性保持下的并发编辑"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.28108"
-    },
-    {
-      "rank": 5,
-      "lane": "推荐",
-      "sid": "2612.27919",
-      "cat": "cs.AR",
-      "score": 71.2,
-      "title_en": "A Transaction-Identity Framework for Deterministic Timeout Root-Cause Isolation in Subsystem and SoC Verification",
-      "hook": "仿真超时，也能一秒定位根因",
-      "title_hook": false,
-      "kw": [
-        "仿真超时",
-        "进度违例",
-        "诊断"
-      ],
-      "authors": "Vikash Kumar",
-      "units": [],
-      "bullets": [
-        {
-          "tag": "问题",
-          "text": "仿真超时是常见回归故障,但症状完全相同,现有工具无法区分根因类别"
-        },
-        {
-          "tag": "方法",
-          "text": "把超时重构为前向进度违例:场景层分配唯一标识,配三个协议无关的进度监控器"
-        },
-        {
-          "tag": "结果",
-          "text": "遥测代理关联 RTL 状态与事务身份,首次发生即可输出跨层诊断,无需重跑仿真"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.27919"
+      "link": "arxiv.org/abs/2612.31663"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.29125",
+      "sid": "2612.31446",
       "cat": "cs.SE",
-      "score": 65.0,
-      "title_en": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
-      "hook": "AI写的GPU内核，也能证明正确",
+      "score": 44.1,
+      "title_en": "Interactive Translation Validation for Real-World Systems",
+      "hook": "编译优化对不对，逐块验证多查五成",
       "title_hook": false,
       "kw": [
-        "形式化验证",
-        "浮点公理",
-        "证明义务"
+        "翻译验证",
+        "优化",
+        "证明搜索"
       ],
-      "authors": "Mahadi Hasan, Anamul Hoque Emtiaj, Xiayan Ji 等 4 人",
+      "authors": "Cong Li, Yunbo Ni, Shaohua Li 等 4 人",
       "units": [
-        "University of Dhaka",
-        "University of Pennsylvania",
-        "等 3 家单位"
+        "The Chinese University of Hong Kong"
       ],
       "bullets": [
         {
-          "tag": "问题",
-          "text": "智能体生成的 Rust CUDA 内核一旦有错会静默污染训练结果,需要形式化验证"
-        },
-        {
-          "tag": "难点",
-          "text": "验证需要单精度浮点与并行执行模型,还要防止智能体绕过证明义务"
+          "tag": "背景",
+          "text": "关键系统在性能与可信间两难：开优化怕编译错，验证过的编译器又太慢"
         },
         {
           "tag": "方法",
-          "text": "CuVerFlo 结合可信浮点公理库 kfloat 与 GPU 执行模型,用验证器反馈引导智能体"
+          "text": "把翻译验证从一次性求解改成可检查的证明搜索，拆成小检查并支持循环归纳"
+        },
+        {
+          "tag": "结果",
+          "text": "十个真实项目上比现有工具多验五成、快近一倍，还能证明部分带循环函数"
         }
       ],
-      "link": "arxiv.org/abs/2612.29125"
+      "link": "arxiv.org/abs/2612.31446"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.28652",
-      "cat": "cs.PL",
-      "score": 60.8,
-      "title_en": "Proof-producing Derivation of a Modern Regular Expression Matcher in Rocq",
-      "hook": "正则匹配器，从模型推到代码",
+      "sid": "2612.31621",
+      "cat": "cs.DB",
+      "score": 43.7,
+      "title_en": "Text2EER: Evaluating Structural Recovery and EER Modeling Correctness",
+      "hook": "结构抽取对，建模正确率还差三成",
       "title_hook": false,
       "kw": [
-        "正则匹配",
-        "推导",
-        "规范"
+        "结构恢复",
+        "建模",
+        "规则合规"
       ],
-      "authors": "Kacper F. Korban, Aurèle Barrière, Clément Pit-Claudel",
-      "units": [
-        "EPFL",
-        "CNRS, ENS de Lyon, Inria, Université Claude Bernard Lyon…"
-      ],
+      "authors": "Ali Ansari, Eduard Dragut",
+      "units": [],
       "bullets": [
         {
-          "tag": "目标",
-          "text": "在 Rocq 中验证实现线性 PikeVM 算法的低层正则匹配器"
+          "tag": "问题",
+          "text": "自然语言转EER图，结构恢复与建模正确性两类错误以往被混在一起评测"
         },
         {
           "tag": "方法",
-          "text": "不直接写低层实现,而是从已验证的高层模型推导 C 代码,混用关系编译与验证编译"
+          "text": "提出诊断基准，用规则合规指标检查键、基数、弱实体等是否画对"
         },
         {
-          "tag": "结果",
-          "text": "首个从规范到规范的正则匹配器验证,贯通 JS 正则语义与 CompCert Clight 语义"
+          "tag": "发现",
+          "text": "六个大模型结构恢复强不等于建模对，先显式化事实再验证能提升合规率"
         }
       ],
-      "link": "arxiv.org/abs/2612.28652"
+      "link": "arxiv.org/abs/2612.31621"
     },
     {
       "rank": 8,
       "lane": "推荐",
-      "sid": "2612.27544",
-      "cat": "cs.DC",
-      "score": 60.4,
-      "title_en": "Arma: a high-performance BFT ordering service for Chaguar",
-      "hook": "共识只排元数据，吞吐做上去",
+      "sid": "2612.29570",
+      "cat": "cs.DB",
+      "score": 40.8,
+      "title_en": "AVMS-Bench: A Dataset and Benchmark for Dispatching Autonomous EV Fleets as Mobile Storage under Lossy Telemetry",
+      "hook": "三十万场景，测电动车当移动电站",
       "title_hook": false,
       "kw": [
-        "排序服务",
-        "共识",
-        "流水线"
+        "电动车队",
+        "停电",
+        "调度"
       ],
-      "authors": "Yoav Tock, Hagar Meir, Dor Katzelnick 等 6 人",
-      "units": [],
+      "authors": "Taoyuan Yu, Kui Wang, Jian Zhong 等 5 人",
+      "units": [
+        "Department of Electrical and Electronic Engineering",
+        "Institute of Science Tokyo",
+        "等 6 家单位"
+      ],
       "bullets": [
         {
           "tag": "背景",
-          "text": "Chaguar 是超级账本 Fabric 的重构版,面向高频数字资产交易"
+          "text": "电动车队能在停电时把电送到医院和避难所，需要电网路网车队耦合数据"
         },
         {
-          "tag": "方法",
-          "text": "Arma 把交易验证与传播从共识中拆出,让共识只排序紧凑元数据"
+          "tag": "数据",
+          "text": "发布基准：三十万个停电场景、三十万条带隐藏标签轨迹和基线模型"
         },
         {
-          "tag": "优化",
-          "text": "四阶段流水线加跨硬件分片批处理,把计算存储摊到多机,避开共识带宽瓶颈"
+          "tag": "任务",
+          "text": "从不完整遥测推断隐藏状态，以及给出最小化未供电量的闭环调度策略"
         }
       ],
-      "link": "arxiv.org/abs/2612.27544"
+      "link": "arxiv.org/abs/2612.29570"
     },
     {
       "rank": 9,
-      "lane": "兴趣扩展",
-      "sid": "2612.28670",
-      "cat": "cs.LG",
-      "score": 75.2,
-      "title_en": "$M^3$-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models",
-      "hook": "三层黑盒审计，识破基准污染",
+      "lane": "推荐",
+      "sid": "2612.30514",
+      "cat": "cs.DB",
+      "score": 40.5,
+      "title_en": "Fitting Conjunctive Queries under Bag Semantics",
+      "hook": "查询拟合的难度，终于按重数算清",
       "title_hook": false,
       "kw": [
-        "污染",
-        "黑盒审计",
-        "复现"
+        "查询拟合",
+        "复杂度",
+        "包语义"
       ],
-      "authors": "Yuezhe Yang, Xingbo Dong, Hao Wang 等 6 人",
+      "authors": "Pablo Barceló, Matthias Lanzinger, Miguel Romero",
+      "units": [
+        "Pontifical Catholic University of Chile",
+        "Institute of Logic and Computation, TU Wien"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "查询拟合问数据例子能否用某查询解释，集合语义已透彻，包语义了解很少"
+        },
+        {
+          "tag": "结论",
+          "text": "重数一元编码时与集合语义一样难，二元编码则多一层指数"
+        },
+        {
+          "tag": "扩展",
+          "text": "研究拟合查询大小以及合取查询并集的拟合，复杂度保持不变"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.30514"
+    },
+    {
+      "rank": 10,
+      "lane": "推荐",
+      "sid": "2612.31172",
+      "cat": "cs.AI",
+      "score": 0.0,
+      "title_en": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+      "hook": "证据不够就弃权，不多要一次数据",
+      "title_hook": true,
+      "kw": [
+        "智能体",
+        "证据规划",
+        "弃权"
+      ],
+      "authors": "K. Bhargavi, Muralidhar Kurni",
       "units": [],
       "bullets": [
         {
           "tag": "问题",
-          "text": "基准污染会虚高医学多模态大模型的分数,外部评估者却拿不到模型内部与训练语料"
-        },
-        {
-          "tag": "难点",
-          "text": "放射模板、提示敏感和语言熟悉度都会伪装成训练数据复用"
+          "text": "智能体读多个系统后决策，系统只给聚合值时需决定额外要哪些计数"
         },
         {
           "tag": "方法",
-          "text": "黑盒审计只用生成回答分三层:测内容复现、测跨提示稳定性与临床一致、测用词偏好"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.28670"
-    },
-    {
-      "rank": 10,
-      "lane": "兴趣扩展",
-      "sid": "2612.27492",
-      "cat": "cs.CR",
-      "score": 74.9,
-      "title_en": "Algorithmic Stability of LTL Safety Specification Mining for LLM Agent Runtime Monitors",
-      "hook": "注入攻击漏检，根源有两种",
-      "title_hook": false,
-      "kw": [
-        "算法稳定性",
-        "时序逻辑",
-        "注入攻击"
-      ],
-      "authors": "Ruiyang Zhang",
-      "units": [
-        "Ryonix Labs Inc"
-      ],
-      "bullets": [
-        {
-          "tag": "背景",
-          "text": "从良性轨迹被动挖掘时序逻辑不变量,是构建智能体运行时监控的主流做法"
+          "text": "固定预算下证据规划器，用动态规划算出验证器能拿到的最强边界"
         },
         {
-          "tag": "问题",
-          "text": "该范式漏掉大量注入攻击,原因是算法不稳定还是分布偏移,一直未被形式化刻画"
-        },
-        {
-          "tag": "方法",
-          "text": "把算法稳定性框架移植到有限模板族的时序规约挖掘,严格区分两类覆盖缺口"
+          "tag": "结果",
+          "text": "边界定不了就弃权且不损失预算内判定，额外请求减少近三成"
         }
       ],
-      "link": "arxiv.org/abs/2612.27492"
+      "link": "arxiv.org/abs/2612.31172"
     }
   ]
 }
