@@ -1,9 +1,9 @@
 {
-  "issue": "20261222",
-  "range": "2026-12-19 · 回溯 3 天公告批次",
-  "generated": "2026-12-22T13:14:14+08:00",
+  "issue": "20261223",
+  "range": "2026-12-22 · 回溯 3 天公告批次",
+  "generated": "2026-12-23T14:32:38+08:00",
   "stats": {
-    "core": 30,
+    "core": 103,
     "expand": 0,
     "rec": 14,
     "exp": 0
@@ -12,340 +12,342 @@
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.31443",
-      "cat": "cs.DB",
-      "score": 60.3,
-      "title_en": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
-      "hook": "边缘查询放哪，一个目录说了算",
+      "sid": "2612.35716",
+      "cat": "cs.SE",
+      "score": 83.1,
+      "title_en": "Anchor: Automated Generation of Specification and Proof for System Verification",
+      "hook": "7 个 bug，藏在规约盲区",
       "title_hook": false,
       "kw": [
-        "边缘数据库",
-        "查询放置",
-        "目录"
+        "Anchor",
+        "Lean",
+        "外部函数"
       ],
-      "authors": "Denys Tsomenko, Taras Panchenko",
-      "units": [],
+      "authors": "Haoran Ding, Zhaoguo Wang, Martin Rinard",
+      "units": [
+        "Shanghai Jiao Tong University"
+      ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "边缘副本的新鲜度、一致性与治理限制相互冲突，断网时尤其难协调"
+          "text": "已验证系统仍信任外部函数规约，隐藏缺陷会穿透整个证明链"
         },
         {
           "tag": "方法",
-          "text": "用策略感知的分布式边缘目录，把约束接到算子放置与本地事务准入"
+          "text": "Anchor 用大模型逐层生成规约与证明，并检查外部规约是否可实现"
         },
         {
-          "tag": "结论",
-          "text": "查询放置一般情形NP难，三类子类可多项式精确求解，并给出延迟权衡"
+          "tag": "结果",
+          "text": "确认 Lean 内核的 7 个缺陷与 2 个顶层规约问题，修复后完成首次验证"
         }
       ],
-      "link": "arxiv.org/abs/2612.31443"
+      "link": "arxiv.org/abs/2612.35716"
     },
     {
       "rank": 2,
       "lane": "推荐",
-      "sid": "2612.30042",
-      "cat": "quant-ph",
-      "score": 57.6,
-      "title_en": "A Framework for Compositional Verification of LOCC Quantum Protocols",
-      "hook": "量子协议的正确性，也能组合着证",
+      "sid": "2612.33911",
+      "cat": "cs.AI",
+      "score": 75.5,
+      "title_en": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
+      "hook": "Lean 管上下文，也管工具权限",
       "title_hook": false,
       "kw": [
-        "本地操作",
-        "经典消息",
-        "纠缠"
+        "KiroLean",
+        "智能体框架",
+        "契约"
       ],
-      "authors": "Le Chang, Kevin Ye, Junyi Liu 等 6 人",
+      "authors": "Yaroslav Kharkov, Ferhat Erata, Behrooz Omidvar-Tehrani 等 4 人",
       "units": [
-        "University of Maryland",
-        "University of Technology Sydney"
+        "AWS AI Labs"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "LOCC协议要证明各方在消息允许的任意顺序下共同达成目标性质"
+          "text": "智能体框架的上下文、记忆与工具调用相互耦合，单元测试难覆盖边界"
         },
         {
           "tag": "方法",
-          "text": "提出组合式霍尔逻辑，把计算证明与通信证明合并给出定量输出保证"
+          "text": "让编码智能体构建可执行 Lean 模型，再用差分测试与反例回放连接实现"
         },
         {
-          "tag": "结论",
-          "text": "分离调度不确定与量子测量分支，全局态纠缠也能本地推理，证明可靠性"
+          "tag": "结果",
+          "text": "在 KiroCrew 中发现并发与权限缺陷，形成从形式契约到生产修复的闭环"
         }
       ],
-      "link": "arxiv.org/abs/2612.30042"
+      "link": "arxiv.org/abs/2612.33911"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.32075",
-      "cat": "cs.DC",
-      "score": 53.7,
-      "title_en": "What Does a Paused Writer Cost? Exact Space Bounds for Direct CAS Publication",
-      "hook": "一个暂停写者，空间下界算清了",
+      "sid": "2612.36505",
+      "cat": "cs.SE",
+      "score": 70.7,
+      "title_en": "SREORG: Refinement-Aware Program Specification Reorganization",
+      "hook": "3 万条规约，删掉 15% 冗余",
       "title_hook": false,
       "kw": [
-        "比较交换",
-        "空间下界",
-        "弱内存"
+        "SREORG",
+        "规约重组",
+        "精化"
       ],
-      "authors": "Iliya Jafarizadeh",
+      "authors": "Yuxi Ling, Yufan Cai, Yuwei Liu 等 6 人",
       "units": [
-        "School of Engineering Science, College of Engineering…"
+        "National University of Singapore",
+        "The University of Queensland"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "写者在比较交换前暂停，既占住缓冲区又挡住比较标识被复用"
+          "text": "大模型批量生成规约后，冗余、冲突与结构混乱成为验证新瓶颈"
         },
         {
-          "tag": "结论",
-          "text": "给出精确最小池大小，下界由根数、停止调用数和一个取整项决定"
+          "tag": "方法",
+          "text": "基于格论和精化关系构造规约序，删除语义冗余并识别证明复用机会"
         },
         {
-          "tag": "验证",
-          "text": "部分证明在Lean4机制化，用GenMC检查弱内存，CPU与GPU基准测吞吐"
+          "tag": "结果",
+          "text": "在三万二千条 Verus 与 Dafny 规约上发现约 15% 冗余和 961 个规约序"
         }
       ],
-      "link": "arxiv.org/abs/2612.32075"
+      "link": "arxiv.org/abs/2612.36505"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.29792",
-      "cat": "cs.PL",
-      "score": 51.0,
-      "title_en": "Refuto: Testing Formalized Mathematics by Interpretation",
-      "hook": "证明全过了，定理却可能是错的",
+      "sid": "2612.36383",
+      "cat": "cs.DB",
+      "score": 67.9,
+      "title_en": "CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
+      "hook": "975 个任务，考云数据库运维智能体",
       "title_hook": false,
       "kw": [
-        "形式化的读法",
-        "证明",
-        "定义"
+        "CloudDBOpsBench",
+        "云数据库",
+        "步骤级评测"
       ],
-      "authors": "Yifeng He, Xiaoyun Gong, Yinzhe Zhao 等 6 人",
-      "units": [],
+      "authors": "Zhaoyan Hong, Zhenghao Ding, Junhao Lan 等 6 人",
+      "units": [
+        "Renmin University of China, China, 2 Tencent"
+      ],
       "bullets": [
         {
-          "tag": "问题",
-          "text": "内核只检查形式陈述能否从假设推出，不检查它是否匹配公开命题"
-        },
-        {
-          "tag": "例证",
-          "text": "把图退化度定义改坏，模块里812条定理照样全部通过检查"
+          "tag": "任务",
+          "text": "覆盖六种云数据库产品、975 个任务、23 类异常与六大运维协助领域"
         },
         {
           "tag": "方法",
-          "text": "Refuto在证明器内重新解释符号，测试已证定理对定义保证了什么"
+          "text": "保留诊断证据，用多路径步骤级参考评估执行过程而非只看最终结果"
+        },
+        {
+          "tag": "发现",
+          "text": "智能体常理解任务却做不完，成功执行也可能违反安全约束或夸大结论"
         }
       ],
-      "link": "arxiv.org/abs/2612.29792"
+      "link": "arxiv.org/abs/2612.36383"
     },
     {
       "rank": 5,
       "lane": "推荐",
-      "sid": "2612.31663",
+      "sid": "2612.37731",
       "cat": "cs.PL",
-      "score": 46.3,
-      "title_en": "Verifying Resource Leak Freedom in Collections of Resources",
-      "hook": "一堆资源放集合里，泄漏也能证没有",
+      "score": 65.3,
+      "title_en": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "hook": "每个有效 bug，成本降到 1/5",
       "title_hook": false,
       "kw": [
-        "资源泄漏",
-        "集合",
-        "静态分析"
+        "FARM",
+        "编译器",
+        "缺陷检测"
       ],
-      "authors": "Sascha Kehrli, Sanjay Malakar, Michael D. Ernst 等 5 人",
+      "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
       "units": [
-        "Max Planck Institute for Software Systems",
-        "University of California, Riverside",
+        "University of Toronto"
+      ],
+      "bullets": [
+        {
+          "tag": "矛盾",
+          "text": "简单卸载到 CPU 让候选量增至 3.6 倍，却因有效性崩塌而减少真实缺陷"
+        },
+        {
+          "tag": "方法",
+          "text": "FARM 解耦生成与执行，结合有效性门控、事件回调和在线去重调度"
+        },
+        {
+          "tag": "结果",
+          "text": "LLM 成本降低 42% 至 47%，每个有效缺陷成本由 13.16 美元降至 2.84 美元"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.37731"
+    },
+    {
+      "rank": 6,
+      "lane": "推荐",
+      "sid": "2612.33970",
+      "cat": "cs.SE",
+      "score": 63.4,
+      "title_en": "EmoSafe: Specification-Driven Automated Testing of Socio-Emotional Safety in Embodied Agents",
+      "hook": "动作安全，不等于互动安全",
+      "title_hook": false,
+      "kw": [
+        "EmoSafe",
+        "具身智能体",
+        "社会情感安全"
+      ],
+      "authors": "Maoheng Li, Tao Li, Ling Zhou 等 6 人",
+      "units": [
+        "School of Computer Science and Engineering, Macau…",
+        "School of Artificial Intelligence",
         "等 4 家单位"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "已有检查器能验证单个资源，但管不了集合里增删再批量释放的模式"
+          "text": "具身智能体还需尊重自主、同意、舒适和人际边界，且规则会随任务阶段变化"
         },
         {
           "tag": "方法",
-          "text": "模块化静态分析，不改编程模型就能检查Java程序里资源集合是否泄漏"
+          "text": "把文献要求写成显式规约，生成交互测试并构造时序安全判定与反例"
         },
         {
-          "tag": "要点",
-          "text": "集合承载释放责任、精确所有权防别名漏记、批量释放循环覆盖全部元素"
+          "tag": "发现",
+          "text": "正常运行无违规，但边界变化与历史冲突会触发传统规划检查漏掉的违规"
         }
       ],
-      "link": "arxiv.org/abs/2612.31663"
-    },
-    {
-      "rank": 6,
-      "lane": "推荐",
-      "sid": "2612.31446",
-      "cat": "cs.SE",
-      "score": 44.1,
-      "title_en": "Interactive Translation Validation for Real-World Systems",
-      "hook": "编译优化对不对，逐块验证多查五成",
-      "title_hook": false,
-      "kw": [
-        "翻译验证",
-        "优化",
-        "证明搜索"
-      ],
-      "authors": "Cong Li, Yunbo Ni, Shaohua Li 等 4 人",
-      "units": [
-        "The Chinese University of Hong Kong"
-      ],
-      "bullets": [
-        {
-          "tag": "背景",
-          "text": "关键系统在性能与可信间两难：开优化怕编译错，验证过的编译器又太慢"
-        },
-        {
-          "tag": "方法",
-          "text": "把翻译验证从一次性求解改成可检查的证明搜索，拆成小检查并支持循环归纳"
-        },
-        {
-          "tag": "结果",
-          "text": "十个真实项目上比现有工具多验五成、快近一倍，还能证明部分带循环函数"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.31446"
+      "link": "arxiv.org/abs/2612.33970"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.31621",
-      "cat": "cs.DB",
-      "score": 43.7,
-      "title_en": "Text2EER: Evaluating Structural Recovery and EER Modeling Correctness",
-      "hook": "结构抽取对，建模正确率还差三成",
-      "title_hook": false,
+      "sid": "2612.33645",
+      "cat": "cs.SE",
+      "score": 62.3,
+      "title_en": "Beyond Verified Code: Residual Proof Admission for Agentic Engineering",
+      "hook": "证明通过，仍可能证据不足",
+      "title_hook": true,
       "kw": [
-        "结构恢复",
-        "建模",
-        "规则合规"
+        "残余证明准入",
+        "条件证书",
+        "证据"
       ],
-      "authors": "Ali Ansari, Eduard Dragut",
+      "authors": "Christopher Koch",
       "units": [],
       "bullets": [
         {
-          "tag": "问题",
-          "text": "自然语言转EER图，结构恢复与建模正确性两类错误以往被混在一起评测"
+          "tag": "缺口",
+          "text": "证明智能体满足验证器，不等于覆盖批准要求的全部禁用结果"
         },
         {
           "tag": "方法",
-          "text": "提出诊断基准，用规则合规指标检查键、基数、弱实体等是否画对"
+          "text": "RPA 在固定运行域上返回条件证书尚未排除的禁用结果，并分析撤证损失"
         },
         {
-          "tag": "发现",
-          "text": "六个大模型结构恢复强不等于建模对，先显式化事实再验证能提升合规率"
+          "tag": "验证",
+          "text": "在四十二万余配置上对照独立枚举预言机，并拒绝九个违约程序"
         }
       ],
-      "link": "arxiv.org/abs/2612.31621"
+      "link": "arxiv.org/abs/2612.33645"
     },
     {
       "rank": 8,
       "lane": "推荐",
-      "sid": "2612.29570",
-      "cat": "cs.DB",
-      "score": 40.8,
-      "title_en": "AVMS-Bench: A Dataset and Benchmark for Dispatching Autonomous EV Fleets as Mobile Storage under Lossy Telemetry",
-      "hook": "三十万场景，测电动车当移动电站",
+      "sid": "2612.36165",
+      "cat": "cs.AI",
+      "score": 58.5,
+      "title_en": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
+      "hook": "500 道跨函数题，模型差距近百倍",
       "title_hook": false,
       "kw": [
-        "电动车队",
-        "停电",
-        "调度"
+        "CFR-bench",
+        "跨函数推理",
+        "程序状态"
       ],
-      "authors": "Taoyuan Yu, Kui Wang, Jian Zhong 等 5 人",
+      "authors": "Ye Cao, Jiabao Zeng, Yujie Zheng 等 5 人",
       "units": [
-        "Department of Electrical and Electronic Engineering",
-        "Institute of Science Tokyo",
-        "等 6 家单位"
+        "School of Software, Tsinghua University"
       ],
       "bullets": [
         {
-          "tag": "背景",
-          "text": "电动车队能在停电时把电送到医院和避难所，需要电网路网车队耦合数据"
-        },
-        {
-          "tag": "数据",
-          "text": "发布基准：三十万个停电场景、三十万条带隐藏标签轨迹和基线模型"
-        },
-        {
           "tag": "任务",
-          "text": "从不完整遥测推断隐藏状态，以及给出最小化未供电量的闭环调度策略"
+          "text": "给定程序指定位置，预测变量值，考察跨多次函数调用追踪程序状态"
+        },
+        {
+          "tag": "基准",
+          "text": "从六千余候选中按调用轨迹和参考答案筛出 500 道难度分层题目"
+        },
+        {
+          "tag": "发现",
+          "text": "四十二个模型准确率从 1.6% 到 98.98%，单函数输出预测会高估能力"
         }
       ],
-      "link": "arxiv.org/abs/2612.29570"
+      "link": "arxiv.org/abs/2612.36165"
     },
     {
       "rank": 9,
       "lane": "推荐",
-      "sid": "2612.30514",
-      "cat": "cs.DB",
-      "score": 40.5,
-      "title_en": "Fitting Conjunctive Queries under Bag Semantics",
-      "hook": "查询拟合的难度，终于按重数算清",
+      "sid": "2612.35337",
+      "cat": "cs.AI",
+      "score": 55.1,
+      "title_en": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "hook": "验证循环越多，结果未必越好",
       "title_hook": false,
       "kw": [
-        "查询拟合",
-        "复杂度",
-        "包语义"
+        "验证循环",
+        "智能体工作流",
+        "循环放置"
       ],
-      "authors": "Pablo Barceló, Matthias Lanzinger, Miguel Romero",
-      "units": [
-        "Pontifical Catholic University of Chile",
-        "Institute of Logic and Computation, TU Wien"
-      ],
-      "bullets": [
-        {
-          "tag": "问题",
-          "text": "查询拟合问数据例子能否用某查询解释，集合语义已透彻，包语义了解很少"
-        },
-        {
-          "tag": "结论",
-          "text": "重数一元编码时与集合语义一样难，二元编码则多一层指数"
-        },
-        {
-          "tag": "扩展",
-          "text": "研究拟合查询大小以及合取查询并集的拟合，复杂度保持不变"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.30514"
-    },
-    {
-      "rank": 10,
-      "lane": "推荐",
-      "sid": "2612.31172",
-      "cat": "cs.AI",
-      "score": 0.0,
-      "title_en": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
-      "hook": "证据不够就弃权，不多要一次数据",
-      "title_hook": true,
-      "kw": [
-        "智能体",
-        "证据规划",
-        "弃权"
-      ],
-      "authors": "K. Bhargavi, Muralidhar Kurni",
+      "authors": "Nhan Pham, Harikrishna Sivvala, Manisha Verma 等 4 人",
       "units": [],
       "bullets": [
         {
           "tag": "问题",
-          "text": "智能体读多个系统后决策，系统只给聚合值时需决定额外要哪些计数"
+          "text": "验证器门控循环能修错，也可能把本来正确的工作破坏掉"
+        },
+        {
+          "tag": "理论",
+          "text": "给出二值正确性与依赖假设下局部无害联合保持最终准确率的条件"
+        },
+        {
+          "tag": "工具",
+          "text": "分析循环位置、验证器质量与认证准则，并用 Lean 检查核心结果"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.35337"
+    },
+    {
+      "rank": 10,
+      "lane": "推荐",
+      "sid": "2612.37231",
+      "cat": "cs.DB",
+      "score": 52.1,
+      "title_en": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
+      "hook": "查询与更新，终于能一起权衡",
+      "title_hook": false,
+      "kw": [
+        "HIG",
+        "向量检索",
+        "范围过滤"
+      ],
+      "authors": "Sangqi Zhang, Liwei Wang, Shuhao Zhang 等 6 人",
+      "units": [
+        "School of Computer Science, Wuhan University",
+        "Wuhan University of Technology"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "带元数据过滤的向量检索还需持续增量更新，现有混合索引难兼顾两者"
         },
         {
           "tag": "方法",
-          "text": "固定预算下证据规划器，用动态规划算出验证器能拿到的最强边界"
+          "text": "HIG 用两层 IVF 层级与入口质心图细化，在固定探测预算下修复跨分区路由"
         },
         {
           "tag": "结果",
-          "text": "边界定不了就弃权且不损失预算内判定，额外请求减少近三成"
+          "text": "在三个数据集上取得最佳查询更新权衡，并提出同召回率的统一评价指标"
         }
       ],
-      "link": "arxiv.org/abs/2612.31172"
+      "link": "arxiv.org/abs/2612.37231"
     }
   ]
 }
