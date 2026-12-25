@@ -1,353 +1,353 @@
 {
-  "issue": "20261223",
-  "range": "2026-12-22 · 回溯 3 天公告批次",
-  "generated": "2026-12-23T14:32:38+08:00",
+  "issue": "20261225",
+  "range": "2026-12-24 · 回溯 3 天公告批次",
+  "generated": "2026-12-25T11:46:54+08:00",
   "stats": {
-    "core": 103,
-    "expand": 0,
+    "core": 142,
+    "expand": 1011,
     "rec": 14,
-    "exp": 0
+    "exp": 10
   },
   "papers": [
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.35716",
-      "cat": "cs.SE",
-      "score": 83.1,
-      "title_en": "Anchor: Automated Generation of Specification and Proof for System Verification",
-      "hook": "7 个 bug，藏在规约盲区",
+      "sid": "2612.40331",
+      "cat": "cs.PL",
+      "score": 109.4,
+      "title_en": "Failure Semantics for Disaggregated Shared Memory: Modeling Partial Failures on TSO Architectures",
+      "hook": "1 个节点失效，内存更弱",
       "title_hook": false,
       "kw": [
-        "Anchor",
-        "Lean",
-        "外部函数"
+        "TSO",
+        "失效",
+        "内存"
       ],
-      "authors": "Haoran Ding, Zhaoguo Wang, Martin Rinard",
+      "authors": "Zhilei Han, Fei He",
       "units": [
-        "Shanghai Jiao Tong University"
+        "School of Software, BNRist, Tsinghua University",
+        "Key Laboratory for Information System Security, MoE"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "已验证系统仍信任外部函数规约，隐藏缺陷会穿透整个证明链"
+          "text": "解聚共享内存叠加弱一致性与部分失效，产生全新程序行为"
         },
         {
           "tag": "方法",
-          "text": "Anchor 用大模型逐层生成规约与证明，并检查外部规约是否可实现"
+          "text": "扩展内存模型框架，给出 TSO 上的操作模型 DTSO 与声明模型 DDTSO"
         },
         {
           "tag": "结果",
-          "text": "确认 Lean 内核的 7 个缺陷与 2 个顶层规约问题，修复后完成首次验证"
+          "text": "部分失效语义严格弱于整机失效，既有系统正确性可能不再成立"
         }
       ],
-      "link": "arxiv.org/abs/2612.35716"
+      "link": "arxiv.org/abs/2612.40331"
     },
     {
       "rank": 2,
       "lane": "推荐",
-      "sid": "2612.33911",
-      "cat": "cs.AI",
-      "score": 75.5,
-      "title_en": "KiroLean: Lean-Checked Contracts for Context, Memory, and Tool Use in Agent Harnesses",
-      "hook": "Lean 管上下文，也管工具权限",
+      "sid": "2612.35948",
+      "cat": "cs.DC",
+      "score": 73.5,
+      "title_en": "A Dynamic Programming Approach for Efficient Shared-Memory Parallel Scheduling",
+      "hook": "多加核心，反而拖慢整段程序",
       "title_hook": false,
       "kw": [
-        "KiroLean",
-        "智能体框架",
-        "契约"
+        "Dynamic",
+        "阈值",
+        "核心"
       ],
-      "authors": "Yaroslav Kharkov, Ferhat Erata, Behrooz Omidvar-Tehrani 等 4 人",
+      "authors": "Claude Tadonki",
       "units": [
-        "AWS AI Labs"
+        "Centre de Recherche en Informatique, Mines Paris - PSL"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "智能体框架的上下文、记忆与工具调用相互耦合，单元测试难覆盖边界"
+          "text": "多核扩展性存在阈值，越过后内存瓶颈与管理开销让加速比不升反降"
         },
         {
           "tag": "方法",
-          "text": "让编码智能体构建可执行 Lean 模型，再用差分测试与反例回放连接实现"
+          "text": "用动态规划按工作流图和各段扩展性阈值，求共享内存并行调度"
         },
         {
           "tag": "结果",
-          "text": "在 KiroCrew 中发现并发与权限缺陷，形成从形式契约到生产修复的闭环"
+          "text": "避免多余核心绑在低效区段，留出核心给并发区段提升整体效率"
         }
       ],
-      "link": "arxiv.org/abs/2612.33911"
+      "link": "arxiv.org/abs/2612.35948"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.36505",
-      "cat": "cs.SE",
-      "score": 70.7,
-      "title_en": "SREORG: Refinement-Aware Program Specification Reorganization",
-      "hook": "3 万条规约，删掉 15% 冗余",
+      "sid": "2612.38733",
+      "cat": "cs.LO",
+      "score": 72.5,
+      "title_en": "Sound and Complete Proof Certification of Constraint Programming Solvers",
+      "hook": "查出四个传播器隐藏缺陷",
       "title_hook": false,
       "kw": [
-        "SREORG",
-        "规约重组",
-        "精化"
+        "Certification",
+        "证明",
+        "完备"
       ],
-      "authors": "Yuxi Ling, Yufan Cai, Yuwei Liu 等 6 人",
+      "authors": "Emir Demirović, Maarten Flippo, Imko Marijnissen 等 4 人",
       "units": [
-        "National University of Singapore",
-        "The University of Queensland"
+        "Delft University of Technology",
+        "EPFL"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "大模型批量生成规约后，冗余、冲突与结构混乱成为验证新瓶颈"
+          "text": "约束求解器的证明检查器此前只证可靠不证完备，拒绝不说明证明错"
         },
         {
           "tag": "方法",
-          "text": "基于格论和精化关系构造规约序，删除语义冗余并识别证明复用机会"
+          "text": "基于 FlatZinc 形式语义独立定义证明系统，分四层构建检查器 croc"
         },
         {
           "tag": "结果",
-          "text": "在三万二千条 Verus 与 Dafny 规约上发现约 15% 冗余和 961 个规约序"
+          "text": "首个可靠且完备的组合求解检查器，查出 Pumpkin 四个传播器缺陷"
         }
       ],
-      "link": "arxiv.org/abs/2612.36505"
+      "link": "arxiv.org/abs/2612.38733"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.36383",
-      "cat": "cs.DB",
-      "score": 67.9,
-      "title_en": "CloudDBOpsBench: Fine-Grained Process Evaluation of Agents for Cloud Database Operations",
-      "hook": "975 个任务，考云数据库运维智能体",
+      "sid": "2612.38223",
+      "cat": "cs.AR",
+      "score": 67.7,
+      "title_en": "Codelets: One Source for Device-Side Asynchronous Execution and Synchronous Fallback",
+      "hook": "一份源码，异步同步都能跑",
       "title_hook": false,
       "kw": [
-        "CloudDBOpsBench",
-        "云数据库",
-        "步骤级评测"
+        "Codelets",
+        "异步",
+        "同步"
       ],
-      "authors": "Zhaoyan Hong, Zhenghao Ding, Junhao Lan 等 6 人",
-      "units": [
-        "Renmin University of China, China, 2 Tencent"
-      ],
+      "authors": "Jiangning Liu, Hao Liu",
+      "units": [],
       "bullets": [
         {
-          "tag": "任务",
-          "text": "覆盖六种云数据库产品、975 个任务、23 类异常与六大运维协助领域"
+          "tag": "问题",
+          "text": "设备端控制器发现细粒度任务时，往往得自建任务运行时管理描述符"
         },
         {
           "tag": "方法",
-          "text": "保留诊断证据，用多路径步骤级参考评估执行过程而非只看最终结果"
+          "text": "扩展类 CUDA 模型，新增异步 codelet 函数与显式依赖处理器"
         },
         {
-          "tag": "发现",
-          "text": "智能体常理解任务却做不完，成功执行也可能违反安全约束或夸大结论"
+          "tag": "结果",
+          "text": "同一份源码既能设备端异步派发，也能在限制下同步回退执行"
         }
       ],
-      "link": "arxiv.org/abs/2612.36383"
+      "link": "arxiv.org/abs/2612.38223"
     },
     {
       "rank": 5,
       "lane": "推荐",
-      "sid": "2612.37731",
-      "cat": "cs.PL",
-      "score": 65.3,
-      "title_en": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "hook": "每个有效 bug，成本降到 1/5",
+      "sid": "2612.40696",
+      "cat": "cs.SE",
+      "score": 61.0,
+      "title_en": "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking",
+      "hook": "误报 1211 条压到 92 条",
       "title_hook": false,
       "kw": [
-        "FARM",
-        "编译器",
-        "缺陷检测"
+        "TriGuard",
+        "CodeQL",
+        "误报"
       ],
-      "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
+      "authors": "Kaixuan Li, Yixiang Chen",
       "units": [
-        "University of Toronto"
+        "Nanyang Technological University",
+        "East China Normal University"
       ],
       "bullets": [
         {
-          "tag": "矛盾",
-          "text": "简单卸载到 CPU 让候选量增至 3.6 倍，却因有效性崩塌而减少真实缺陷"
+          "tag": "问题",
+          "text": "静态安全扫描误报泛滥，单条判断把警告真假与规则缺陷搅在一起"
         },
         {
           "tag": "方法",
-          "text": "FARM 解耦生成与执行，结合有效性门控、事件回调和在线去重调度"
+          "text": "语义一致性三角拆成三条可检边，同时给警告结论与规则级诊断"
         },
         {
           "tag": "结果",
-          "text": "LLM 成本降低 42% 至 47%，每个有效缺陷成本由 13.16 美元降至 2.84 美元"
+          "text": "CodeQL 精确率从 72.71% 升到 100%，并发现 13 个规则缺陷"
         }
       ],
-      "link": "arxiv.org/abs/2612.37731"
+      "link": "arxiv.org/abs/2612.40696"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.33970",
-      "cat": "cs.SE",
-      "score": 63.4,
-      "title_en": "EmoSafe: Specification-Driven Automated Testing of Socio-Emotional Safety in Embodied Agents",
-      "hook": "动作安全，不等于互动安全",
+      "sid": "2612.37302",
+      "cat": "cs.DC",
+      "score": 60.8,
+      "title_en": "Fast Computation and Its Limits in Graphical Reconfigurable Circuits: Decision, Leader Election, and Matching",
+      "hook": "常数轮能算什么，划清了界",
       "title_hook": false,
       "kw": [
-        "EmoSafe",
-        "具身智能体",
-        "社会情感安全"
+        "选主",
+        "正则",
+        "完全图"
       ],
-      "authors": "Maoheng Li, Tao Li, Ling Zhou 等 6 人",
+      "authors": "Matthias Artmann, Maria Kokkou, Othon Michail 等 5 人",
       "units": [
-        "School of Computer Science and Engineering, Macau…",
-        "School of Artificial Intelligence",
+        "Paderborn University, Germanymatthias.artmann",
+        "Paderborn University, Germanymaria.kokkou",
         "等 4 家单位"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "具身智能体还需尊重自主、同意、舒适和人际边界，且规则会随任务阶段变化"
+          "text": "可重构电路模型里，常数轮与对数轮到底能算哪些问题"
         },
         {
           "tag": "方法",
-          "text": "把文献要求写成显式规约，生成交互测试并构造时序安全判定与反例"
+          "text": "针对链、路径与完全图，分别给出确定性与随机算法上下界"
         },
         {
-          "tag": "发现",
-          "text": "正常运行无违规，但边界变化与历史冲突会触发传统规划检查漏掉的违规"
+          "tag": "结果",
+          "text": "完全图选主降到对数对数轮，森林最大匹配对数轮高概率完成"
         }
       ],
-      "link": "arxiv.org/abs/2612.33970"
+      "link": "arxiv.org/abs/2612.37302"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.33645",
-      "cat": "cs.SE",
-      "score": 62.3,
-      "title_en": "Beyond Verified Code: Residual Proof Admission for Agentic Engineering",
-      "hook": "证明通过，仍可能证据不足",
-      "title_hook": true,
-      "kw": [
-        "残余证明准入",
-        "条件证书",
-        "证据"
-      ],
-      "authors": "Christopher Koch",
-      "units": [],
-      "bullets": [
-        {
-          "tag": "缺口",
-          "text": "证明智能体满足验证器，不等于覆盖批准要求的全部禁用结果"
-        },
-        {
-          "tag": "方法",
-          "text": "RPA 在固定运行域上返回条件证书尚未排除的禁用结果，并分析撤证损失"
-        },
-        {
-          "tag": "验证",
-          "text": "在四十二万余配置上对照独立枚举预言机，并拒绝九个违约程序"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.33645"
-    },
-    {
-      "rank": 8,
-      "lane": "推荐",
-      "sid": "2612.36165",
-      "cat": "cs.AI",
-      "score": 58.5,
-      "title_en": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
-      "hook": "500 道跨函数题，模型差距近百倍",
+      "sid": "2612.39594",
+      "cat": "cs.LG",
+      "score": 58.7,
+      "title_en": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "hook": "平衡节点，吞吐提升两倍",
       "title_hook": false,
       "kw": [
-        "CFR-bench",
-        "跨函数推理",
-        "程序状态"
+        "Async RL",
+        "staleness",
+        "节点比例"
       ],
-      "authors": "Ye Cao, Jiabao Zeng, Yujie Zheng 等 5 人",
-      "units": [
-        "School of Software, Tsinghua University"
-      ],
-      "bullets": [
-        {
-          "tag": "任务",
-          "text": "给定程序指定位置，预测变量值，考察跨多次函数调用追踪程序状态"
-        },
-        {
-          "tag": "基准",
-          "text": "从六千余候选中按调用轨迹和参考答案筛出 500 道难度分层题目"
-        },
-        {
-          "tag": "发现",
-          "text": "四十二个模型准确率从 1.6% 到 98.98%，单函数输出预测会高估能力"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.36165"
-    },
-    {
-      "rank": 9,
-      "lane": "推荐",
-      "sid": "2612.35337",
-      "cat": "cs.AI",
-      "score": 55.1,
-      "title_en": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
-      "hook": "验证循环越多，结果未必越好",
-      "title_hook": false,
-      "kw": [
-        "验证循环",
-        "智能体工作流",
-        "循环放置"
-      ],
-      "authors": "Nhan Pham, Harikrishna Sivvala, Manisha Verma 等 4 人",
+      "authors": "Kazuki Fujii, Hayate Iso, Yueying Li 等 6 人",
       "units": [],
       "bullets": [
         {
           "tag": "问题",
-          "text": "验证器门控循环能修错，也可能把本来正确的工作破坏掉"
-        },
-        {
-          "tag": "理论",
-          "text": "给出二值正确性与依赖假设下局部无害联合保持最终准确率的条件"
-        },
-        {
-          "tag": "工具",
-          "text": "分析循环位置、验证器质量与认证准则，并用 Lean 检查核心结果"
-        }
-      ],
-      "link": "arxiv.org/abs/2612.35337"
-    },
-    {
-      "rank": 10,
-      "lane": "推荐",
-      "sid": "2612.37231",
-      "cat": "cs.DB",
-      "score": 52.1,
-      "title_en": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
-      "hook": "查询与更新，终于能一起权衡",
-      "title_hook": false,
-      "kw": [
-        "HIG",
-        "向量检索",
-        "范围过滤"
-      ],
-      "authors": "Sangqi Zhang, Liwei Wang, Shuhao Zhang 等 6 人",
-      "units": [
-        "School of Computer Science, Wuhan University",
-        "Wuhan University of Technology"
-      ],
-      "bullets": [
-        {
-          "tag": "问题",
-          "text": "带元数据过滤的向量检索还需持续增量更新，现有混合索引难兼顾两者"
+          "text": "解聚异步强化学习里，过期数据如何影响稳定，此前只盯着过期上界"
         },
         {
           "tag": "方法",
-          "text": "HIG 用两层 IVF 层级与入口质心图细化，在固定探测预算下修复跨分区路由"
+          "text": "用稳态排队关系刻画训练与采样节点比例如何决定步长和过期度"
         },
         {
           "tag": "结果",
-          "text": "在三个数据集上取得最佳查询更新权衡，并提出同召回率的统一评价指标"
+          "text": "先平衡节点比例，更新吞吐提升 1.80 至 2.15 倍，八次崩溃全在失衡侧"
         }
       ],
-      "link": "arxiv.org/abs/2612.37231"
+      "link": "arxiv.org/abs/2612.39594"
+    },
+    {
+      "rank": 8,
+      "lane": "兴趣扩展",
+      "sid": "2612.39405",
+      "cat": "cs.LO",
+      "score": 97.6,
+      "title_en": "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing",
+      "hook": "分布式量子电路，可验证最优",
+      "title_hook": false,
+      "kw": [
+        "SMT",
+        "纠缠",
+        "最优性"
+      ],
+      "authors": "Luan V. Nguyen, Hui Zhong",
+      "units": [
+        "is with the Department of Computer Science, University…",
+        "is with the Department of Computer Science and Software…"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "分布式量子计算要同时优化量子比特放置、门调度与通信成本"
+        },
+        {
+          "tag": "方法",
+          "text": "用 SMT 统一编码放置、依赖、通信与资源约束，基于 Z3 联合求解"
+        },
+        {
+          "tag": "结果",
+          "text": "编码可靠且完备，可验证可行性、性质与最优性并生成反例"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.39405"
+    },
+    {
+      "rank": 9,
+      "lane": "兴趣扩展",
+      "sid": "2612.35739",
+      "cat": "cs.CR",
+      "score": 75.0,
+      "title_en": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
+      "hook": "四十多个漏洞，藏在 pKVM",
+      "title_hook": false,
+      "kw": [
+        "pKVM",
+        "Rocq",
+        "机器检验"
+      ],
+      "authors": "Xuheng Li, Elaine Li, Jason Nieh",
+      "units": [
+        "Barnard College and Columbia University"
+      ],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "安卓内核的 pKVM 守护上亿设备，此前只靠代码评审与测试保证"
+        },
+        {
+          "tag": "方法",
+          "text": "把未改动的 C 代码机械翻译进 Rocq，结合多智能体并行构造证明"
+        },
+        {
+          "tag": "结果",
+          "text": "首次机器检验其保密性、完整性与虚拟化等价，查出四十余个缺陷"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.35739"
+    },
+    {
+      "rank": 10,
+      "lane": "兴趣扩展",
+      "sid": "2612.40227",
+      "cat": "cs.CL",
+      "score": 58.8,
+      "title_en": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+      "hook": "不用多数投票，代码当标准答案",
+      "title_hook": true,
+      "kw": [
+        "ACE",
+        "Coder",
+        "代码执行"
+      ],
+      "authors": "Qiyuan Chen, Yuze Zhao, Jiahe Chen 等 5 人",
+      "units": [],
+      "bullets": [
+        {
+          "tag": "问题",
+          "text": "自演化推理靠模型多数投票造伪标签，难题上会一起错还越训越偏"
+        },
+        {
+          "tag": "方法",
+          "text": "ACE 让冻结的 Coder 为每道题写程序，用执行共识定标签并加权推理步骤"
+        },
+        {
+          "tag": "结果",
+          "text": "在四个基座、十个基准上平均准确率最高，多轮演进无训练崩塌"
+        }
+      ],
+      "link": "arxiv.org/abs/2612.40227"
     }
   ]
 }
