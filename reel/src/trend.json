@@ -1,214 +1,214 @@
 {
-  "issue": "20261213",
+  "issue": "20261227",
   "window": {
-    "start": "2026-12-04",
-    "end": "2026-12-10"
+    "start": "2026-12-18",
+    "end": "2026-12-24"
   },
-  "generated": "2026-12-13T21:46:16",
+  "generated": "2026-12-27T21:46:11",
   "stats": {
-    "total": 5112,
-    "cats": 101,
+    "total": 5153,
+    "cats": 103,
     "clusters": 16,
-    "growth": 12
+    "growth": 11
   },
   "categories": [
     {
       "cat": "cs.CV",
-      "count": 1141,
-      "share": 0.2232,
+      "count": 918,
+      "share": 0.1781,
       "name": "计算机视觉"
     },
     {
       "cat": "cs.LG",
-      "count": 737,
-      "share": 0.1442,
+      "count": 775,
+      "share": 0.1504,
       "name": "机器学习"
     },
     {
       "cat": "cs.AI",
-      "count": 601,
-      "share": 0.1176,
+      "count": 639,
+      "share": 0.124,
       "name": "人工智能"
     },
     {
       "cat": "cs.RO",
-      "count": 503,
-      "share": 0.0984,
+      "count": 467,
+      "share": 0.0906,
       "name": "机器人"
     },
     {
       "cat": "cs.CL",
-      "count": 337,
-      "share": 0.0659,
+      "count": 401,
+      "share": 0.0778,
       "name": "自然语言处理"
     },
     {
       "cat": "cs.CR",
-      "count": 217,
-      "share": 0.0424,
+      "count": 210,
+      "share": 0.0408,
       "name": "密码与安全"
     }
   ],
   "cloud": [
     {
       "text": "基准测试",
-      "count": 1243,
+      "count": 1155,
       "weight": 1.0
     },
     {
       "text": "智能体",
-      "count": 848,
-      "weight": 0.682
+      "count": 940,
+      "weight": 0.814
     },
     {
       "text": "大模型",
-      "count": 746,
-      "weight": 0.6
+      "count": 796,
+      "weight": 0.689
     },
     {
       "text": "控制",
-      "count": 685,
-      "weight": 0.551
+      "count": 653,
+      "weight": 0.565
     },
     {
       "text": "网络",
-      "count": 627,
-      "weight": 0.504
+      "count": 597,
+      "weight": 0.517
     },
     {
       "text": "推理",
-      "count": 597,
-      "weight": 0.48
+      "count": 575,
+      "weight": 0.498
     },
     {
       "text": "优化",
-      "count": 491,
-      "weight": 0.395
-    },
-    {
-      "text": "迁移",
-      "count": 436,
-      "weight": 0.351
+      "count": 475,
+      "weight": 0.411
     },
     {
       "text": "图",
-      "count": 435,
-      "weight": 0.35
+      "count": 430,
+      "weight": 0.372
     },
     {
-      "text": "运动",
-      "count": 414,
-      "weight": 0.333
-    },
-    {
-      "text": "机器人",
-      "count": 402,
-      "weight": 0.323
-    },
-    {
-      "text": "场景",
-      "count": 399,
-      "weight": 0.321
+      "text": "迁移",
+      "count": 419,
+      "weight": 0.363
     },
     {
       "text": "查询",
-      "count": 393,
-      "weight": 0.316
-    },
-    {
-      "text": "空间",
-      "count": 389,
-      "weight": 0.313
-    },
-    {
-      "text": "几何",
-      "count": 385,
-      "weight": 0.31
-    },
-    {
-      "text": "流水线",
-      "count": 370,
-      "weight": 0.298
+      "count": 394,
+      "weight": 0.341
     },
     {
       "text": "线性",
-      "count": 356,
-      "weight": 0.286
+      "count": 387,
+      "weight": 0.335
+    },
+    {
+      "text": "场景",
+      "count": 377,
+      "weight": 0.326
+    },
+    {
+      "text": "提示词",
+      "count": 369,
+      "weight": 0.319
+    },
+    {
+      "text": "机器人",
+      "count": 358,
+      "weight": 0.31
+    },
+    {
+      "text": "几何",
+      "count": 350,
+      "weight": 0.303
+    },
+    {
+      "text": "流水线",
+      "count": 346,
+      "weight": 0.3
+    },
+    {
+      "text": "空间",
+      "count": 345,
+      "weight": 0.299
+    },
+    {
+      "text": "运动",
+      "count": 333,
+      "weight": 0.288
     },
     {
       "text": "注意力机制",
-      "count": 345,
-      "weight": 0.278
-    },
-    {
-      "text": "检测",
-      "count": 336,
-      "weight": 0.27
-    },
-    {
-      "text": "重建",
-      "count": 334,
-      "weight": 0.269
+      "count": 327,
+      "weight": 0.283
     },
     {
       "text": "搜索",
       "count": 327,
-      "weight": 0.263
+      "weight": 0.283
     },
     {
-      "text": "提示词",
-      "count": 325,
-      "weight": 0.261
+      "text": "检测",
+      "count": 316,
+      "weight": 0.274
     },
     {
-      "text": "预训练",
-      "count": 324,
-      "weight": 0.261
-    },
-    {
-      "text": "多模态",
+      "text": "重建",
       "count": 313,
+      "weight": 0.271
+    },
+    {
+      "text": "微调",
+      "count": 291,
       "weight": 0.252
     },
     {
       "text": "对齐",
-      "count": 292,
-      "weight": 0.235
+      "count": 276,
+      "weight": 0.239
     },
     {
-      "text": "扩散模型",
-      "count": 278,
-      "weight": 0.224
+      "text": "多模态",
+      "count": 276,
+      "weight": 0.239
     },
     {
-      "text": "采样",
-      "count": 272,
-      "weight": 0.219
+      "text": "检索",
+      "count": 267,
+      "weight": 0.231
     },
     {
       "text": "在线",
-      "count": 269,
+      "count": 262,
+      "weight": 0.227
+    },
+    {
+      "text": "采样",
+      "count": 250,
       "weight": 0.216
     },
     {
       "text": "强化学习",
-      "count": 259,
-      "weight": 0.208
-    },
-    {
-      "text": "微调",
-      "count": 258,
-      "weight": 0.208
-    },
-    {
-      "text": "Transformer",
-      "count": 254,
-      "weight": 0.204
+      "count": 241,
+      "weight": 0.209
     },
     {
       "text": "操作",
-      "count": 242,
-      "weight": 0.195
+      "count": 240,
+      "weight": 0.208
+    },
+    {
+      "text": "边缘计算",
+      "count": 238,
+      "weight": 0.206
+    },
+    {
+      "text": "估计",
+      "count": 237,
+      "weight": 0.205
     }
   ],
   "segments": [
@@ -219,142 +219,142 @@
       "words": [
         {
           "text": "基准测试",
-          "count": 1243,
+          "count": 1155,
           "weight": 1.0
         },
         {
           "text": "智能体",
-          "count": 848,
-          "weight": 0.682
+          "count": 940,
+          "weight": 0.814
         },
         {
           "text": "大模型",
-          "count": 746,
-          "weight": 0.6
+          "count": 796,
+          "weight": 0.689
         },
         {
           "text": "控制",
-          "count": 685,
-          "weight": 0.551
+          "count": 653,
+          "weight": 0.565
         },
         {
           "text": "网络",
-          "count": 627,
-          "weight": 0.504
+          "count": 597,
+          "weight": 0.517
         },
         {
           "text": "推理",
-          "count": 597,
-          "weight": 0.48
+          "count": 575,
+          "weight": 0.498
         },
         {
           "text": "优化",
-          "count": 491,
-          "weight": 0.395
-        },
-        {
-          "text": "迁移",
-          "count": 436,
-          "weight": 0.351
+          "count": 475,
+          "weight": 0.411
         },
         {
           "text": "图",
-          "count": 435,
-          "weight": 0.35
+          "count": 430,
+          "weight": 0.372
         },
         {
-          "text": "运动",
-          "count": 414,
-          "weight": 0.333
-        },
-        {
-          "text": "机器人",
-          "count": 402,
-          "weight": 0.323
-        },
-        {
-          "text": "场景",
-          "count": 399,
-          "weight": 0.321
+          "text": "迁移",
+          "count": 419,
+          "weight": 0.363
         },
         {
           "text": "查询",
-          "count": 393,
-          "weight": 0.316
-        },
-        {
-          "text": "空间",
-          "count": 389,
-          "weight": 0.313
-        },
-        {
-          "text": "几何",
-          "count": 385,
-          "weight": 0.31
-        },
-        {
-          "text": "流水线",
-          "count": 370,
-          "weight": 0.298
+          "count": 394,
+          "weight": 0.341
         },
         {
           "text": "线性",
-          "count": 356,
-          "weight": 0.286
+          "count": 387,
+          "weight": 0.335
+        },
+        {
+          "text": "场景",
+          "count": 377,
+          "weight": 0.326
+        },
+        {
+          "text": "提示词",
+          "count": 369,
+          "weight": 0.319
+        },
+        {
+          "text": "机器人",
+          "count": 358,
+          "weight": 0.31
+        },
+        {
+          "text": "几何",
+          "count": 350,
+          "weight": 0.303
+        },
+        {
+          "text": "流水线",
+          "count": 346,
+          "weight": 0.3
+        },
+        {
+          "text": "空间",
+          "count": 345,
+          "weight": 0.299
+        },
+        {
+          "text": "运动",
+          "count": 333,
+          "weight": 0.288
         },
         {
           "text": "注意力机制",
-          "count": 345,
-          "weight": 0.278
-        },
-        {
-          "text": "检测",
-          "count": 336,
-          "weight": 0.27
-        },
-        {
-          "text": "重建",
-          "count": 334,
-          "weight": 0.269
+          "count": 327,
+          "weight": 0.283
         },
         {
           "text": "搜索",
           "count": 327,
-          "weight": 0.263
+          "weight": 0.283
         },
         {
-          "text": "提示词",
-          "count": 325,
-          "weight": 0.261
+          "text": "检测",
+          "count": 316,
+          "weight": 0.274
         },
         {
-          "text": "预训练",
-          "count": 324,
-          "weight": 0.261
-        },
-        {
-          "text": "多模态",
+          "text": "重建",
           "count": 313,
+          "weight": 0.271
+        },
+        {
+          "text": "微调",
+          "count": 291,
           "weight": 0.252
         },
         {
           "text": "对齐",
-          "count": 292,
-          "weight": 0.235
+          "count": 276,
+          "weight": 0.239
         },
         {
-          "text": "扩散模型",
-          "count": 278,
-          "weight": 0.224
+          "text": "多模态",
+          "count": 276,
+          "weight": 0.239
         },
         {
-          "text": "采样",
-          "count": 272,
-          "weight": 0.219
+          "text": "检索",
+          "count": 267,
+          "weight": 0.231
         },
         {
           "text": "在线",
-          "count": 269,
+          "count": 262,
+          "weight": 0.227
+        },
+        {
+          "text": "采样",
+          "count": 250,
           "weight": 0.216
         }
       ]
@@ -363,336 +363,336 @@
       "kind": "topic",
       "rank": 1,
       "sid": "t1",
-      "label": "视觉语言模型 / 点云",
+      "label": "大语言模型 / LLM 智能体",
       "terms": [
-        "视觉语言模型",
-        "点云",
-        "计算机视觉",
-        "重建",
-        "分割"
+        "大语言模型",
+        "LLM 智能体",
+        "编程",
+        "推理",
+        "多智能体"
       ],
       "term_weights": [
-        0.6952,
-        0.5462,
-        0.95,
-        0.1413,
-        0.1361
+        1.0,
+        0.9443,
+        0.1012,
+        0.0996,
+        0.0877
       ],
-      "count": 537,
-      "share": 0.105,
+      "count": 586,
+      "share": 0.1137,
       "samples": [
         {
-          "sid": "2612.13200",
-          "title": "OASIS: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs",
-          "short": "OASIS",
-          "note": "单张斜视图生成俯拍图像与深度"
+          "sid": "2612.40707",
+          "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+          "short": "BenchSage",
+          "note": "自然语言请求自动生成智能体基准"
         },
         {
-          "sid": "2612.13697",
-          "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
-          "short": "GeoCompass",
-          "note": "几何感知的视觉语言空间推理模型"
+          "sid": "2612.33345",
+          "title": "Same Code, Different Behavior: A Controlled Mutation Study of Code--Documentation Inconsistency in Coding Agents",
+          "short": "Same Code, Different",
+          "note": "代码文档不一致的受控变异框架"
         },
         {
-          "sid": "2612.14050",
-          "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
-          "short": "GroupMedSAM",
-          "note": "仅训小适配器的文本引导医学分割"
+          "sid": "2612.37651",
+          "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+          "short": "PurpAgent",
+          "note": "编码智能体安全推理与修复支架"
         }
       ],
       "sample": {
-        "sid": "2612.13200",
-        "title": "OASIS: Multi-Modal Oblique-to-Aerial Synthesis via Latent Spatial Priors in VLMs",
-        "short": "OASIS",
-        "note": "单张斜视图生成俯拍图像与深度"
+        "sid": "2612.40707",
+        "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "short": "BenchSage",
+        "note": "自然语言请求自动生成智能体基准"
       }
     },
     {
       "kind": "topic",
       "rank": 2,
       "sid": "t2",
-      "label": "大语言模型 / 强化学习",
+      "label": "世界模型 / 视觉-语言-动作",
       "terms": [
-        "大语言模型",
-        "强化学习",
-        "智能体",
-        "编程",
-        "推理"
+        "世界模型",
+        "视觉-语言-动作",
+        "机器人",
+        "运动",
+        "操作"
       ],
       "term_weights": [
         1.0,
-        0.8461,
-        0.4165,
-        0.103,
-        0.0779
+        0.9211,
+        0.95,
+        0.1841,
+        0.1601
       ],
-      "count": 457,
-      "share": 0.0894,
+      "count": 579,
+      "share": 0.1124,
       "samples": [
         {
-          "sid": "2612.10357",
-          "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
-          "short": "CARIO",
-          "note": "通用编码智能体直接驱动机器人操作"
+          "sid": "2612.41448",
+          "title": "Motion World Models for Robot Control",
+          "short": "Motion World Models",
+          "note": "预测运动与深度的机器人世界模型"
         },
         {
-          "sid": "2612.07455",
-          "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
-          "short": "Verified Experience",
-          "note": "修复经验蒸馏复用提升编码成功率"
+          "sid": "2612.40964",
+          "title": "MoRA-World: A World Robots Can Practice In",
+          "short": "MoRA-World",
+          "note": "视频生成加三维引导的机器人仿真器"
         },
         {
-          "sid": "2612.10794",
-          "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems",
-          "short": "Do Agents Go",
-          "note": "按执行轨迹给智能体失败分类定位"
+          "sid": "2612.36781",
+          "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+          "short": "Mira-Action",
+          "note": "用像素坐标图表达机器人动作"
         }
       ],
       "sample": {
-        "sid": "2612.10357",
-        "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
-        "short": "CARIO",
-        "note": "通用编码智能体直接驱动机器人操作"
+        "sid": "2612.41448",
+        "title": "Motion World Models for Robot Control",
+        "short": "Motion World Models",
+        "note": "预测运动与深度的机器人世界模型"
       }
     },
     {
       "kind": "topic",
       "rank": 3,
       "sid": "t3",
-      "label": "神经网络 / 大语言模型",
+      "label": "视觉语言模型 / 零样本",
       "terms": [
-        "神经网络",
-        "大语言模型",
-        "优化",
-        "图",
-        "估计"
+        "视觉语言模型",
+        "零样本",
+        "计算机视觉",
+        "检测",
+        "分割"
       ],
       "term_weights": [
-        1.0,
-        0.4623,
-        0.1214,
-        0.0755,
-        0.0714
+        0.6113,
+        0.4844,
+        0.95,
+        0.1436,
+        0.1412
       ],
-      "count": 447,
-      "share": 0.0874,
+      "count": 578,
+      "share": 0.1122,
       "samples": [
         {
-          "sid": "2612.15806",
-          "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
-          "short": "Instance-Dependent",
-          "note": "时序预测的实例级自适应保形区间"
+          "sid": "2612.35097",
+          "title": "GazeLIFT: Gaze-Guided Few-Shot Adaptation for Medical Image Segmentation",
+          "short": "GazeLIFT",
+          "note": "注视点引导的小样本医学分割"
         },
         {
-          "sid": "2612.07111",
-          "title": "Barycentric DeepONet for Regression with Functional Predictors and Metric-Space-Valued Functional Responses",
-          "short": "Barycentric DeepONet",
-          "note": "在度量空间做函数响应的重心回归"
+          "sid": "2612.32889",
+          "title": "ViT4CD: A Simple Baseline for Change Detection with Frozen Vision Transformers",
+          "short": "ViT4CD",
+          "note": "冻结视觉编码器的变化检测基线"
         },
         {
-          "sid": "2612.12434",
-          "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-          "short": "RiboLoop",
-          "note": "循环复用层的轻量 RNA 基础模型"
+          "sid": "2612.40792",
+          "title": "Reference-guided Video Camouflaged Object Detection",
+          "short": "Reference-guided",
+          "note": "参考图引导的视频伪装目标检测"
         }
       ],
       "sample": {
-        "sid": "2612.15806",
-        "title": "Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting",
-        "short": "Instance-Dependent",
-        "note": "时序预测的实例级自适应保形区间"
+        "sid": "2612.35097",
+        "title": "GazeLIFT: Gaze-Guided Few-Shot Adaptation for Medical Image Segmentation",
+        "short": "GazeLIFT",
+        "note": "注视点引导的小样本医学分割"
       }
     },
     {
       "kind": "topic",
       "rank": 4,
       "sid": "t4",
-      "label": "视觉-语言-动作 / 强化学习",
+      "label": "大语言模型 / 视觉语言模型·基准测试",
       "terms": [
-        "视觉-语言-动作",
-        "强化学习",
-        "机器人",
-        "操作",
-        "运动"
+        "大语言模型",
+        "视觉语言模型",
+        "基准测试",
+        "提示词",
+        "排序"
       ],
       "term_weights": [
-        1.0,
-        0.9786,
-        0.95,
-        0.205,
-        0.1348
+        0.7873,
+        0.3183,
+        0.0777,
+        0.0735,
+        0.0554
       ],
-      "count": 436,
-      "share": 0.0853,
+      "count": 398,
+      "share": 0.0772,
       "samples": [
         {
-          "sid": "2612.08995",
-          "title": "KIWI: An Adaptive Robot Policy with Key-Interval World Imagination",
-          "short": "KIWI",
-          "note": "只在接触等关键区间做世界想象"
+          "sid": "2612.32959",
+          "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
+          "short": "Ask the LLM",
+          "note": "模型反复出错后人工复核的价值"
         },
         {
-          "sid": "2612.08606",
-          "title": "RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs",
-          "short": "RoVLA",
-          "note": "视频预训练 VLA 的分层对齐后训练"
+          "sid": "2612.34021",
+          "title": "From Claims to Evidence: Auditing the Reliability of LLM-as-a-Judge Evaluation",
+          "short": "Claims",
+          "note": "审计大模型裁判评测的可靠性"
         },
         {
-          "sid": "2612.08595",
-          "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
-          "short": "Mixed-Initiative",
-          "note": "动作与进度互馈的分层机器人控制"
+          "sid": "2612.34492",
+          "title": "What Drives Near-Perfect Accuracy in Autism-Labeled Face Classification? An Interventional Study of Benchmark Confounding",
+          "short": "Drives Near-Perfect",
+          "note": "自闭症人脸分类的基准混杂审计"
         }
       ],
       "sample": {
-        "sid": "2612.08995",
-        "title": "KIWI: An Adaptive Robot Policy with Key-Interval World Imagination",
-        "short": "KIWI",
-        "note": "只在接触等关键区间做世界想象"
+        "sid": "2612.32959",
+        "title": "Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review",
+        "short": "Ask the LLM",
+        "note": "模型反复出错后人工复核的价值"
       }
     },
     {
       "kind": "topic",
       "rank": 5,
       "sid": "t5",
-      "label": "大语言模型 / 检索增强生成",
+      "label": "大语言模型 / KV 缓存·注意力机制",
       "terms": [
         "大语言模型",
-        "检索增强生成",
+        "KV 缓存",
+        "注意力机制",
         "推理",
-        "基准测试",
-        "验证"
+        "剪枝"
       ],
       "term_weights": [
         1.0,
-        0.6428,
-        0.2185,
-        0.0893,
-        0.0723
+        0.7797,
+        0.199,
+        0.1389,
+        0.0873
       ],
-      "count": 363,
-      "share": 0.071,
+      "count": 342,
+      "share": 0.0664,
       "samples": [
         {
-          "sid": "2612.10481",
-          "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
-          "short": "MuR2",
-          "note": "检索与推理互相引导的图谱问答"
+          "sid": "2612.39026",
+          "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+          "short": "TES-Attn",
+          "note": "空间剖分与矩匹配的稀疏注意力"
         },
         {
-          "sid": "2612.17347",
-          "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-          "short": "MI-MMSearch",
-          "note": "339 题多图视觉检索推理基准"
+          "sid": "2612.36106",
+          "title": "DiffuMamba-H-8B: Efficient Diffusion Language Modeling with a Hybrid State-Space Backbone",
+          "short": "DiffuMamba-H-8B",
+          "note": "状态空间混合骨干的扩散语言模型"
         },
         {
-          "sid": "2612.15364",
-          "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
-          "short": "DP-RAG",
-          "note": "双库隔离复现 RAG 文档投毒链路"
+          "sid": "2612.38347",
+          "title": "Skipped Tokens Are Not a Random Sample: A One-Token Correction for Sparse Attention",
+          "short": "Skipped Tokens Are",
+          "note": "校正稀疏注意力跳过词的选择偏差"
         }
       ],
       "sample": {
-        "sid": "2612.10481",
-        "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
-        "short": "MuR2",
-        "note": "检索与推理互相引导的图谱问答"
+        "sid": "2612.39026",
+        "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+        "short": "TES-Attn",
+        "note": "空间剖分与矩匹配的稀疏注意力"
       }
     },
     {
       "kind": "topic",
       "rank": 6,
       "sid": "t6",
-      "label": "视觉语言模型 / 世界模型",
+      "label": "扩散模型 / 神经网络",
       "terms": [
-        "视觉语言模型",
-        "世界模型",
-        "计算机视觉",
-        "运动",
-        "导航"
+        "扩散模型",
+        "神经网络",
+        "采样",
+        "高斯",
+        "重建"
       ],
       "term_weights": [
-        0.9441,
-        0.8863,
-        0.95,
-        0.2109,
-        0.1292
+        0.8434,
+        0.7229,
+        0.0992,
+        0.0977,
+        0.0918
       ],
-      "count": 346,
-      "share": 0.0677,
+      "count": 332,
+      "share": 0.0644,
       "samples": [
         {
-          "sid": "2612.15791",
-          "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
-          "short": "EgoStage",
-          "note": "联合生成第一视角视频与双手轨迹"
+          "sid": "2612.37440",
+          "title": "MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers",
+          "short": "MIRAGE",
+          "note": "直接生成视觉特征再解码的生成模型"
         },
         {
-          "sid": "2612.13599",
-          "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
-          "short": "EventPilot",
-          "note": "事件相机驱动的驾驶推理规划基准"
+          "sid": "2612.35523",
+          "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+          "short": "States Before Pixels",
+          "note": "在表征空间做文本生成视频"
         },
         {
-          "sid": "2612.08782",
-          "title": "TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models",
-          "short": "TASC",
-          "note": "对齐未来帧轨迹条件抑制场景漂移"
+          "sid": "2612.38386",
+          "title": "Transductive Generative Modeling: Learning Robot Policies that can Extend to Unseen Conditions",
+          "short": "Transductive",
+          "note": "可外推到未见条件的机器人策略"
         }
       ],
       "sample": {
-        "sid": "2612.15791",
-        "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
-        "short": "EgoStage",
-        "note": "联合生成第一视角视频与双手轨迹"
+        "sid": "2612.37440",
+        "title": "MIRAGE: Generative Modeling Beyond Pixels with Any Pretrained Vision Transformers",
+        "short": "MIRAGE",
+        "note": "直接生成视觉特征再解码的生成模型"
       }
     },
     {
       "kind": "topic",
       "rank": 7,
       "sid": "t7",
-      "label": "视觉语言模型 / 大语言模型",
+      "label": "大语言模型 / 视觉语言模型",
       "terms": [
-        "视觉语言模型",
         "大语言模型",
-        "检测",
-        "基准测试",
-        "迁移"
+        "视觉语言模型",
+        "社会",
+        "学生",
+        "推理"
       ],
       "term_weights": [
-        0.501,
-        0.4817,
-        0.1147,
-        0.0908,
-        0.055
+        1.0,
+        0.211,
+        0.0992,
+        0.0858,
+        0.0783
       ],
-      "count": 346,
-      "share": 0.0677,
+      "count": 316,
+      "share": 0.0613,
       "samples": [
         {
-          "sid": "2612.09646",
-          "title": "FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection",
-          "short": "FAINT",
-          "note": "因子可控的红外小目标视频生成"
+          "sid": "2612.41090",
+          "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+          "short": "Do Critical Questions",
+          "note": "提出批判性问题辅助论证评估"
         },
         {
-          "sid": "2612.11532",
-          "title": "Detection Is Not Protection: What Public Audits Certify After LLM Reranking",
-          "short": "Detection Is Not",
-          "note": "审计通过不等于正确，下限可为零"
+          "sid": "2612.40457",
+          "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+          "short": "LLM",
+          "note": "把大模型视为双向社交行动者"
         },
         {
-          "sid": "2612.17185",
-          "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
-          "short": "Benchmark Gains",
-          "note": "轮次结束检测的跨域迁移部分失效"
+          "sid": "2612.39894",
+          "title": "Human Preferences of Sycophantic Behavior in Language Models",
+          "short": "Human Preferences",
+          "note": "人类对模型谄媚行为的偏好"
         }
       ],
       "sample": {
-        "sid": "2612.09646",
-        "title": "FAINT: A Factor-Controlled Video Generator and Dataset for Infrared Small-Target Detection",
-        "short": "FAINT",
-        "note": "因子可控的红外小目标视频生成"
+        "sid": "2612.41090",
+        "title": "Do Critical Questions Improve Argument Evaluation? An Experimental Study",
+        "short": "Do Critical Questions",
+        "note": "提出批判性问题辅助论证评估"
       }
     },
     {
@@ -701,32 +701,32 @@
       "sid": "t8",
       "items": [
         {
-          "key": "pairs",
-          "cur": 385,
-          "base": 299.3,
-          "ratio": 1.29,
-          "z": 4.73
+          "key": "even",
+          "cur": 695,
+          "base": 516.4,
+          "ratio": 1.35,
+          "z": 6.12
         },
         {
-          "key": "extensive",
-          "cur": 342,
-          "base": 274.6,
+          "key": "least",
+          "cur": 282,
+          "base": 40.2,
+          "ratio": 7.02,
+          "z": 2.69
+        },
+        {
+          "key": "construct",
+          "cur": 325,
+          "base": 259.5,
           "ratio": 1.25,
-          "z": 4.07
+          "z": 2.59
         },
         {
-          "key": "regions",
-          "cur": 262,
-          "base": 50.6,
-          "ratio": 5.17,
-          "z": 2.09
-        },
-        {
-          "key": "share",
-          "cur": 233,
-          "base": 45.6,
-          "ratio": 5.11,
-          "z": 2.05
+          "key": "families",
+          "cur": 243,
+          "base": 38.3,
+          "ratio": 6.34,
+          "z": 2.39
         }
       ]
     }
