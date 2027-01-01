@@ -1,10 +1,10 @@
 {
-  "issue": "20261225",
-  "range": "2026-12-24 · 回溯 3 天公告批次",
-  "generated": "2026-12-25T11:46:54+08:00",
+  "issue": "20270101",
+  "range": "2026-12-31 · 回溯 3 天公告批次",
+  "generated": "2027-01-01T17:48:19+08:00",
   "stats": {
-    "core": 142,
-    "expand": 1011,
+    "core": 169,
+    "expand": 1021,
     "rec": 14,
     "exp": 10
   },
@@ -12,342 +12,338 @@
     {
       "rank": 1,
       "lane": "推荐",
-      "sid": "2612.40331",
-      "cat": "cs.PL",
-      "score": 109.4,
-      "title_en": "Failure Semantics for Disaggregated Shared Memory: Modeling Partial Failures on TSO Architectures",
-      "hook": "1 个节点失效，内存更弱",
+      "sid": "2612.47306",
+      "cat": "quant-ph",
+      "score": 83.9,
+      "title_en": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+      "hook": "量子共享内存，平均快 56.8%",
       "title_hook": false,
       "kw": [
-        "TSO",
-        "失效",
-        "内存"
+        "共享内存",
+        "运行时",
+        "纠缠"
       ],
-      "authors": "Zhilei Han, Fei He",
+      "authors": "Le Chang, Runzhou Tao",
       "units": [
-        "School of Software, BNRist, Tsinghua University",
-        "Key Laboratory for Information System Security, MoE"
+        "University of Maryland"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "解聚共享内存叠加弱一致性与部分失效，产生全新程序行为"
+          "text": "静态编译预先定好放置与通信，跟不上纠缠生成的随机性"
         },
         {
           "tag": "方法",
-          "text": "扩展内存模型框架，给出 TSO 上的操作模型 DTSO 与声明模型 DDTSO"
+          "text": "共享内存模型把通信决策交给运行时，按读写类型管理纠缠辅助比特"
         },
         {
           "tag": "结果",
-          "text": "部分失效语义严格弱于整机失效，既有系统正确性可能不再成立"
+          "text": "离子阱实测平均提速 56.8%，最高 9.39 倍，纠缠对更少"
         }
       ],
-      "link": "arxiv.org/abs/2612.40331"
+      "link": "arxiv.org/abs/2612.47306"
     },
     {
       "rank": 2,
       "lane": "推荐",
-      "sid": "2612.35948",
-      "cat": "cs.DC",
-      "score": 73.5,
-      "title_en": "A Dynamic Programming Approach for Efficient Shared-Memory Parallel Scheduling",
-      "hook": "多加核心，反而拖慢整段程序",
+      "sid": "2612.49650",
+      "cat": "cs.SE",
+      "score": 71.5,
+      "title_en": "Spire: Agentic Verification for Stronger Guarantees in Real-World Rust Systems",
+      "hook": "200 多个隐藏缺陷，一次揪出",
       "title_hook": false,
       "kw": [
-        "Dynamic",
-        "阈值",
-        "核心"
+        "规约",
+        "Rust",
+        "缺陷"
       ],
-      "authors": "Claude Tadonki",
+      "authors": "Ruize Tang, Tianyu Chen, Chris Hawblitzel 等 6 人",
       "units": [
-        "Centre de Recherche en Informatique, Mines Paris - PSL"
+        "University of Chicago",
+        "University of Wisconsin–Madison"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "多核扩展性存在阈值，越过后内存瓶颈与管理开销让加速比不升反降"
+          "text": "验证器反馈近乎二元，智能体易写出弱规约蒙混过关"
         },
         {
           "tag": "方法",
-          "text": "用动态规划按工作流图和各段扩展性阈值，求共享内存并行调度"
+          "text": "迭代推进规约、修错与证明，每步配机器可检验证据"
         },
         {
           "tag": "结果",
-          "text": "避免多余核心绑在低效区段，留出核心给并发区段提升整体效率"
+          "text": "九个真实 Rust 系统查出 200 多个未知缺陷，并发现验证器自身漏洞"
         }
       ],
-      "link": "arxiv.org/abs/2612.35948"
+      "link": "arxiv.org/abs/2612.49650"
     },
     {
       "rank": 3,
       "lane": "推荐",
-      "sid": "2612.38733",
-      "cat": "cs.LO",
-      "score": 72.5,
-      "title_en": "Sound and Complete Proof Certification of Constraint Programming Solvers",
-      "hook": "查出四个传播器隐藏缺陷",
+      "sid": "2612.49132",
+      "cat": "cs.SE",
+      "score": 70.4,
+      "title_en": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code",
+      "hook": "30 道题，算出证明的真实价格",
       "title_hook": false,
       "kw": [
-        "Certification",
-        "证明",
-        "完备"
+        "通过率",
+        "修复",
+        "规约"
       ],
-      "authors": "Emir Demirović, Maarten Flippo, Imko Marijnissen 等 4 人",
-      "units": [
-        "Delft University of Technology",
-        "EPFL"
-      ],
+      "authors": "Aditi Patodiya",
+      "units": [],
       "bullets": [
         {
           "tag": "问题",
-          "text": "约束求解器的证明检查器此前只证可靠不证完备，拒绝不说明证明错"
+          "text": "基准多报通过率与总账单，很少给出每个被验收函数的单价"
         },
         {
           "tag": "方法",
-          "text": "基于 FlatZinc 形式语义独立定义证明系统，分四层构建检查器 croc"
+          "text": "30 道分层任务横跨 Dafny、Verus、Lean 4，按标价计量 token"
         },
         {
           "tag": "结果",
-          "text": "首个可靠且完备的组合求解检查器，查出 Pumpkin 四个传播器缺陷"
+          "text": "明示形式化规约最省钱；首轮反馈修复性价比最高"
         }
       ],
-      "link": "arxiv.org/abs/2612.38733"
+      "link": "arxiv.org/abs/2612.49132"
     },
     {
       "rank": 4,
       "lane": "推荐",
-      "sid": "2612.38223",
-      "cat": "cs.AR",
-      "score": 67.7,
-      "title_en": "Codelets: One Source for Device-Side Asynchronous Execution and Synchronous Fallback",
-      "hook": "一份源码，异步同步都能跑",
+      "sid": "2612.47459",
+      "cat": "cs.SE",
+      "score": 69.8,
+      "title_en": "Stability-Aware Architecture-Based Self-Adaptation using Probabilistic Model Checking of Stochastic Games",
+      "hook": "",
       "title_hook": false,
       "kw": [
-        "Codelets",
-        "异步",
-        "同步"
+        "随机博弈",
+        "稳定性"
       ],
-      "authors": "Jiangning Liu, Hao Liu",
-      "units": [],
+      "authors": "Maria Salama, Rami Bassoon",
+      "units": [
+        "School of Computer Science, University of Birmingham"
+      ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "设备端控制器发现细粒度任务时，往往得自建任务运行时管理描述符"
+          "text": "自适应架构要兼顾服务质量与调整稳定性，缺少统一形式化方法"
         },
         {
           "tag": "方法",
-          "text": "扩展类 CUDA 模型，新增异步 codelet 函数与显式依赖处理器"
+          "text": "把系统与环境建成随机博弈，用多目标概率模型检验综合策略"
         },
         {
           "tag": "结果",
-          "text": "同一份源码既能设备端异步派发，也能在限制下同步回退执行"
+          "text": "PRISM-games 在 RUBiS 负载下满足三项质量指标，稳定性更优"
         }
       ],
-      "link": "arxiv.org/abs/2612.38223"
+      "link": "arxiv.org/abs/2612.47459"
     },
     {
       "rank": 5,
       "lane": "推荐",
-      "sid": "2612.40696",
-      "cat": "cs.SE",
-      "score": 61.0,
-      "title_en": "Triangulating SAST False Positives and Rule Defects through Semantic Consistency Checking",
-      "hook": "误报 1211 条压到 92 条",
+      "sid": "2612.50512",
+      "cat": "cs.DC",
+      "score": 68.3,
+      "title_en": "Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs",
+      "hook": "",
       "title_hook": false,
       "kw": [
-        "TriGuard",
-        "CodeQL",
-        "误报"
+        "Dafny",
+        "规约",
+        "反例"
       ],
-      "authors": "Kaixuan Li, Yixiang Chen",
+      "authors": "Afonso Tinoco, Pedro Adão, Bryan Parno 等 5 人",
       "units": [
-        "Nanyang Technological University",
-        "East China Normal University"
+        "Instituto de Telecomunicações",
+        "Carnegie Mellon University"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "静态安全扫描误报泛滥，单条判断把警告真假与规则缺陷搅在一起"
+          "text": "分布式协议论文证明难审，机器检验门槛高、投入大"
         },
         {
           "tag": "方法",
-          "text": "语义一致性三角拆成三条可检边，同时给警告结论与规则级诊断"
+          "text": "Python DSL 生成 Dafny 证明，先冻结规约再搜索证明或反例"
         },
         {
           "tag": "结果",
-          "text": "CodeQL 精确率从 72.71% 升到 100%，并发现 13 个规则缺陷"
+          "text": "十个核心协议八个证出安全，两个有缺陷的给出已验证反例"
         }
       ],
-      "link": "arxiv.org/abs/2612.40696"
+      "link": "arxiv.org/abs/2612.50512"
     },
     {
       "rank": 6,
       "lane": "推荐",
-      "sid": "2612.37302",
+      "sid": "2612.46330",
       "cat": "cs.DC",
-      "score": 60.8,
-      "title_en": "Fast Computation and Its Limits in Graphical Reconfigurable Circuits: Decision, Leader Election, and Matching",
-      "hook": "常数轮能算什么，划清了界",
+      "score": 67.8,
+      "title_en": "Reducing the Latency and Communication of Fault Tolerant Fast Matrix Multiplication Algorithms",
+      "hook": "",
       "title_hook": false,
       "kw": [
-        "选主",
-        "正则",
-        "完全图"
+        "延迟",
+        "通信",
+        "重算"
       ],
-      "authors": "Matthias Artmann, Maria Kokkou, Othon Michail 等 5 人",
+      "authors": "Yuval Spiizer",
       "units": [
-        "Paderborn University, Germanymatthias.artmann",
-        "Paderborn University, Germanymaria.kokkou",
-        "等 4 家单位"
+        "Tel Aviv University"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "可重构电路模型里，常数轮与对数轮到底能算哪些问题"
+          "text": "规模越大硬件故障越常见，容错矩阵乘法常付出高延迟与通信代价"
         },
         {
           "tag": "方法",
-          "text": "针对链、路径与完全图，分别给出确定性与随机算法上下界"
+          "text": "加权校验和加延迟符号恢复，配合广义线性编码，对抗故障无需重算"
         },
         {
           "tag": "结果",
-          "text": "完全图选主降到对数对数轮，森林最大匹配对数轮高概率完成"
+          "text": "延迟降到 O(L+f)，通信从 BW·O(f) 降到近常数倍"
         }
       ],
-      "link": "arxiv.org/abs/2612.37302"
+      "link": "arxiv.org/abs/2612.46330"
     },
     {
       "rank": 7,
       "lane": "推荐",
-      "sid": "2612.39594",
-      "cat": "cs.LG",
-      "score": 58.7,
-      "title_en": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-      "hook": "平衡节点，吞吐提升两倍",
+      "sid": "2612.46395",
+      "cat": "cs.LO",
+      "score": 67.0,
+      "title_en": "Mechanized Verification of Byzantine-Resilient Gradient Aggregation in Federated Learning",
+      "hook": "",
       "title_hook": false,
       "kw": [
-        "Async RL",
-        "staleness",
-        "节点比例"
+        "Lean",
+        "收敛",
+        "拜占庭"
       ],
-      "authors": "Kazuki Fujii, Hayate Iso, Yueying Li 等 6 人",
+      "authors": "Anuj Sharma, Kunal Parewa, Suresh Kumar",
       "units": [],
       "bullets": [
         {
           "tag": "问题",
-          "text": "解聚异步强化学习里，过期数据如何影响稳定，此前只盯着过期上界"
+          "text": "Krum、裁剪均值等拜占庭鲁棒聚合保证多未机器检验"
         },
         {
           "tag": "方法",
-          "text": "用稳态排队关系刻画训练与采样节点比例如何决定步长和过期度"
+          "text": "在 Lean 4 中形式化逐轮误差界，用主定理推出几何收敛"
         },
         {
           "tag": "结果",
-          "text": "先平衡节点比例，更新吞吐提升 1.80 至 2.15 倍，八次崩溃全在失衡侧"
+          "text": "Krum 在 2f+2≤n 下有界，裁剪均值误差不随维度增长"
         }
       ],
-      "link": "arxiv.org/abs/2612.39594"
+      "link": "arxiv.org/abs/2612.46395"
     },
     {
       "rank": 8,
-      "lane": "兴趣扩展",
-      "sid": "2612.39405",
-      "cat": "cs.LO",
-      "score": 97.6,
-      "title_en": "DQC-SMT: SMT-Based Optimization and Formal Verification for Distributed Quantum Computing",
-      "hook": "分布式量子电路，可验证最优",
-      "title_hook": false,
+      "lane": "推荐",
+      "sid": "2612.49671",
+      "cat": "cs.DB",
+      "score": 65.6,
+      "title_en": "ZeroCDC: One-to-Many Database Replication Without a Change Log",
+      "hook": "",
+      "title_hook": true,
       "kw": [
-        "SMT",
-        "纠缠",
-        "最优性"
+        "主键",
+        "只读",
+        "收敛"
       ],
-      "authors": "Luan V. Nguyen, Hui Zhong",
-      "units": [
-        "is with the Department of Computer Science, University…",
-        "is with the Department of Computer Science and Software…"
-      ],
+      "authors": "Andreas Andreakis",
+      "units": [],
       "bullets": [
         {
           "tag": "问题",
-          "text": "分布式量子计算要同时优化量子比特放置、门调度与通信成本"
+          "text": "变更日志保留期有限，只读主库或无日志源库难以同步多副本"
         },
         {
           "tag": "方法",
-          "text": "用 SMT 统一编码放置、依赖、通信与资源约束，基于 Z3 联合求解"
+          "text": "只读主键查询分块扫描，本地枢纽统一写入并串行化回填与更新"
         },
         {
           "tag": "结果",
-          "text": "编码可靠且完备，可验证可行性、性质与最优性并生成反例"
+          "text": "Rust 实现，并在 Lean 4 与 TLA+ 中验证安全性与收敛性"
         }
       ],
-      "link": "arxiv.org/abs/2612.39405"
+      "link": "arxiv.org/abs/2612.49671"
     },
     {
       "rank": 9,
       "lane": "兴趣扩展",
-      "sid": "2612.35739",
-      "cat": "cs.CR",
-      "score": 75.0,
-      "title_en": "Machine-Checked Security and Correctness Verification of the pKVM Hypervisor",
-      "hook": "四十多个漏洞，藏在 pKVM",
+      "sid": "2612.48992",
+      "cat": "cs.IT",
+      "score": 87.9,
+      "title_en": "Simple Message Passing for Bottleneck Assignment: Synchronous and Asynchronous Guarantees via a Boolean Reduction",
+      "hook": "",
       "title_hook": false,
       "kw": [
-        "pKVM",
-        "Rocq",
-        "机器检验"
+        "同步",
+        "异步",
+        "布尔"
       ],
-      "authors": "Xuheng Li, Elaine Li, Jason Nieh",
+      "authors": "Stavros Mitrolaris, Sennur Ulukus, Aggelos Bletsas",
       "units": [
-        "Barnard College and Columbia University"
+        "University of Maryland, College Park",
+        "Rutgers University"
       ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "安卓内核的 pKVM 守护上亿设备，此前只靠代码评审与测试保证"
+          "text": "瓶颈分配要最小化最重边，希望只靠局部消息传递求解"
         },
         {
           "tag": "方法",
-          "text": "把未改动的 C 代码机械翻译进 Rocq，结合多智能体并行构造证明"
+          "text": "将实值消息在最优瓶颈处阈值化，化为单调布尔系统分析"
         },
         {
           "tag": "结果",
-          "text": "首次机器检验其保密性、完整性与虚拟化等价，查出四十余个缺陷"
+          "text": "n 步同步迭代收敛，完全异步模型下同样保证正确"
         }
       ],
-      "link": "arxiv.org/abs/2612.35739"
+      "link": "arxiv.org/abs/2612.48992"
     },
     {
       "rank": 10,
       "lane": "兴趣扩展",
-      "sid": "2612.40227",
-      "cat": "cs.CL",
-      "score": 58.8,
-      "title_en": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
-      "hook": "不用多数投票，代码当标准答案",
-      "title_hook": true,
+      "sid": "2612.48936",
+      "cat": "cs.AI",
+      "score": 74.6,
+      "title_en": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+      "hook": "",
+      "title_hook": false,
       "kw": [
-        "ACE",
-        "Coder",
-        "代码执行"
+        "协议",
+        "角色契约",
+        "完成率"
       ],
-      "authors": "Qiyuan Chen, Yuze Zhao, Jiahe Chen 等 5 人",
-      "units": [],
+      "authors": "Tzu-Chun Chen, Sibtain Hamayun, Ping Hou 等 6 人",
+      "units": [
+        "Department of Computer Science, University of Oxford"
+      ],
       "bullets": [
         {
           "tag": "问题",
-          "text": "自演化推理靠模型多数投票造伪标签，难题上会一起错还越训越偏"
+          "text": "工作流图与类型检查管不住智能体死锁、越权与提前行动"
         },
         {
           "tag": "方法",
-          "text": "ACE 让冻结的 Coder 为每道题写程序，用执行共识定标签并加权推理步骤"
+          "text": "基于多方会话类型，用大模型起草全局协议并派生角色契约"
         },
         {
           "tag": "结果",
-          "text": "在四个基座、十个基准上平均准确率最高，多轮演进无训练崩塌"
+          "text": "目标完成率从 4.1% 提到 98.9%，运行 token 成本降 91.5%"
         }
       ],
-      "link": "arxiv.org/abs/2612.40227"
+      "link": "arxiv.org/abs/2612.48936"
     }
   ]
 }
